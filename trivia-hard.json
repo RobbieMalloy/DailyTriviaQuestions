@@ -1,387 +1,144 @@
 {
-  "gameDate": "2026-11-29",
+  "gameDate": "2026-11-30",
   "difficulty": "hard",
   "results": [
     {
-      "category": "history",
-      "id": "622a1c377cc59eab6f950432",
-      "correctAnswer": "New Zealand",
+      "category": "music",
+      "id": "622a1c397cc59eab6f950c9f",
+      "correctAnswer": "The Rolling Stones",
       "incorrectAnswers": [
-        "France",
-        "Switzerland",
-        "Canada"
+        "McFly",
+        "Delirious?",
+        "Depeche Mode"
       ],
       "question": {
-        "text": "In 1893, which country was the first to give women the vote?"
+        "text": "Which English rock band released the song 'Angie'?"
       },
       "tags": [
+        "category:music",
+        "music:rock",
+        "music:the-rolling-stones"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Mick Jagger and Keith Richards are longtime members of this British rock band.",
+      "explanation": "The Rolling Stones included “Angie” on their 1973 album Goats Head Soup.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Angie_%28song%29&oldid=1383425116#:~:text=%22Angie%22%20is%20a%20song,Goats%20Head%20Soup%20(1973)"
+        ],
+        "checkedAt": "2026-11-18T18:09:59.600Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "646140b44d46e537ca8cd9f3",
+      "correctAnswer": "Betty Friedan",
+      "incorrectAnswers": [
+        "Gloria Steinem",
+        "Margaret Atwood",
+        "Maya Angelou"
+      ],
+      "question": {
+        "text": "Who wrote the book \"Life So Far\", which includes how she wrote \"The Feminine Mystique\"?"
+      },
+      "tags": [
+        "category:arts-and-literature",
         "category:history",
-        "category:geography",
         "category:society-and-culture",
-        "event:womens-suffrage",
-        "topic:womens-history",
-        "topic:politics",
-        "place:new-zealand",
-        "place:oceania",
-        "place:australasia",
-        "era:19th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This island nation lies in the southwestern Pacific, southeast of Australia.",
-      "explanation": "New Zealand’s 1893 Electoral Act enfranchised women, making it the first self-governing country to do so. Women could not stand for Parliament there until 1919.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T16:58:39.758Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c397cc59eab6f950dd0",
-      "correctAnswer": "Dmitry Glukhovsky",
-      "incorrectAnswers": [
-        "Salman Rushdie",
-        "Agatha Christie",
-        "Stephenie Meyer"
-      ],
-      "question": {
-        "text": "Which author wrote 'Metro 2033'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:literature",
-        "topic:modern-fiction",
-        "topic:russian-literature",
-        "topic:science-fiction",
-        "person:authors"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The author is a Russian journalist and novelist.",
-      "explanation": "Dmitry Glukhovsky's novel later inspired a video game series set in the same post-apocalyptic world.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Metro_2033_%28novel%29&oldid=1384345648#:~:text=Metro%202033%20(Russian%3A%20%D0%9C%D0%B5%D1%82%D1%80%D0%BE,Russian%20author%20Dmitry%20Glukhovsky"
-        ],
-        "checkedAt": "2026-11-18T18:10:40.234Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c377cc59eab6f950741",
-      "correctAnswer": "Ben Kingsley",
-      "incorrectAnswers": [
-        "Kiefer Sutherland",
-        "Michael Douglas",
-        "Josh Brolin"
-      ],
-      "question": {
-        "text": "Which actor has featured in films including Iron Man 3 and Schindler's List?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "person:actors",
-        "topic:film",
-        "work:marvel",
-        "work:marvel-cinematic-universe"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He won an Academy Award for portraying Gandhi in the 1982 biographical film.",
-      "explanation": "Ben Kingsley won the Academy Award for Best Actor for his portrayal of Mahatma Gandhi in Gandhi.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Ben_Kingsley&oldid=1385178401"
-        ],
-        "checkedAt": "2026-11-18T17:00:21.709Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "6233869862eaad73716a8ce2",
-      "correctAnswer": "Poland",
-      "incorrectAnswers": [
-        "South Africa",
-        "Mongolia",
-        "Ireland"
-      ],
-      "question": {
-        "text": "In which country is the city of Plock?"
-      },
-      "tags": [
-        "category:geography",
-        "place:cities",
-        "place:poland",
-        "place:europe",
-        "place:central-europe"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The city stands on the Vistula, the same river that flows through Warsaw.",
-      "explanation": "Płock is in Poland, on the Vistula River northwest of Warsaw.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Plock#:~:text=P%C5%82ock%2C%20city%2C%20Mazowieckie%20wojew%C3%B3dztwo,on%20the%20Vistula%20River"
-        ],
-        "checkedAt": "2026-11-19T08:46:16.533Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "6237421acb85f7ce9e949daa",
-      "correctAnswer": "Kingstown",
-      "incorrectAnswers": [
-        "Yamoussoukro",
-        "Manama",
-        "Banjul"
-      ],
-      "question": {
-        "text": "What is the capital city of Saint Vincent and the Grenadines?"
-      },
-      "tags": [
-        "category:geography",
-        "place:capital-cities",
-        "place:americas",
-        "place:north-america",
-        "place:caribbean"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The capital lies on the southwestern coast of the island of Saint Vincent.",
-      "explanation": "Kingstown is the country's largest city and its main port.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Kingstown#:~:text=Kingstown%2C%20capital%20and%20chief,the%20eastern%20Caribbean%20Sea"
-        ],
-        "checkedAt": "2026-11-19T09:17:09.735Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c397cc59eab6f950e0c",
-      "correctAnswer": "John Green",
-      "incorrectAnswers": [
-        "Cassandra Clare",
-        "James Fenimore Cooper",
-        "Brandon Sanderson"
-      ],
-      "question": {
-        "text": "Which author wrote 'The Fault in Our Stars'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
         "person:authors",
-        "topic:literature",
-        "topic:modern-fiction",
-        "topic:young-adult-fiction",
-        "topic:american-literature"
+        "person:activists",
+        "topic:non-fiction",
+        "topic:american-literature",
+        "topic:womens-history"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The same young-adult novelist also wrote Looking for Alaska and Paper Towns.",
-      "explanation": "John Green took the novel’s title from a line in Shakespeare’s Julius Caesar: “The fault, dear Brutus, is not in our stars.”",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T18:10:56.035Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c397cc59eab6f950e15",
-      "correctAnswer": "Marquis de Sade",
-      "incorrectAnswers": [
-        "Nikolai Gogol",
-        "J. R. R. Tolkien",
-        "Virginia Woolf"
-      ],
-      "question": {
-        "text": "Which author wrote 'The 120 Days of Sodom'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "person:authors",
-        "topic:literature",
-        "topic:french-literature",
-        "topic:classic-literature"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "A French nobleman's name later became the root of a term associated with cruelty and sexual gratification.",
-      "explanation": "Marquis de Sade wrote the novel while imprisoned in the Bastille.",
+      "hint": "The author was a leading American feminist who challenged the postwar ideal of domesticity in an influential earlier book.",
+      "explanation": "Betty Friedan's The Feminine Mystique helped bring widespread attention to women's dissatisfaction with restrictive domestic roles.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/120-Days-of-Sodom#:~:text=written%20in%201785%20in,imprisoned%20in%20the%20Bastille"
+          "https://www.britannica.com/biography/Betty-Friedan#:~:text=Friedan%E2%80%99s%20other%20books%20included,Life%20So%20Far%20(2000)"
         ],
-        "checkedAt": "2026-11-18T18:10:59.137Z"
+        "checkedAt": "2026-11-19T18:25:50.027Z"
       }
     },
     {
-      "category": "history",
-      "id": "62611f904b176d54800e3d61",
-      "correctAnswer": "1958",
+      "category": "general_knowledge",
+      "id": "622a1c3a7cc59eab6f951095",
+      "correctAnswer": "Pastern",
       "incorrectAnswers": [
-        "1934",
-        "1942",
-        "1971"
+        "Sole",
+        "Periople",
+        "Hock"
       ],
       "question": {
-        "text": "In which year was the first fully implantable pacemaker placed in a human?"
+        "text": "What is the part of a horse's foot between the fetlock and the hoof called?"
       },
       "tags": [
-        "category:history",
-        "category:science",
-        "science:medicine",
-        "science:technology",
-        "science:inventions",
-        "topic:famous-firsts",
-        "era:1950s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It happened in Sweden in the late 1950s.",
-      "explanation": "The first fully implantable pacemaker was implanted by Åke Senning in Sweden in 1958.",
-      "sources": {
-        "urls": [
-          "https://pmc.ncbi.nlm.nih.gov/articles/PMC3232561#:~:text=Three%20landmark%20%E2%80%9Cfirsts%E2%80%9D%20will,self%2Dcontained%2C%20implantable%20pacemaker%20(1960)"
-        ],
-        "checkedAt": "2026-11-19T13:14:40.061Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "649fcf8eebb41911d4cbd6df",
-      "correctAnswer": "Spain",
-      "incorrectAnswers": [
-        "Mexico",
-        "Portugal",
-        "France"
-      ],
-      "question": {
-        "text": "The world's first leaning skyscrapers, Puerto de Europa, can be found in which country?"
-      },
-      "tags": [
-        "category:geography",
-        "category:arts-and-literature",
-        "place:spain",
-        "place:europe",
-        "place:iberia",
-        "place:southern-europe",
-        "place:landmarks",
-        "place:skyscrapers-and-towers",
-        "topic:architecture"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "These landmark towers stand in Madrid, the country's capital.",
-      "explanation": "Spain's twin Puerta de Europa towers stand in Madrid and are also known as the KIO Towers; each leans inward at about 15 degrees.",
-      "sources": {
-        "urls": [
-          "https://ddvm.org/2020/08/03/puerta-de-europa-philip-johnson-1906-2005-and-john-burgee-1933"
-        ],
-        "checkedAt": "2026-11-20T10:30:15.587Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "63dd25de742e43ed64f1f03a",
-      "correctAnswer": "George Costanza",
-      "incorrectAnswers": [
-        "Kramer",
-        "Elaine Benes",
-        "Jerry Seinfeld"
-      ],
-      "question": {
-        "text": "What is the name of the character played by Jason Alexander on the show 'Seinfeld'?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "category:society-and-culture",
-        "topic:television",
-        "topic:sitcoms",
-        "topic:fictional-characters",
-        "work:seinfeld",
-        "person:actors"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Jason Alexander played the neurotic, often scheming member of the show's core group.",
-      "explanation": "George Costanza was modeled in part on Seinfeld co-creator Larry David.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/Jason-Alexander#:~:text=Jason%20Alexander%20(born%20September,comedy%20series%20Seinfeld%20(1989%E2%80%9398)"
-        ],
-        "checkedAt": "2026-11-19T16:25:28.237Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "62611fd8014f58b5fc1a3fd1",
-      "correctAnswer": "1996",
-      "incorrectAnswers": [
-        "1986",
-        "1991",
-        "2001"
-      ],
-      "question": {
-        "text": "In which year was a mammal first cloned from an adult cell?"
-      },
-      "tags": [
-        "category:history",
-        "category:science",
         "category:general-knowledge",
-        "science:genetics",
+        "category:science",
         "science:biology",
-        "animal:animals",
+        "animal:horses",
         "animal:mammals",
-        "topic:famous-firsts",
-        "era:1990s",
-        "era:20th-century"
+        "animal:animals"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "It was a sheep called Dolly.",
-      "explanation": "Dolly the sheep was born in 1996 at the Roslin Institute.",
+      "hint": "The long and short bones just above the hoof form this section of the lower limb.",
+      "explanation": "The pastern contains the long and short pastern bones, which are the first two phalanges of a horse’s digit.",
       "sources": {
         "urls": [
-          "https://roslinfoundation.uk/dolly-the-sheep/#:~:text=Born%20at%20the%20Roslin,from%20an%20adult%20cell"
+          "https://www.merriam-webster.com/dictionary/pastern#:~:text=a%20part%20of%20the,top%20of%20the%20hoof"
         ],
-        "checkedAt": "2026-11-19T13:14:45.724Z"
+        "checkedAt": "2026-11-18T22:28:52.951Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c397cc59eab6f950c33",
+      "correctAnswer": "Depeche Mode",
+      "incorrectAnswers": [
+        "Level 42",
+        "Dead or Alive",
+        "Radiohead"
+      ],
+      "question": {
+        "text": "Which English band released the song 'Just Can't Get Enough'?"
+      },
+      "tags": [
+        "category:music",
+        "music:musicians",
+        "music:punk-and-new-wave"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The song appears on the band's debut album, Speak & Spell.",
+      "explanation": "Depeche Mode included the song on its 1981 debut album, Speak & Spell; founding member Vince Clarke wrote it.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-18T18:09:37.575Z"
       }
     },
     {
       "category": "film_and_tv",
-      "id": "645f94ec541c4d4fc8cf2e71",
-      "correctAnswer": "Emilio Estevez",
+      "id": "622a1c377cc59eab6f9506dd",
+      "correctAnswer": "Drew Barrymore",
       "incorrectAnswers": [
-        "Martin Sheen",
-        "Joe Estevez",
-        "Christian Slater"
+        "Penélope Cruz",
+        "Kirsten Dunst",
+        "Charlize Theron"
       ],
       "question": {
-        "text": "What is the name of the older brother of Charlie Sheen who made his feature film debut in \"Tex\" at the age of 20?"
+        "text": "Which actress starred in both E.T. the Extra-Terrestrial and Batman Forever?"
       },
       "tags": [
         "category:film-and-tv",
@@ -392,157 +149,407 @@
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "He played athlete Andrew Clark in the teen film The Breakfast Club.",
-      "explanation": "Emilio Estevez wrote and directed The Way, a film starring his father, Martin Sheen.",
+      "hint": "She played Gertie in the alien film and Sugar in the superhero movie.",
+      "explanation": "Drew Barrymore played Gertie in E.T. the Extra-Terrestrial (1982) and Sugar in Batman Forever (1995).",
       "sources": {
         "urls": [],
-        "checkedAt": "2026-11-19T18:24:53.156Z"
+        "checkedAt": "2026-11-18T17:00:12.065Z"
       }
     },
     {
-      "category": "arts_and_literature",
-      "id": "622a1c397cc59eab6f950f45",
-      "correctAnswer": "Edgar Allan Poe",
+      "category": "society_and_culture",
+      "id": "64824e267778562fd76a95f6",
+      "correctAnswer": "West",
       "incorrectAnswers": [
-        "Stephen King",
-        "Nathaniel Hawthorne",
-        "Mario Puzo"
+        "North",
+        "East",
+        "South"
       ],
       "question": {
-        "text": "Which author wrote 'The Fall of the House of Usher'?"
+        "text": "What is the meaning of 'Maghrib' in Arabic?"
       },
       "tags": [
-        "category:arts-and-literature",
-        "person:authors",
-        "person:edgar-allan-poe",
-        "topic:literature",
-        "topic:short-stories",
-        "topic:american-literature",
-        "topic:classic-literature",
-        "topic:horror"
+        "category:society-and-culture",
+        "topic:language",
+        "topic:languages-of-the-world",
+        "topic:translations"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The same American writer created detective C. Auguste Dupin and wrote “The Raven.”",
-      "explanation": "Edgar Allan Poe’s Gothic story was first published in 1839 and centers on a decaying mansion and the family who lives there.",
+      "hint": "It refers to the direction where the sun sets.",
+      "explanation": "Maghrib means west in Arabic. The related name Maghreb refers to the western part of the Arab world in North Africa.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/biography/Edgar-Allan-Poe#:~:text=Edgar%20Allan%20Poe%E2%80%99s%20best%2Dknown,House%20of%20Usher%E2%80%9D%20(1839)"
+          "https://en.wiktionary.org/w/index.php?title=maghrib&oldid=92473105#:~:text=Borrowed%20from%20Arabic%20%D9%85%D9%8E%D8%BA%D9%92%D8%B1%D9%90%D8%A8,west%2C%20sunset%20%E2%80%9D%20)"
         ],
-        "checkedAt": "2026-11-18T22:27:32.084Z"
+        "checkedAt": "2026-11-19T22:20:28.481Z"
       }
     },
     {
       "category": "music",
-      "id": "625064d3e12f6dec240bdfd0",
-      "correctAnswer": "Heart And Soul",
+      "id": "622a1c397cc59eab6f950c14",
+      "correctAnswer": "Nirvana",
       "incorrectAnswers": [
-        "Electric Avenue",
-        "Smokin' in the Boys Room",
-        "Seasons in the Sun"
+        "Pearl Jam",
+        "Soundgarden",
+        "Stone Temple Pilots"
       ],
       "question": {
-        "text": "T'Pau had a one hit wonder in 1987 with which song?"
+        "text": "Which American rock band released the song 'Pennyroyal Tea'?"
       },
       "tags": [
         "category:music",
-        "music:one-hit-wonders",
-        "music:charts",
-        "music:pop",
-        "music:rock",
-        "era:1980s",
+        "music:nirvana",
+        "music:indie-and-alternative"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The song appears on the band's album In Utero.",
+      "explanation": "“Pennyroyal Tea” appears on Nirvana’s third studio album, In Utero, and was written by Kurt Cobain.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Pennyroyal_Tea&oldid=1379231666"
+        ],
+        "checkedAt": "2026-11-18T18:09:29.641Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "622a1c3b7cc59eab6f951759",
+      "correctAnswer": "Harland & Wolff",
+      "incorrectAnswers": [
+        "Myers Maritime",
+        "J.K. Thomson & Sons",
+        "Merl Systems"
+      ],
+      "question": {
+        "text": "Which shipbuilding company constructed the Titanic?"
+      },
+      "tags": [
+        "category:history",
+        "category:general-knowledge",
+        "topic:ships-and-boats",
+        "topic:transport",
+        "event:sinking-of-the-titanic"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The Belfast shipyard behind the Titanic also built her sister ship, Olympic.",
+      "explanation": "Harland & Wolff built the Titanic at its Belfast shipyard, where the sister ship Olympic was also constructed.",
+      "sources": {
+        "urls": [
+          "https://www.bbc.co.uk/history/titanic#:~:text=Titanic%20was%20one%20of,Wolff%20shipyard%20in%20Belfast"
+        ],
+        "checkedAt": "2026-11-19T00:31:55.149Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "622a1c397cc59eab6f950f3e",
+      "correctAnswer": "Guy de Maupassant",
+      "incorrectAnswers": [
+        "François-René de Chateaubriand",
+        "Anatole France",
+        "Albert Camus"
+      ],
+      "question": {
+        "text": "Which author wrote 'Bel Ami'?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "person:authors",
+        "topic:literature",
+        "topic:classic-literature",
+        "topic:french-literature"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The same French writer is famous for the short story “The Necklace.”",
+      "explanation": "Guy de Maupassant’s novel follows journalist Georges Duroy as he pursues success in Parisian society.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Bel-Ami#:~:text=Bel%2DAmi%2C%20novel%20by%20Guy,second%2C%20published%20in%201885"
+        ],
+        "checkedAt": "2026-11-18T22:27:30.017Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c397cc59eab6f950c07",
+      "correctAnswer": "Muse",
+      "incorrectAnswers": [
+        "Tears for Fears",
+        "Bullet For My Valentine",
+        "Enter Shikari"
+      ],
+      "question": {
+        "text": "Which English rock band released the studio album 'Absolution'?"
+      },
+      "tags": [
+        "category:music",
+        "music:indie-and-alternative",
+        "music:musicians",
+        "music:albums"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its frontman, Matt Bellamy, also plays guitar and piano.",
+      "explanation": "Muse's third studio album, Absolution, includes the singles “Time Is Running Out” and “Hysteria.”",
+      "sources": {
+        "urls": [
+          "https://allmusic.com/album/absolution-mw0000384478#:~:text=Muse%20continues%20to%20strike,paranoid%20musings%20in%20Absolution"
+        ],
+        "checkedAt": "2026-11-18T18:09:25.497Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "622a1c357cc59eab6f94fd0c",
+      "correctAnswer": "Ludwig Wittgenstein",
+      "incorrectAnswers": [
+        "Socrates",
+        "Albert Camus",
+        "Democritus"
+      ],
+      "question": {
+        "text": "Which philosopher famously said 'I don’t know why we are here, but I’m pretty sure it is not in order to enjoy ourselves'?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "category:history",
+        "topic:philosophy",
+        "person:philosophers",
+        "topic:famous-quotes",
         "era:20th-century"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Its title is also a well-known beginner piano duet, often played with one person on each part.",
-      "explanation": "Heart and Soul reached No. 4 on the US Billboard Hot 100. T'Pau took its name from a Vulcan character in Star Trek.",
+      "hint": "His Tractatus Logico-Philosophicus is a landmark work in analytic philosophy.",
+      "explanation": "Ludwig Wittgenstein was an Austrian-born philosopher who later taught at Cambridge and became a major figure in analytic philosophy.",
       "sources": {
         "urls": [],
-        "checkedAt": "2026-11-19T11:52:05.365Z"
+        "checkedAt": "2026-11-18T13:26:40.910Z"
       }
     },
     {
-      "category": "science",
-      "id": "622a1c377cc59eab6f950536",
-      "correctAnswer": "Lightning",
+      "category": "history",
+      "id": "622a1c3c7cc59eab6f9519b8",
+      "correctAnswer": "Manhattan Island",
       "incorrectAnswers": [
-        "Prehistoric life",
-        "Wine and winemaking",
-        "Movement in relation to human anatomy"
+        "The Moon",
+        "The Last Dodo",
+        "Queen Elizabeth's Corpse"
       ],
       "question": {
-        "text": "What is fulminology the study of?"
+        "text": "What did Peter Minuit buy in 1626?"
       },
       "tags": [
-        "category:science",
-        "topic:ologies-and-phobias",
-        "science:weather-and-climate"
+        "category:history",
+        "era:17th-century",
+        "topic:american-history",
+        "topic:colonialism",
+        "place:islands",
+        "place:new-york-city",
+        "place:new-york-state",
+        "place:united-states",
+        "place:north-america",
+        "place:americas",
+        "place:mid-atlantic"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Thunder is the sound associated with the atmospheric phenomenon this field investigates.",
-      "explanation": "Fulminology derives from the Latin word fulmen, meaning a thunderbolt.",
+      "hint": "The Dutch settlement that grew from his purchase was called New Amsterdam.",
+      "explanation": "Manhattan Island became the center of Dutch New Amsterdam, which the English later renamed New York.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/Peter-Minuit#:~:text=Peter%20Minuit%20(born%20c.,a%20mere%2060%20guilders"
+        ],
+        "checkedAt": "2026-11-19T00:33:00.363Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c347cc59eab6f94f8d6",
+      "correctAnswer": "Holly Hunter",
+      "incorrectAnswers": [
+        "Angela Lansbury",
+        "Sally Field",
+        "Emma Thompson"
+      ],
+      "question": {
+        "text": "Which actress played the role of Jane Craig in Broadcast News?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "person:actors",
+        "topic:film"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The actress also played Ada McGrath, a mute pianist, in The Piano.",
+      "explanation": "Holly Hunter was nominated for an Academy Award for her performance in Broadcast News and later won the lead-actress Oscar for The Piano.",
       "sources": {
         "urls": [],
-        "checkedAt": "2026-11-18T16:59:24.800Z"
+        "checkedAt": "2026-11-18T08:01:04.684Z"
       }
     },
     {
       "category": "food_and_drink",
-      "id": "6233880f0161109f922aac62",
-      "correctAnswer": "Singapore Sling",
+      "id": "624c60ee50d1a5e051325a7d",
+      "correctAnswer": "Poland",
       "incorrectAnswers": [
-        "Mojito",
-        "Daiquiri",
-        "Manhattan"
+        "Belgium",
+        "Brunei",
+        "Japan"
       ],
       "question": {
-        "text": "Which gin-based cocktail was invented at the Raffles Hotel?"
+        "text": "Where in the world would you most expect to be served Bigos?"
       },
       "tags": [
         "category:food-and-drink",
-        "place:singapore",
-        "place:asia",
-        "place:southeast-asia",
-        "food:drinks",
-        "food:alcoholic-drinks",
-        "food:cocktails"
+        "category:geography",
+        "food:central-european-cuisine",
+        "food:world-cuisine",
+        "place:poland",
+        "place:europe",
+        "place:central-europe"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Raffles' Long Bar is famous for serving this cocktail in a bright pink hue.",
-      "explanation": "The Singapore Sling is commonly made with gin, cherry liqueur, and pineapple juice, which give it a fruity flavor and pink color.",
+      "hint": "Bigos is a hearty hunter’s stew especially associated with Central European cuisine.",
+      "explanation": "Bigos, often called hunter’s stew, is a traditional Polish dish made with cabbage and assorted meats.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Singapore_sling&oldid=1375736086"
+          "https://en.wikipedia.org/w/index.php?title=Bigos&oldid=1386423111#:~:text=Bigos%20(Polish%20pronunciation%3A%20%5B%CB%88b%CA%B2i%C9%A1%C9%94s%5D,fresh%20cabbage%20and%20spices"
         ],
-        "checkedAt": "2026-11-19T08:46:25.565Z"
+        "checkedAt": "2026-11-19T11:51:06.567Z"
       }
     },
     {
       "category": "science",
-      "id": "64633a0b01d576cfac3aa3d9",
-      "correctAnswer": "Potassium",
+      "id": "622a1c377cc59eab6f95057e",
+      "correctAnswer": "Crop circles",
       "incorrectAnswers": [
-        "Uranium",
-        "Lead",
-        "Iron"
+        "Sex",
+        "Organic particles",
+        "Moons"
       ],
       "question": {
-        "text": "What metal that is so soft it can be cut with a knife?"
+        "text": "What is cereology the study of?"
       },
       "tags": [
         "category:science",
-        "science:chemical-elements",
+        "topic:ologies-and-phobias"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its subject is the mysterious geometric patterns that appear in farm fields.",
+      "explanation": "Crop circles are often elaborate designs made by flattening crops, and many documented examples have been created by people.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-18T16:59:38.925Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "62374210cb85f7ce9e949da6",
+      "correctAnswer": "Basseterre",
+      "incorrectAnswers": [
+        "Manama",
+        "Podgorica",
+        "Port-au-Prince"
+      ],
+      "question": {
+        "text": "What is the capital city of Saint Kitts and Nevis?"
+      },
+      "tags": [
+        "category:geography",
+        "place:capital-cities",
+        "place:caribbean",
+        "place:north-america",
+        "place:americas"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The capital is on the larger island, whose name comes first in the country's name.",
+      "explanation": "Basseterre’s name comes from French words meaning “low land,” a reference to the area’s terrain.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Basseterre"
+        ],
+        "checkedAt": "2026-11-19T09:17:09.046Z"
+      }
+    },
+    {
+      "category": "general_knowledge",
+      "id": "64fb5b33717513cb79190408",
+      "correctAnswer": "Stanford",
+      "incorrectAnswers": [
+        "Harvard",
+        "Yale",
+        "MIT"
+      ],
+      "question": {
+        "text": "Which university's physical plan was designed by Frederick Law Olmsted for an ex-governor of California?"
+      },
+      "tags": [
+        "category:general-knowledge",
+        "category:arts-and-literature",
+        "category:society-and-culture",
+        "org:universities",
+        "topic:architecture",
+        "topic:education"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its namesake was the son of a former California governor, who founded the university with his wife.",
+      "explanation": "Leland and Jane Stanford founded Stanford University in memory of their son, Leland Jr. Frederick Law Olmsted prepared a plan for its campus.",
+      "sources": {
+        "urls": [
+          "https://sah-archipedia.org/buildings/CA-01-085-8022#:~:text=In%201886%2C%20Leland%20Stanford,the%20San%20Francisco%20Peninsula"
+        ],
+        "checkedAt": "2026-11-20T14:36:41.202Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "62443765746187c5e7be934e",
+      "correctAnswer": "It is used to manufacture dry wall.",
+      "incorrectAnswers": [
+        "It is used in thermometers, thermostats, barometers",
+        "It is used in laundry detergent.",
+        "It is used to relieve pain."
+      ],
+      "question": {
+        "text": "What is the chemical calcium sulphate dihydrate often used for?"
+      },
+      "tags": [
+        "category:science",
+        "science:chemical-compounds",
         "science:chemistry",
         "science:materials"
       ],
@@ -550,421 +557,394 @@
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "It is an alkali metal that reacts vigorously with water.",
-      "explanation": "Potassium reacts with water to produce hydrogen gas and heat, which can ignite the gas.",
+      "hint": "Gypsum is the mineral form of this compound and is widely used in interior construction.",
+      "explanation": "Calcium sulfate dihydrate is gypsum, the main material in gypsum board; its chemically bound water can help slow the spread of fire.",
       "sources": {
-        "urls": [
-          "https://www.chemicool.com/elements/potassium.html#:~:text=Potassium%20is%20silvery%2Dwhite%2C%20low,cut%20with%20a%20knife"
-        ],
-        "checkedAt": "2026-11-19T20:35:40.243Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "622a1c357cc59eab6f94fce3",
-      "correctAnswer": "Austronesian",
-      "incorrectAnswers": [
-        "Sino-Tibetan",
-        "Indo-European",
-        "Austroasiatic"
-      ],
-      "question": {
-        "text": "The language 'Indonesian' belongs to which language family?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "topic:language",
-        "topic:languages-of-the-world"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It is closely related to Malay, a major language of Southeast Asia.",
-      "explanation": "Indonesian belongs to the Austronesian family, whose languages are spoken across a vast area from Madagascar to the Pacific.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Malay-language"
-        ],
-        "checkedAt": "2026-11-18T13:26:28.233Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "6271641a1ba117625baac947",
-      "correctAnswer": "Bolivia",
-      "incorrectAnswers": [
-        "Ukraine",
-        "China",
-        "Belgium"
-      ],
-      "question": {
-        "text": "In which country is singani a popular drink?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "category:geography",
-        "food:drinks",
-        "food:alcoholic-drinks",
-        "food:spirits",
-        "food:world-cuisine",
-        "place:bolivia",
-        "place:south-america",
-        "place:americas",
-        "place:latin-america",
-        "place:andes"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This landlocked country in central South America has La Paz as its seat of government.",
-      "explanation": "Bolivia’s singani is a grape brandy traditionally made from Muscat of Alexandria grapes.",
-      "sources": {
-        "urls": [
-          "https://www.federalregister.gov/documents/2023/01/13/2022-28374/addition-of-singani-to-the-standards-of-identity-for-distilled-spirits#:~:text=This%20final%20rule%20amends,distinctive%20product%20of%20Bolivia"
-        ],
-        "checkedAt": "2026-11-19T14:24:45.809Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "623741e3cb85f7ce9e949d94",
-      "correctAnswer": "Asunción",
-      "incorrectAnswers": [
-        "Praia",
-        "Vilnius",
-        "Castries"
-      ],
-      "question": {
-        "text": "What is the capital city of Paraguay?"
-      },
-      "tags": [
-        "category:geography",
-        "place:capital-cities",
-        "place:paraguay",
-        "place:south-america",
-        "place:americas",
-        "place:latin-america",
-        "place:southern-cone"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This capital stands on the eastern bank of the river that shares its name with the country.",
-      "explanation": "Asunción is often called the “Mother of Cities” because Spanish expeditions from the settlement helped establish other cities in the region.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Asuncion#:~:text=Asunci%C3%B3n%20is%20the%20capital,with%20the%20Pilcomayo%20River"
-        ],
-        "checkedAt": "2026-11-19T09:17:06.631Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c377cc59eab6f950714",
-      "correctAnswer": "Maggie Smith",
-      "incorrectAnswers": [
-        "Kathy Bates",
-        "Sandra Bæ Hovedr",
-        "Kirsten Dunst"
-      ],
-      "question": {
-        "text": "Which actress has starred in films including Gosford Park and Downton Abbey?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "person:actors",
-        "topic:film",
-        "work:downton-abbey"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "She played Professor McGonagall in the Harry Potter films.",
-      "explanation": "Maggie Smith also played Professor Minerva McGonagall in the Harry Potter films.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Maggie_Smith&oldid=1386099086"
-        ],
-        "checkedAt": "2026-11-18T17:00:18.263Z"
+        "urls": [],
+        "checkedAt": "2026-11-19T11:50:33.182Z"
       }
     },
     {
       "category": "history",
-      "id": "63adbd6904c68cc1e14b8e31",
-      "correctAnswer": "Josephine de Beauharnais",
+      "id": "62611fb54b176d54800e3d6b",
+      "correctAnswer": "1977",
       "incorrectAnswers": [
-        "Marie Louise of Austria",
-        "Maria Walewska",
-        "Marie Antoinette"
+        "1954",
+        "1990",
+        "2003"
       ],
       "question": {
-        "text": "Who was Napoleon's first wife?"
+        "text": "When was the first MRI scan of a human being?"
       },
       "tags": [
         "category:history",
-        "person:napoleon-bonaparte"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "She was crowned empress at Notre-Dame during Napoleon's imperial coronation.",
-      "explanation": "Josephine de Beauharnais became empress when Napoleon was crowned emperor. Their marriage was later annulled because they had no heir together.",
-      "sources": {
-        "urls": [
-          "https://worldhistory.org/Josephine_de_Beauharnais#:~:text=Jos%C3%A9phine%20de%20Beauharnais%20(1763%2D1814),of%20Napoleon%20Bonaparte%20(1769%2D1821)"
-        ],
-        "checkedAt": "2026-11-19T16:24:23.883Z"
-      }
-    },
-    {
-      "category": "general_knowledge",
-      "id": "6addbc2fc588a7840e634c94",
-      "correctAnswer": "Bliss",
-      "incorrectAnswers": [
-        "Serenity",
-        "Meadow",
-        "Horizon"
-      ],
-      "question": {
-        "text": "What is the name of the default green-hill desktop photograph in Windows XP?"
-      },
-      "tags": [
-        "category:general-knowledge",
         "category:science",
-        "org:microsoft",
-        "science:computing",
-        "science:technology"
+        "era:1970s",
+        "era:20th-century",
+        "science:medicine",
+        "science:technology",
+        "topic:famous-firsts"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Microsoft's iconic wallpaper was photographed on a hillside in California's Sonoma County.",
-      "explanation": "Bliss was photographed by Charles O'Rear in Sonoma County, California, and Microsoft licensed the image for Windows XP.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Bliss_%28photograph%29&oldid=1386893402#:~:text=Bliss%2C%20originally%20titled%20Bucolic,Windows%20XP%20operating%20system"
-        ],
-        "checkedAt": "2026-11-24T21:48:11.959Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c377cc59eab6f9506e7",
-      "correctAnswer": "Hugh Jackman",
-      "incorrectAnswers": [
-        "Michael Fassbender",
-        "Jim Carrey",
-        "Robert Redford"
-      ],
-      "question": {
-        "text": "Which actor has featured in both X-Men: Days of Future Past and Deadpool 2?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "person:actors",
-        "topic:film",
-        "work:x-men",
-        "work:marvel",
-        "topic:superheroes"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He is best known for playing Wolverine, the clawed mutant at the center of the X-Men films.",
-      "explanation": "Hugh Jackman first played Wolverine in 2000's X-Men and portrayed the character across multiple films.",
+      "hint": "Clinical CT scanning began earlier in the same decade as the first human MRI.",
+      "explanation": "In 1977, Raymond Damadian and his team used a massive scanner nicknamed Indomitable to produce an MRI image of a human patient.",
       "sources": {
         "urls": [],
-        "checkedAt": "2026-11-18T17:00:13.439Z"
+        "checkedAt": "2026-11-19T13:14:43.395Z"
       }
     },
     {
-      "category": "arts_and_literature",
-      "id": "622a1c397cc59eab6f950e47",
-      "correctAnswer": "Mikhail Bulgakov",
+      "category": "geography",
+      "id": "623388ca0161109f922aacac",
+      "correctAnswer": "The Cantabrian Mountains",
       "incorrectAnswers": [
-        "Vladimir Nabokov",
-        "Ayn Rand",
-        "Stanisław Lem"
+        "The Atlas Mountains",
+        "The Alps",
+        "The Apennines"
       ],
       "question": {
-        "text": "Which author wrote 'The Master and Margarita'?"
+        "text": "Which mountain range runs along the north of Spain?"
       },
       "tags": [
-        "category:arts-and-literature",
-        "topic:literature",
-        "person:authors",
-        "topic:russian-literature",
-        "topic:modern-fiction"
+        "category:geography",
+        "place:mountains",
+        "place:spain",
+        "place:europe",
+        "place:iberia",
+        "place:southern-europe"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "A talking black cat and the Devil bring supernatural chaos to Moscow in this satirical novel.",
-      "explanation": "Mikhail Bulgakov's novel satirizes Soviet society and was first published in a censored version decades after his death.",
+      "hint": "The Picos de Europa are a prominent section of this range near Spain's northern coast.",
+      "explanation": "The Cantabrian Mountains include the Picos de Europa and form a barrier between Spain's northern coast and the Meseta Central.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/The-Master-and-Margarita#:~:text=The%20Master%20and%20Margarita%2C,Bulgakov%2C%20written%20in%201928%E2%80%9340"
+          "https://www.britannica.com/place/Cantabrian-Mountains#:~:text=Cantabrian%20Mountains%2C%20mountain%20chain,180%20miles%20(300%20km)"
         ],
-        "checkedAt": "2026-11-18T18:11:10.809Z"
+        "checkedAt": "2026-11-19T08:46:30.566Z"
       }
     },
     {
-      "category": "music",
-      "id": "622a1c357cc59eab6f94ff58",
-      "correctAnswer": "Bob Dylan",
+      "category": "history",
+      "id": "622a1c367cc59eab6f9503e8",
+      "correctAnswer": "Genghis Khan",
       "incorrectAnswers": [
-        "Neil Young",
-        "Tom Petty",
-        "Bruce Springsteen"
+        "Timur",
+        "Augustus",
+        "Xerxes"
       ],
       "question": {
-        "text": "Which American musician wrote the song 'All Along the Watchtower'?"
+        "text": "What did Temujin change his name to?"
       },
       "tags": [
-        "category:music",
-        "music:bob-dylan",
-        "music:folk"
+        "category:history",
+        "era:middle-ages",
+        "place:mongol-empire"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The songwriter behind “Like a Rolling Stone” also wrote this song.",
-      "explanation": "Bob Dylan wrote the song for his 1967 album John Wesley Harding. Jimi Hendrix’s later cover became especially famous.",
+      "hint": "He took a new title after uniting the Mongol tribes and becoming their supreme leader.",
+      "explanation": "Genghis Khan united the Mongol tribes and founded the Mongol Empire, which expanded across much of Asia.",
       "sources": {
         "urls": [
-          "https://www.bobdylan.com/songs/all-along-watchtower/#:~:text=All%20Along%20the%20Watchtower%20Written%20by%3A%20Bob%20Dylan",
-          "https://en.wikipedia.org/w/index.php?title=All_Along_the_Watchtower&oldid=1385708895"
+          "https://www.britannica.com/summary/Genghis-Khan#:~:text=The%20leader%20of%20a,Genghis%20Khan%20(%E2%80%9CUniversal%20Ruler%E2%80%9D)",
+          "https://en.wikipedia.org/w/index.php?title=Genghis_Khan&oldid=1382341259#:~:text=Tem%C3%BCjin%20formally%20adopted%20the,an%20assembly%20in%201206"
         ],
-        "checkedAt": "2026-11-18T14:41:50.819Z"
+        "checkedAt": "2026-11-18T16:58:21.507Z"
       }
     },
     {
       "category": "music",
-      "id": "622a1c357cc59eab6f94fde5",
-      "correctAnswer": "Britney Spears",
+      "id": "622a1c397cc59eab6f950c82",
+      "correctAnswer": "Metallica",
       "incorrectAnswers": [
-        "Christina Aguilera",
-        "Jessica Simpson",
-        "Mandy Moore"
+        "Megadeth",
+        "Slayer",
+        "Anthrax"
       ],
       "question": {
-        "text": "Which American singer released the song 'I'm Not a Girl, Not Yet a Woman'?"
+        "text": "Which American heavy metal band released the studio album 'Hardwired… to Self-Destruct'?"
       },
       "tags": [
         "category:music",
-        "music:pop",
+        "music:heavy-metal",
+        "music:albums",
         "music:musicians"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "She became a pop star with the late-1990s hit “...Baby One More Time.”",
-      "explanation": "Britney Spears included the song on her third studio album, Britney; it also appeared in the film Crossroads.",
+      "hint": "James Hetfield is the band's lead singer and rhythm guitarist.",
+      "explanation": "Metallica released the album in 2016 as its tenth studio album.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=I%27m_Not_a_Girl%2C_Not_Yet_a_Woman&oldid=1385329741#:~:text=%22I'm%20Not%20a%20Girl%2C,American%20singer%20Britney%20Spears"
+          "https://en.wikipedia.org/w/index.php?title=Hardwired..._to_Self-Destruct&oldid=1386330724"
         ],
-        "checkedAt": "2026-11-18T14:40:46.652Z"
+        "checkedAt": "2026-11-18T18:09:53.408Z"
       }
     },
     {
-      "category": "history",
-      "id": "6471e4297206d7c314606f79",
-      "correctAnswer": "Attila the Huns",
+      "category": "arts_and_literature",
+      "id": "622a1c397cc59eab6f950de2",
+      "correctAnswer": "Aldous Huxley",
       "incorrectAnswers": [
-        "Vlad the Impaler",
-        "Ivan the Terrible",
-        "Xerxes"
+        "Arthur C. Clarke",
+        "Robert Louis Stevenson",
+        "Arthur Conan Doyle"
       ],
       "question": {
-        "text": "Which ancient ruler was known as the \"Scourge of God\"?"
+        "text": "Which author wrote 'Brave New World'?"
       },
       "tags": [
-        "category:history",
-        "era:ancient-world"
+        "category:arts-and-literature",
+        "topic:literature",
+        "topic:classic-literature",
+        "topic:modern-fiction",
+        "topic:science-fiction",
+        "topic:british-literature"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "His mounted forces crossed into Roman territory from the eastern European steppes.",
-      "explanation": "Attila the Huns led campaigns against both the Eastern and Western Roman Empires, helping make him one of Rome’s most feared foes.",
+      "hint": "The author later wrote Island, a novel imagining a society very different from this dystopia.",
+      "explanation": "Aldous Huxley's dystopian novel depicts a society shaped by genetic engineering, conditioning, and the drug soma.",
       "sources": {
         "urls": [
-          "https://kids.britannica.com/students/article/Attila/273003"
+          "https://www.britannica.com/topic/Brave-New-World#:~:text=Brave%20New%20World%2C%20written,to%20the%20World%20State"
         ],
-        "checkedAt": "2026-11-19T20:35:53.172Z"
+        "checkedAt": "2026-11-18T18:10:44.017Z"
       }
     },
     {
-      "category": "music",
-      "id": "622a1c357cc59eab6f94fd77",
-      "correctAnswer": "Igor Stravinsky",
+      "category": "geography",
+      "id": "62374090cb85f7ce9e949d0b",
+      "correctAnswer": "Grenada",
       "incorrectAnswers": [
-        "Gustav Holst",
-        "Franz Schubert",
-        "Joseph Haydn"
+        "Barbados",
+        "Ireland",
+        "Mauritania"
       ],
       "question": {
-        "text": "Which composer wrote 'The Firebird' and the 'Ebony Concerto'?"
+        "text": "Saint George's is the capital city of which country?"
       },
       "tags": [
-        "category:music",
-        "music:classical",
-        "music:composers"
+        "category:geography",
+        "place:capital-cities",
+        "place:north-america",
+        "place:americas",
+        "place:caribbean"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "He also composed The Rite of Spring, whose premiere in Paris became notorious for its audience's uproar.",
-      "explanation": "Igor Stravinsky wrote the Ebony Concerto for bandleader Woody Herman's jazz orchestra; The Firebird helped establish his reputation as a composer.",
+      "hint": "This Caribbean island nation is nicknamed the Spice Isle for its nutmeg production.",
+      "explanation": "Grenada is often called the Isle of Spice because nutmeg and other spices are important crops there.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T13:28:43.285Z"
+        "urls": [
+          "https://www.britannica.com/place/Saint-Georges#:~:text=Saint%20George%E2%80%99s%2C%20town%20and,the%20eastern%20Caribbean%20Sea"
+        ],
+        "checkedAt": "2026-11-19T09:16:46.653Z"
       }
     },
     {
       "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94fb2f",
-      "correctAnswer": "The Hurt Locker",
+      "id": "62573f9d9da29df7b05f73a6",
+      "correctAnswer": "Paths of Glory",
       "incorrectAnswers": [
-        "Avatar",
-        "The Blind Side",
-        "District 9"
+        "Double Indemnity",
+        "North by Northwest",
+        "Scarface"
       ],
       "question": {
-        "text": "Which film won the Academy Award for Best Picture at the ceremony held in 2010?"
+        "text": "Name the movie that matches the following plot summary: 'A general accuses soldiers of cowardice and their commanding officer must defend them.'"
       },
       "tags": [
         "category:film-and-tv",
-        "event:academy-awards",
         "topic:film",
-        "topic:awards-and-honours",
-        "era:2010s",
-        "era:21st-century"
+        "topic:film-plots",
+        "topic:war-films",
+        "topic:military",
+        "event:world-war-i",
+        "topic:classic-hollywood",
+        "era:1950s",
+        "era:20th-century"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Other nominees that year included Avatar and The Blind Side.",
-      "explanation": "The Hurt Locker won Best Picture at the 82nd Academy Awards, held in 2010 and honoring films of 2009.",
+      "hint": "Stanley Kubrick's World War I drama centers on a court-martial.",
+      "explanation": "Paths of Glory stars Kirk Douglas as Colonel Dax, who challenges the military tribunal's injustice.",
       "sources": {
         "urls": [
-          "https://news.bbc.co.uk/2/hi/entertainment/8554786.stm#:~:text=Kathryn%20Bigelow%20has%20become,prizes%2C%20including%20best%20film"
+          "https://www.britannica.com/topic/Paths-of-Glory-film-by-Kubrick"
         ],
-        "checkedAt": "2026-11-18T10:16:43.541Z"
+        "checkedAt": "2026-11-19T13:12:36.866Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "637162531bf863c45ca6c36b",
+      "correctAnswer": "Hodie mihi, cras tibi",
+      "incorrectAnswers": [
+        "Cras es, noster",
+        "Tendit in, ardua virtus",
+        "Vincit, qui patitur"
+      ],
+      "question": {
+        "text": "Which of these Latin phrases translates to 'Today it's me, tomorrow it will be you'?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "topic:latin",
+        "topic:translations",
+        "topic:language"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It is a Latin epitaph that addresses passersby at a grave.",
+      "explanation": "Hodie mihi, cras tibi is a memento mori motto, a reminder that life is finite.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T14:26:24.500Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c347cc59eab6f94f931",
+      "correctAnswer": "The Public Enemy",
+      "incorrectAnswers": [
+        "Rain Man",
+        "The Silence of the Lambs",
+        "All About Eve"
+      ],
+      "question": {
+        "text": "Which film contains the character 'Tom Powers'?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "topic:fictional-characters",
+        "topic:classic-hollywood",
+        "topic:crime-fiction",
+        "era:1930s",
+        "era:20th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "James Cagney plays this gangster in a role that helped establish him as a screen tough guy.",
+      "explanation": "The Public Enemy helped make James Cagney a major star. Its grapefruit-in-the-face scene became one of the era's most remembered movie moments.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/The-Public-Enemy"
+        ],
+        "checkedAt": "2026-11-18T08:39:55.127Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "6242cb8ad543524f1b19c938",
+      "correctAnswer": "A nest",
+      "incorrectAnswers": [
+        "A plump",
+        "A herd",
+        "An unkindness"
+      ],
+      "question": {
+        "text": "What is the word for a group of rabbits?"
+      },
+      "tags": [
+        "category:science",
+        "category:society-and-culture",
+        "animal:animals",
+        "animal:mammals",
+        "animal:rodents-and-small-mammals",
+        "topic:animal-terminology"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Rabbits line a sheltered spot with grass and fur to protect their young.",
+      "explanation": "A nest can refer to a group of young rabbits; a warren is the network of burrows where rabbits live.",
+      "sources": {
+        "urls": [
+          "https://www.almanac.com/animal-group-names#:~:text=A%20nest%20or%20colony%20or%20fluffle%20of%20rabbits"
+        ],
+        "checkedAt": "2026-11-19T11:49:48.332Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c387cc59eab6f950b98",
+      "correctAnswer": "Slayer",
+      "incorrectAnswers": [
+        "Testament",
+        "Megadeth",
+        "Anthrax"
+      ],
+      "question": {
+        "text": "Which American thrash metal band released the studio album 'Divine Intervention'?"
+      },
+      "tags": [
+        "category:music",
+        "music:musicians",
+        "music:heavy-metal",
+        "music:albums"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The band behind “Raining Blood” also released this album.",
+      "explanation": "Divine Intervention was Slayer’s sixth studio album and the first to feature drummer Paul Bostaph.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Divine_Intervention_%28Slayer_album%29&oldid=1378533089#:~:text=Divine%20Intervention%20is%20the,1994%2C%20by%20American%20Recordings"
+        ],
+        "checkedAt": "2026-11-18T18:09:01.013Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "622a1c367cc59eab6f95023b",
+      "correctAnswer": "Durian",
+      "incorrectAnswers": [
+        "Mangosteen",
+        "Lychee",
+        "Dragonfruit"
+      ],
+      "question": {
+        "text": "Which Southeast Asian fruit is notorious for its putrid smell?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "food:fruit",
+        "place:southeast-asia"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "A spiky husk surrounds creamy flesh, and its odor has led to bans in some hotels and transit systems.",
+      "explanation": "Durian’s distinctive odor comes from a mix of volatile compounds, including sulfur-containing ones, while its soft flesh is prized across the region.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-18T15:44:48.104Z"
       }
     }
   ]
