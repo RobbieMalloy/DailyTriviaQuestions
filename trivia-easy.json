@@ -1,247 +1,622 @@
 {
-  "gameDate": "2026-12-04",
+  "gameDate": "2026-12-05",
   "difficulty": "easy",
   "results": [
     {
-      "category": "food_and_drink",
-      "id": "622a1c3b7cc59eab6f95163b",
-      "correctAnswer": "Green",
+      "category": "science",
+      "id": "65056e887a97013de78b5304",
+      "correctAnswer": "Arithmetic",
       "incorrectAnswers": [
-        "Blue",
-        "Yellow",
-        "Red"
+        "Geometry",
+        "Statistics",
+        "Trigonometry"
       ],
       "question": {
-        "text": "What colour is the flesh of an avocado?"
+        "text": "What branch of mathematics focuses on addition, subtraction, division and multiplication?"
       },
       "tags": [
-        "category:food-and-drink",
-        "food:fruit"
+        "category:science",
+        "science:mathematics"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "Its ripe flesh shares the color of spinach leaves.",
-      "explanation": "Green avocado flesh can turn brown after cutting as enzymes react with oxygen in the air.",
+      "hint": "It is the basic number work commonly learned before algebra.",
+      "explanation": "Arithmetic deals with basic numerical calculations; geometry studies shapes, while statistics analyzes data.",
       "sources": {
         "urls": [
-          "https://www.kew.org/plants/avocado#:~:text=From%20Mexico%20and%20Central,its%20edible%2C%20green%2Dfleshed%20fruits"
+          "https://en.wikipedia.org/w/index.php?title=Arithmetic&oldid=1382155750#:~:text=Arithmetic%20is%20an%20elementary,subtraction%2C%20multiplication%2C%20and%20division"
         ],
-        "checkedAt": "2026-11-19T00:31:40.438Z"
+        "checkedAt": "2026-11-20T14:37:35.756Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "639c9da4929b90846f2fc97a",
+      "correctAnswer": "Ramadan",
+      "incorrectAnswers": [
+        "Passover",
+        "Yom Kippur",
+        "Lent"
+      ],
+      "question": {
+        "text": "What is the name for the Islamic fasting period?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "topic:islam",
+        "topic:religion",
+        "event:holidays-and-festivals"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It falls in the ninth month of the Islamic lunar calendar.",
+      "explanation": "During Ramadan, Muslims who are able to fast abstain from food and drink from dawn until sunset; the month ends with Eid al-Fitr.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Ramadan#:~:text=Ramadan%2C%20the%20ninth%20month,of%20fasting%20in%20Islam"
+        ],
+        "checkedAt": "2026-11-19T16:23:38.992Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "65056e957a97013de78b5316",
+      "correctAnswer": "Saffron",
+      "incorrectAnswers": [
+        "Cloves",
+        "Cinnamon",
+        "Pepper"
+      ],
+      "question": {
+        "text": "What is the world's most expensive spice by weight?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "food:herbs-and-spices"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its crimson threads are hand-plucked from the flowers of a purple crocus.",
+      "explanation": "Saffron is made from the dried stigmas of Crocus sativus; each flower yields only a few, making harvesting labor-intensive.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/plant/saffron#:~:text=During%20various%20periods%2C%20saffron,spice%20in%20the%20world"
+        ],
+        "checkedAt": "2026-11-20T14:37:39.971Z"
+      }
+    },
+    {
+      "category": "general_knowledge",
+      "id": "622a1c3d7cc59eab6f951c69",
+      "correctAnswer": "Five Gold Rings",
+      "incorrectAnswers": [
+        "Five Lords a Leaping",
+        "Five Drummers Drumming",
+        "Five Calling Birds"
+      ],
+      "question": {
+        "text": "According to the Christmas song what did my true love give to me on the fifth day of Christmas?"
+      },
+      "tags": [
+        "category:music",
+        "category:society-and-culture",
+        "event:christmas",
+        "event:holidays-and-festivals",
+        "music:song-lyrics"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "A traditional proposal often includes a costly token worn on the hand.",
+      "explanation": "Five Gold Rings is part of a cumulative song: each new verse repeats the gifts from the earlier days.",
+      "sources": {
+        "urls": [
+          "https://genius.com/Relient-k-12-days-of-christmas-lyrics"
+        ],
+        "checkedAt": "2026-11-19T08:10:19.100Z"
       }
     },
     {
       "category": "science",
-      "id": "622a1c397cc59eab6f950fad",
-      "correctAnswer": "Isaac Newton",
+      "id": "622a1c3a7cc59eab6f950ff9",
+      "correctAnswer": "Kidney",
       "incorrectAnswers": [
-        "Charles Darwin",
-        "Galileo Galilei",
-        "Ernest Rutherford"
+        "Liver",
+        "Bladder",
+        "Stomach"
       ],
       "question": {
-        "text": "Which scientist is said to have been inspired to develop his theory of gravity by a falling apple?"
+        "text": "The filtering function of which organ is replaced by dialysis?"
       },
       "tags": [
         "category:science",
-        "category:history",
-        "person:isaac-newton",
-        "person:scientists",
-        "science:physics",
-        "science:forces-and-motion"
+        "science:medicine",
+        "science:human-body",
+        "science:organs-and-systems"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "His laws of motion and gravity became central to classical physics.",
-      "explanation": "Isaac Newton's law of universal gravitation describes the same force pulling an apple toward Earth and keeping planets in orbit.",
+      "hint": "This organ helps regulate fluid balance and removes waste from the blood.",
+      "explanation": "Dialysis uses a machine to remove waste and excess fluid from the blood when the kidneys cannot do so adequately.",
       "sources": {
         "urls": [
-          "https://royalsociety.org/news/2016/11/newton-apple-seeds-come-home-to-the-royal-society#:~:text=Sir%20Isaac%20Newton%2C%20who,revolutionary%20theories%20about%20gravity"
+          "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis#:~:text=Hemodialysis%20is%20a%20treatment,when%20they%20were%20healthy"
         ],
-        "checkedAt": "2026-11-18T22:27:58.269Z"
+        "checkedAt": "2026-11-18T22:28:15.094Z"
       }
     },
     {
       "category": "film_and_tv",
-      "id": "625698849da29df7b05f728c",
-      "correctAnswer": "Spiderman",
+      "id": "622a1c377cc59eab6f9507c5",
+      "correctAnswer": "Harrison Ford",
       "incorrectAnswers": [
-        "Obadiah Stane",
-        "Iron Man",
-        "Hawkeye"
+        "Brad Pitt",
+        "Michael Fassbender",
+        "John Cusack"
       ],
       "question": {
-        "text": "In the Marvel Cinematic Universe, which character is played by Tom Holland?"
+        "text": "Which actor has starred in films including Star Wars and Blade Runner?"
       },
       "tags": [
         "category:film-and-tv",
         "person:actors",
-        "topic:fictional-characters",
-        "topic:superheroes",
-        "work:marvel",
-        "work:marvel-cinematic-universe",
-        "work:spider-man"
+        "person:harrison-ford",
+        "topic:film",
+        "work:star-wars"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "His character is a young New York hero who can cling to walls and sense danger.",
-      "explanation": "Spider-Man first appeared in the Marvel Cinematic Universe in Captain America: Civil War, played by Tom Holland.",
+      "hint": "He also played the adventurous archaeologist Indiana Jones.",
+      "explanation": "Harrison Ford played Han Solo in Star Wars and Rick Deckard in Blade Runner, two of his best-known roles.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Tom_Holland&oldid=1385513536#:~:text=Holland%20achieved%20international%20recognition,America%3A%20Civil%20War%20(2016)"
+          "https://en.wikipedia.org/w/index.php?title=Harrison_Ford&oldid=1385770412"
         ],
-        "checkedAt": "2026-11-19T13:12:07.894Z"
+        "checkedAt": "2026-11-18T17:00:32.705Z"
       }
     },
     {
-      "category": "society_and_culture",
-      "id": "6293eccb7f41d6338b96ef0b",
-      "correctAnswer": "Peter the Great",
+      "category": "film_and_tv",
+      "id": "622a1c367cc59eab6f9501fe",
+      "correctAnswer": "Quentin Tarantino",
       "incorrectAnswers": [
-        "Jean-Jacques Rousseau",
-        "Napoleon",
-        "Rasputin"
+        "Steven Spielberg",
+        "Woody Allen",
+        "Martin Scorsese"
       ],
       "question": {
-        "text": "Which influential historical person was a Russian Emperor?"
+        "text": "Which director directed Pulp Fiction?"
       },
       "tags": [
-        "category:society-and-culture",
-        "category:history",
-        "person:monarchs",
-        "place:russia"
+        "category:film-and-tv",
+        "topic:film",
+        "person:quentin-tarantino",
+        "work:pulp-fiction",
+        "era:1990s",
+        "era:20th-century"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "He founded St. Petersburg and pursued sweeping reforms to Westernize Russia.",
-      "explanation": "Peter the Great founded St. Petersburg and moved Russia’s capital there from Moscow.",
+      "hint": "He also directed Reservoir Dogs and the Kill Bill films.",
+      "explanation": "Quentin Tarantino's Pulp Fiction won the Palme d'Or at the 1994 Cannes Film Festival.",
       "sources": {
         "urls": [
-          "https://britannica.com/biography/Peter-the-Great"
+          "https://en.wikipedia.org/w/index.php?title=Pulp_Fiction&oldid=1386016700#:~:text=Pulp%20Fiction%20is%20a,conceived%20with%20Roger%20Avary"
         ],
-        "checkedAt": "2026-11-19T14:25:22.050Z"
+        "checkedAt": "2026-11-18T15:44:33.034Z"
+      }
+    },
+    {
+      "category": "sport_and_leisure",
+      "id": "65056e127a97013de78b5260",
+      "correctAnswer": "Squash",
+      "incorrectAnswers": [
+        "Rugby",
+        "Baseball",
+        "Basketball"
+      ],
+      "question": {
+        "text": "Which of these sports requires a racket?"
+      },
+      "tags": [
+        "category:sport-and-leisure",
+        "sport:racket-sports",
+        "sport:sports",
+        "sport:sports-rules-and-terms"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Players hit a small ball against the walls of an enclosed court.",
+      "explanation": "Squash is usually played in a four-walled court, where the ball can rebound off the front, side and back walls.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/sports/squash-rackets#:~:text=squash%20rackets%2C%20singles%20or,a%20small%20rubber%20ball"
+        ],
+        "checkedAt": "2026-11-20T14:36:59.474Z"
       }
     },
     {
       "category": "food_and_drink",
-      "id": "622a1c367cc59eab6f950298",
-      "correctAnswer": "Michelin",
+      "id": "624c60d150d1a5e051325a75",
+      "correctAnswer": "Mexico",
       "incorrectAnswers": [
-        "Goodyear",
-        "Pirelli",
-        "Bridgestone"
+        "Bhutan",
+        "Japan",
+        "Brazil"
       ],
       "question": {
-        "text": "Which tire company publishes the famous red guide that awards stars to restaurants?"
+        "text": "Where in the world would you most expect to be served a taco?"
       },
       "tags": [
         "category:food-and-drink",
-        "food:chefs-and-restaurants",
-        "topic:awards-and-honours"
+        "category:geography",
+        "food:world-cuisine",
+        "food:mexican-and-latin-american-cuisine",
+        "place:mexico",
+        "place:north-america",
+        "place:americas",
+        "place:latin-america"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "Its guide began as a way to encourage French motorists to travel more—and wear out their tires.",
-      "explanation": "Michelin first published its guide in 1900 as a free handbook for motorists, with practical travel information as well as places to eat and stay.",
+      "hint": "This handheld dish is a staple of the cuisine known for dishes like mole and tamales.",
+      "explanation": "Tacos are a staple of Mexican cuisine, often made by folding a tortilla around a variety of fillings.",
       "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Michelin_Guide&oldid=1386148926"
-        ],
-        "checkedAt": "2026-11-18T15:45:10.919Z"
+        "urls": [],
+        "checkedAt": "2026-11-19T11:51:04.213Z"
       }
     },
     {
       "category": "history",
-      "id": "6ab4be4b5e1f40ab5b557bf0",
-      "correctAnswer": "The Atlantic Ocean",
+      "id": "6a97ea27c9cbd5256545a737",
+      "correctAnswer": "DVD rentals by mail",
       "incorrectAnswers": [
-        "The Pacific Ocean",
-        "The Indian Ocean",
-        "The Arctic Ocean"
+        "Streaming video",
+        "Blu-ray sales",
+        "TV production"
       ],
       "question": {
-        "text": "In which ocean did the Titanic sink?"
+        "text": "What service did Netflix originally offer when it was founded in 1997?"
       },
       "tags": [
         "category:history",
-        "category:geography",
-        "event:disasters",
-        "event:sinking-of-the-titanic",
-        "place:oceans-and-seas",
-        "topic:ships-and-boats",
-        "topic:transport"
+        "category:society-and-culture",
+        "topic:business",
+        "org:streaming-services",
+        "org:companies",
+        "org:tech-companies",
+        "era:1990s",
+        "era:20th-century"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "Its wreck lies southeast of Newfoundland, off North America's eastern coast.",
-      "explanation": "The Atlantic Ocean was the site of the disaster; Titanic was on its maiden voyage from Southampton to New York.",
+      "hint": "Its early customers received films in Netflix's distinctive red envelopes.",
+      "explanation": "Netflix began with DVD rentals by mail, sending discs to customers who returned them after watching.",
       "sources": {
         "urls": [
-          "https://history.com/articles/titanic#:~:text=Titanic%2C%20a%20luxury%20steamship%2C,during%20its%20maiden%20voyage"
+          "https://www.npr.org/2023/04/18/1170740799/netflix-ends-dvd-by-mail-service#:~:text=Netflix%20is%20poised%20to,considered%20a%20revolutionary%20concept"
         ],
-        "checkedAt": "2026-11-24T21:46:17.468Z"
+        "checkedAt": "2026-11-24T19:12:23.240Z"
       }
     },
     {
-      "category": "society_and_culture",
-      "id": "646089a9de964ebc39016c63",
-      "correctAnswer": "Stork",
+      "category": "music",
+      "id": "6266bc4ab0e62e469cf43e90",
+      "correctAnswer": "Stringed",
       "incorrectAnswers": [
-        "Pelican",
-        "Crane",
-        "Swallow"
+        "Woodwind",
+        "Brass",
+        "Percussion"
       ],
       "question": {
-        "text": "Which bird is associated with delivering babies?"
+        "text": "What type of instrument is a banjo?"
       },
       "tags": [
-        "category:society-and-culture",
-        "category:science",
-        "animal:birds",
-        "animal:animals",
-        "topic:folklore-and-legends"
+        "category:music",
+        "music:instruments"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "European folklore often depicts this long-legged wading bird carrying a newborn in a cloth bundle.",
-      "explanation": "The stork became a familiar symbol of childbirth in European folklore, often depicted carrying a baby in a bundle.",
+      "hint": "Players typically pluck or strum its taut wires over a round resonating body.",
+      "explanation": "The banjo is a stringed instrument; its circular body is often covered by a taut membrane that helps amplify the sound.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T18:25:19.439Z"
+        "urls": [
+          "https://kids.britannica.com/students/article/banjo/316951#:~:text=The%20banjo%20is%20a,instrument%20of%20African%20origin"
+        ],
+        "checkedAt": "2026-11-19T14:24:34.213Z"
       }
     },
     {
-      "category": "arts_and_literature",
-      "id": "64b5a8837282fc9eadbafda3",
-      "correctAnswer": "Stuart Little",
+      "category": "geography",
+      "id": "6461407e4d46e537ca8cd9e0",
+      "correctAnswer": "The Great Wall of China",
       "incorrectAnswers": [
-        "Tom Little",
-        "Jack Little",
-        "Henry Little"
+        "The Panama Canal",
+        "The Golden Gate Bridge",
+        "The Hoover Dam"
       ],
       "question": {
-        "text": "What is the name of E.B. White's adventurous mouse-like boy from a 1945 story?"
+        "text": "Which of these structures stretches for over 4,000 miles, often called the largest building project ever completed?"
       },
       "tags": [
-        "category:arts-and-literature",
-        "topic:fictional-characters",
-        "topic:childrens-books",
-        "topic:literature",
-        "topic:classic-literature",
-        "topic:american-literature",
+        "category:geography",
+        "category:history",
+        "place:china",
+        "place:asia",
+        "place:east-asia",
+        "place:landmarks",
+        "place:ancient-sites",
+        "place:world-heritage-sites",
+        "era:ancient-china"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "A vast chain of ancient fortifications once guarded a northern frontier against incursions.",
+      "explanation": "The Great Wall of China was built and rebuilt by successive dynasties; its full length includes many sections that were never joined into one continuous barrier.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Great-Wall-of-China#:~:text=The%20total%20length%20of,sections%20that%20were%20rebuilt"
+        ],
+        "checkedAt": "2026-11-19T18:25:46.821Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "64e6fd610b79e5bedd55c89a",
+      "correctAnswer": "Its axis",
+      "incorrectAnswers": [
+        "The equator",
+        "The prime meridian",
+        "The tropic of Cancer"
+      ],
+      "question": {
+        "text": "On which imaginary line does the Earth rotate once every 24 hours?"
+      },
+      "tags": [
+        "category:science",
+        "science:earth-science",
+        "science:physics"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It passes through the North and South Poles and is tilted relative to Earth's orbital plane.",
+      "explanation": "Earth's axis is tilted relative to its orbit around the Sun, contributing to the seasons.",
+      "sources": {
+        "urls": [
+          "https://education.nationalgeographic.org/resource/rotation#:~:text=Earth%20spins%20on%20an%20axis"
+        ],
+        "checkedAt": "2026-11-20T14:36:07.464Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c397cc59eab6f950c32",
+      "correctAnswer": "ABBA",
+      "incorrectAnswers": [
+        "In Flames",
+        "HammerFall",
+        "Katatonia"
+      ],
+      "question": {
+        "text": "Which Swedish pop group released the song 'Money, Money, Money'?"
+      },
+      "tags": [
+        "category:music",
+        "music:abba",
+        "music:pop"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The group also won the Eurovision Song Contest with “Waterloo.”",
+      "explanation": "ABBA included “Money, Money, Money” on their 1976 album Arrival.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Money%2C_Money%2C_Money&oldid=1379020153"
+        ],
+        "checkedAt": "2026-11-18T18:09:37.230Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "65056e437a97013de78b52a4",
+      "correctAnswer": "Johann Sebastian",
+      "incorrectAnswers": [
+        "Josef Siegfried",
+        "Jürgen Siegismund",
+        "Jochen Simon"
+      ],
+      "question": {
+        "text": "What do the initials J. S. in J. S. Bach's name stand for?"
+      },
+      "tags": [
+        "category:music",
+        "music:classical",
+        "music:composers",
+        "topic:abbreviations-and-acronyms"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "explanation": "Johann Sebastian Bach came from a large musical family; several of his relatives were also musicians and composers.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-20T14:37:14.557Z"
+      }
+    },
+    {
+      "category": "general_knowledge",
+      "id": "622a1c367cc59eab6f950079",
+      "correctAnswer": "Washington DC",
+      "incorrectAnswers": [
+        "New York City",
+        "Brussels",
+        "Geneva"
+      ],
+      "question": {
+        "text": "Where is Capitol Hill?"
+      },
+      "tags": [
+        "category:general-knowledge",
+        "category:geography",
+        "place:landmarks",
+        "place:washington-dc",
+        "place:united-states",
+        "place:north-america",
+        "place:americas",
+        "place:mid-atlantic"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The U.S. Congress meets in the neighborhood around the nation’s legislative building.",
+      "explanation": "Washington, DC is the U.S. capital and home to the Capitol building, where Congress meets.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Capitol_Hill&oldid=1375328821#:~:text=Capitol%20Hill%20is%20a,Northeast%20and%20Southeast%20quadrants"
+        ],
+        "checkedAt": "2026-11-18T14:42:50.530Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "622a1c377cc59eab6f950511",
+      "correctAnswer": "the immune system",
+      "incorrectAnswers": [
+        "living tissues",
+        "eggs",
+        "the laws and phenomena of aqueous vapors"
+      ],
+      "question": {
+        "text": "What is Immunology the study of?"
+      },
+      "tags": [
+        "category:science",
+        "science:biology",
+        "science:medicine",
+        "science:organs-and-systems",
+        "topic:ologies-and-phobias"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its researchers study how vaccines help the body resist disease.",
+      "explanation": "The immune system includes cells and molecules that defend the body against infection; immunology also helps explain allergies and how vaccines work.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Immunology&oldid=1381267463#:~:text=Immunology%20is%20a%20branch,systems%20in%20all%20organisms"
+        ],
+        "checkedAt": "2026-11-18T16:59:17.929Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c347cc59eab6f94f8bb",
+      "correctAnswer": "Harrison Ford",
+      "incorrectAnswers": [
+        "Marlon Brando",
+        "Samuel L. Jackson",
+        "Al Pacino"
+      ],
+      "question": {
+        "text": "Which actor played the role of Indiana Jones in Raiders of the Lost Ark?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "work:indiana-jones",
+        "person:actors"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He also played Han Solo in the original Star Wars trilogy.",
+      "explanation": "Harrison Ford also played Han Solo in Star Wars; Raiders of the Lost Ark was directed by Steven Spielberg.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Raiders-of-the-Lost-Ark#:~:text=In%20Raiders%20of%20the,is%20the%20main%20character"
+        ],
+        "checkedAt": "2026-11-18T08:00:57.438Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c347cc59eab6f94fbdb",
+      "correctAnswer": "\"This is the day you will always remember as the day you almost caught Captain Jack Sparrow!\"",
+      "incorrectAnswers": [
+        "\"My precious.\"",
+        "\"I'll get you, my pretty, and your little dog, too!\"",
+        "\"Keep your friends close, but your enemies closer.\""
+      ],
+      "question": {
+        "text": "Which of these quotes is from the film 'Pirates of the Caribbean: The Curse of the Black Pearl'?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "topic:film-quotes",
+        "work:pirates-of-the-caribbean"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Johnny Depp's eccentric pirate boasts while escaping a public execution.",
+      "explanation": "The line is spoken by Jack Sparrow, played by Johnny Depp. The film follows Sparrow's efforts to reclaim his ship, the Black Pearl, with Will Turner and Elizabeth Swann caught up in the adventure.",
+      "sources": {
+        "urls": [
+          "https://screenrant.com/best-jack-sparrow-quotes-from-every-pirates-of-the-caribbean-movie"
+        ],
+        "checkedAt": "2026-11-18T10:19:46.590Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "65056eb27a97013de78b533e",
+      "correctAnswer": "Orson Welles",
+      "incorrectAnswers": [
+        "Billy Wilder",
+        "Howard Hawks",
+        "Carol Reed"
+      ],
+      "question": {
+        "text": "Who was the director of the film \"Citizen Kane\"?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "topic:classic-hollywood",
+        "person:film-directors",
         "era:1940s",
         "era:20th-century"
       ],
@@ -249,714 +624,327 @@
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "One adventure takes him sailing a small boat in Central Park's model-boat pond.",
-      "explanation": "Stuart Little was E.B. White's first children's book; he later wrote Charlotte's Web and The Trumpet of the Swan.",
+      "hint": "The director also played the newspaper tycoon at the center of the story.",
+      "explanation": "Orson Welles co-wrote the screenplay with Herman J. Mankiewicz; they won the film's only Academy Award.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/Stuart-Little"
+          "https://www.britannica.com/topic/Citizen-Kane#:~:text=Citizen%20Kane%2C%20American%20film,in%20the%20lead%20role"
         ],
-        "checkedAt": "2026-11-20T14:35:08.441Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c357cc59eab6f94fd67",
-      "correctAnswer": "Mozart",
-      "incorrectAnswers": [
-        "Beethoven",
-        "Liszt",
-        "Wagner"
-      ],
-      "question": {
-        "text": "Which composer's life story is told in the 1984 film 'Amadeus'?"
-      },
-      "tags": [
-        "category:music",
-        "category:film-and-tv",
-        "music:classical",
-        "music:composers",
-        "music:wolfgang-amadeus-mozart",
-        "topic:film",
-        "era:1980s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The film takes its title from one of the composer's given names.",
-      "explanation": "Mozart is commonly known as Wolfgang Amadeus Mozart. The film adapts Peter Shaffer's play and portrays a rivalry with court composer Antonio Salieri, though its story takes liberties with history.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T13:28:38.611Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "647a125855463d5ce2994fc9",
-      "correctAnswer": "Kentucky Fried Chicken",
-      "incorrectAnswers": [
-        "McDonald's",
-        "Burger King",
-        "Taco Bell"
-      ],
-      "question": {
-        "text": "Which fast food chain advertises with the slogan\"'It's finger lickin' good!\"?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "food:fast-food",
-        "topic:advertising-and-slogans"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its founder, Colonel Sanders, became the white-suited face of a brand famous for bucket meals.",
-      "explanation": "Kentucky Fried Chicken was built around Sanders's fried-chicken recipe, and his image remains closely associated with the chain.",
-      "sources": {
-        "urls": [
-          "https://reuters.com/article/us-kentuckyfriedchicken-marketing-idUSKBN25L15C#:~:text=Kentucky%20Fried%20Chicken%20is,%22it's%20finger%20lickin'%20good%22"
-        ],
-        "checkedAt": "2026-11-19T20:37:17.375Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "65056e1b7a97013de78b526c",
-      "correctAnswer": "Cat",
-      "incorrectAnswers": [
-        "Dog",
-        "Donkey",
-        "Pig"
-      ],
-      "question": {
-        "text": "Siamese and Burmese are breeds of which animal?"
-      },
-      "tags": [
-        "category:science",
-        "animal:cats",
-        "animal:mammals",
-        "animal:animals",
-        "animal:pets"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The Siamese is famous for blue eyes and dark points, while the Burmese often has a glossy, solid-colored coat.",
-      "explanation": "Cats of the Siamese breed commonly have blue eyes and color-point coats, while Burmese cats typically have short, glossy coats.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-20T14:37:02.286Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "646b3ec40361c7fb32d6b6cb",
-      "correctAnswer": "Blue",
-      "incorrectAnswers": [
-        "Green",
-        "Yellow",
-        "Red"
-      ],
-      "question": {
-        "text": "What color are Smurfs?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "category:society-and-culture",
-        "topic:fictional-characters",
-        "topic:animated-tv",
-        "topic:pop-culture",
-        "topic:colours"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Their skin matches the color of a clear daytime sky.",
-      "explanation": "Blue is the Smurfs’ signature skin color. Belgian cartoonist Peyo created the characters, who are usually shown wearing white hats and pants.",
-      "sources": {
-        "urls": [
-          "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/peyo#:~:text=The%20Smurfs%20were%20blue,who%20populate%20Norse%20folklore"
-        ],
-        "checkedAt": "2026-11-19T20:35:41.341Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "6ac09d6f796cdd6eefed56f9",
-      "correctAnswer": "Koalas",
-      "incorrectAnswers": [
-        "Wombats",
-        "Opossums",
-        "Kangaroos"
-      ],
-      "question": {
-        "text": "Which tree-dwelling marsupial sleeps for up to 20 hours a day?"
-      },
-      "tags": [
-        "category:science",
-        "animal:animals",
-        "animal:mammals",
-        "animal:australian-wildlife",
-        "animal:animal-behaviour"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its diet consists almost entirely of eucalyptus leaves, which provide little energy.",
-      "explanation": "Koalas conserve energy by sleeping for long periods; their eucalyptus-leaf diet is low in energy and takes time to digest.",
-      "sources": {
-        "urls": [
-          "https://worldanimalprotection.org.au/education/animal-facts/koalas#:~:text=In%20the%20wild%2C%20koalas,eating%20difficult%2Dto%2Ddigest%20eucalypt%20leaves"
-        ],
-        "checkedAt": "2026-11-24T21:46:57.078Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "6acdbd87772de49528170fef",
-      "correctAnswer": "Potato",
-      "incorrectAnswers": [
-        "Maize",
-        "Cassava",
-        "Rice"
-      ],
-      "question": {
-        "text": "Which staple vegetable was first domesticated in the Andes of South America?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "category:science",
-        "food:vegetables",
-        "place:andes",
-        "place:south-america"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It is the vegetable sliced into strips to make French fries.",
-      "explanation": "Potatoes were introduced to Europe in the 16th century and eventually became a staple crop there.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/plant/potato#:~:text=Potatoes%20are%20thought%20to,over%207%2C000%20years%20ago"
-        ],
-        "checkedAt": "2026-11-24T21:47:39.273Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c347cc59eab6f94fbaf",
-      "correctAnswer": "\"Mr. Brightside\" by The Killers",
-      "incorrectAnswers": [
-        "\"SpongeBob SquarePants Theme\" by Painty the Pirate",
-        "\"Hooked on a Feeling\" by B.J. Thomas",
-        "\"Let's Go Crazy\" by Prince and The Revolution"
-      ],
-      "question": {
-        "text": "Which song begins with the lyrics: \"Coming out of my cage / And I've been doing just fine...\"?"
-      },
-      "tags": [
-        "category:music",
-        "music:song-lyrics",
-        "music:indie-and-alternative"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its chorus centers on jealousy and became a staple of early-2000s rock radio.",
-      "explanation": "Mr. Brightside was The Killers' debut single and later appeared on their album Hot Fuss.",
-      "sources": {
-        "urls": [
-          "https://songfacts.com/lyrics/the-killers/mr-brightside"
-        ],
-        "checkedAt": "2026-11-19T00:30:56.519Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "622a1c347cc59eab6f94f9c4",
-      "correctAnswer": "William J. Clinton",
-      "incorrectAnswers": [
-        "Rutherford B. Hayes",
-        "Woodrow Wilson",
-        "Dwight Eisenhower"
-      ],
-      "question": {
-        "text": "Who was the 42nd president of the USA, in term during the period 1993–2001?"
-      },
-      "tags": [
-        "category:history",
-        "category:society-and-culture",
-        "person:us-presidents",
-        "topic:american-history",
-        "topic:politics",
-        "place:united-states",
-        "place:north-america",
-        "place:americas",
-        "era:1990s",
-        "era:20th-century",
-        "era:21st-century",
-        "era:2000s"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Before entering the White House, he was governor of Arkansas and played saxophone.",
-      "explanation": "William J. Clinton served as governor of Arkansas before becoming president.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/Bill-Clinton#:~:text=Bill%20Clinton%20was%20the,the%20United%20States%20(1993%E2%80%932001)"
-        ],
-        "checkedAt": "2026-11-18T08:59:30.791Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "63d9530a168979b94b2e4f85",
-      "correctAnswer": "Friends",
-      "incorrectAnswers": [
-        "Seinfeld",
-        "The Simpsons",
-        "Frasier"
-      ],
-      "question": {
-        "text": "Which popular '90s show featured the character of Ross Geller?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:television",
-        "topic:sitcoms",
-        "topic:american-tv",
-        "work:friends",
-        "era:1990s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The sitcom followed six young adults navigating life and relationships in New York City.",
-      "explanation": "Friends ran for ten seasons, and Ross Geller was played by David Schwimmer.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/David-Schwimmer#:~:text=David%20Schwimmer%20became%20widely,Geller%20on%20Friends%20(1994%E2%80%932004)"
-        ],
-        "checkedAt": "2026-11-19T16:25:13.925Z"
-      }
-    },
-    {
-      "category": "general_knowledge",
-      "id": "65056e547a97013de78b52bc",
-      "correctAnswer": "India",
-      "incorrectAnswers": [
-        "Japan",
-        "Russia",
-        "France"
-      ],
-      "question": {
-        "text": "Where do women traditionally wear a sari?"
-      },
-      "tags": [
-        "category:geography",
-        "category:society-and-culture",
-        "place:india",
-        "place:asia",
-        "place:south-asia",
-        "topic:fashion",
-        "topic:customs-and-traditions"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The country is home to Bollywood and the Taj Mahal.",
-      "explanation": "Sari styles vary across India, with regional differences in draping and textile traditions.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/sari#:~:text=sari%2C%20principal%20outer%20garment,of%20the%20Indian%20subcontinent"
-        ],
-        "checkedAt": "2026-11-20T14:37:21.580Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "622a1c377cc59eab6f95048d",
-      "correctAnswer": "snakes",
-      "incorrectAnswers": [
-        "disease classification",
-        "prehistoric metaphytes",
-        "society"
-      ],
-      "question": {
-        "text": "What is Serpentology the study of?"
-      },
-      "tags": [
-        "category:science",
-        "animal:animals",
-        "animal:reptiles",
-        "animal:snakes",
-        "topic:ologies-and-phobias"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its subject is a group of limbless reptiles that shed their skin.",
-      "explanation": "Serpentology concerns snakes; the broader discipline of herpetology covers reptiles and amphibians.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T16:58:55.932Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94fbeb",
-      "correctAnswer": "\"I have had it with these mother—— snakes on this mother—— plane!\"",
-      "incorrectAnswers": [
-        "\"Not my tempo.\"",
-        "\"Oh, Jerry, don't let's ask for the moon. We have the stars.\"",
-        "\"Tell 'em to go out there with all they got and win just one for the Gipper.\""
-      ],
-      "question": {
-        "text": "Which of these quotes is from the film 'Snakes on a Plane'?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:film-quotes",
-        "topic:horror"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Samuel L. Jackson delivers the film’s famously furious, profanity-heavy catchphrase.",
-      "explanation": "The line is “I have had it with these mother—— snakes on this mother—— plane!” Samuel L. Jackson delivers it as FBI agent Neville Flynn, and it became the film's signature catchphrase.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T10:19:51.990Z"
+        "checkedAt": "2026-11-20T14:37:50.879Z"
       }
     },
     {
       "category": "arts_and_literature",
-      "id": "65056ec57a97013de78b535a",
-      "correctAnswer": "Turkey",
+      "id": "69a561b103d8987f10a83b15",
+      "correctAnswer": "Sleeping Beauty",
       "incorrectAnswers": [
-        "Greece",
-        "Italy",
-        "Egypt"
+        "Alice",
+        "Rapunzel",
+        "Snow White"
       ],
       "question": {
-        "text": "In which country is the Hagia Sophia located?"
+        "text": "Which fairy tale character falls asleep for a hundred years after pricking her finger?"
       },
       "tags": [
         "category:arts-and-literature",
+        "topic:fairy-tales",
+        "topic:fictional-characters"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "A spindle on a spinning wheel triggers the enchanted sleep in her story.",
+      "explanation": "Sleeping Beauty is called Briar Rose in the Brothers Grimm version, where a thorn hedge surrounds the castle until the spell ends.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-24T00:00:04.212Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c397cc59eab6f950d2e",
+      "correctAnswer": "The Beatles",
+      "incorrectAnswers": [
+        "Oasis",
+        "Led Zeppelin",
+        "The Clash"
+      ],
+      "question": {
+        "text": "Which English rock band released the song 'Hey Jude'?"
+      },
+      "tags": [
+        "category:music",
+        "music:the-beatles",
+        "music:rock"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Paul McCartney wrote the song to comfort John Lennon's young son during his parents' separation.",
+      "explanation": "The Beatles released the song in 1968, and its nearly seven-minute length made it unusually long for a hit single.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Hey_Jude&oldid=1385498556#:~:text=%22Hey%20Jude%22%20is%20a,single%20in%20August%201968"
+        ],
+        "checkedAt": "2026-11-18T18:10:16.148Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "65056df87a97013de78b523b",
+      "correctAnswer": "Vatican City",
+      "incorrectAnswers": [
+        "Andorra",
+        "Monaco",
+        "Luxembourg"
+      ],
+      "question": {
+        "text": "Where does the Pope reside?"
+      },
+      "tags": [
+        "category:society-and-culture",
         "category:geography",
-        "place:landmarks",
-        "place:religious-buildings",
-        "place:turkey",
-        "place:asia",
-        "place:middle-east",
+        "topic:religion",
+        "topic:christianity",
+        "person:religious-figures",
+        "place:european-microstates",
         "place:europe"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "Its home city, Istanbul, was once known as Constantinople.",
-      "explanation": "Turkey is home to Hagia Sophia in Istanbul; the landmark has served as both a Christian church and a Muslim mosque.",
+      "hint": "The tiny sovereign state is entirely surrounded by Italy’s capital, Rome.",
+      "explanation": "Vatican City is the world’s smallest independent state by area and contains St. Peter’s Basilica.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/Hagia-Sophia#:~:text=As%20Turkey%E2%80%99s%20most%20popular,remains%20open%20to%20visitors"
+          "https://en.wikipedia.org/w/index.php?title=Apostolic_Palace&oldid=1375321309#:~:text=The%20Apostolic%20Palace%20is,located%20in%20Vatican%20City"
         ],
-        "checkedAt": "2026-11-20T16:26:08.322Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "625698509da29df7b05f727f",
-      "correctAnswer": "Samuel L. Jackson",
-      "incorrectAnswers": [
-        "Paul Rudd",
-        "Clark Gregg",
-        "Tom Hiddleston"
-      ],
-      "question": {
-        "text": "Which actor plays the role of Nick Fury in the Marvel Cinematic Universe?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "person:actors",
-        "work:marvel",
-        "work:marvel-cinematic-universe",
-        "topic:film",
-        "topic:superheroes"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He played Jules Winnfield in Pulp Fiction.",
-      "explanation": "The MCU's Nick Fury was modeled on Samuel L. Jackson's likeness in Marvel's Ultimate comics, years before Jackson played the character onscreen.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/Samuel-L-Jackson#:~:text=Jackson%20is%20also%20recognized,the%20Marvel%20Cinematic%20Universe",
-          "https://variety.com/2023/tv/features/secret-invasion-samuel-l-jackson-black-nick-fury-1235657493"
-        ],
-        "checkedAt": "2026-11-19T11:52:07.726Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "62573efd9da29df7b05f7380",
-      "correctAnswer": "A man becomes concerned for his Jewish workforce after witnessing their persecution by the Nazis.",
-      "incorrectAnswers": [
-        "In order to power the city, beasts have to scare children so that they scream.",
-        "A girl wanders into a world ruled by gods, witches, and spirits, where humans are changed into beasts.",
-        "King Arthur and his Knights embark on a search for a religious relic."
-      ],
-      "question": {
-        "text": "What is the plot of the movie Schindler's List?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:film-plots",
-        "event:world-war-ii",
-        "event:the-holocaust"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Directed by Spielberg in black and white.",
-      "explanation": "Schindler's List (1993, dir. Steven Spielberg) tells how Oskar Schindler saved Jews employed in his factories.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Schindler%27s_List&oldid=1385972883"
-        ],
-        "checkedAt": "2026-11-19T13:12:23.216Z"
+        "checkedAt": "2026-11-20T14:36:50.695Z"
       }
     },
     {
       "category": "arts_and_literature",
-      "id": "622a1c3b7cc59eab6f9513b2",
-      "correctAnswer": "The Hobbit",
+      "id": "622a1c3c7cc59eab6f951797",
+      "correctAnswer": "Lord Voldemort",
       "incorrectAnswers": [
-        "Charlotte's Web",
-        "Alice's Adventures in Wonderland",
-        "Bluebeard"
+        "Lord Darkmoor",
+        "Lord Moribund",
+        "Lord Doit Chagrin"
       ],
       "question": {
-        "text": "In which book does 'Bilbo Baggins' appear?"
+        "text": "Which is the name of the villain in the Harry Potter series?"
       },
       "tags": [
         "category:arts-and-literature",
+        "category:film-and-tv",
         "topic:fictional-characters",
-        "topic:literature",
         "topic:fantasy",
         "topic:childrens-books",
-        "work:middle-earth"
+        "topic:young-adult-fiction",
+        "work:harry-potter"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "Tolkien's fantasy follows a comfort-loving adventurer drawn into a quest alongside a company of dwarves.",
-      "explanation": "In The Hobbit, Bilbo joins Thorin's company on a quest to reclaim their mountain home from the dragon Smaug.",
+      "hint": "His birth name was Tom Marvolo Riddle.",
+      "explanation": "Lord Voldemort forms his chosen name from the letters of his full birth name, Tom Marvolo Riddle.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/The-Hobbit#:~:text=The%20unwilling%20hero%20of,by%20the%20dragon%20Smaug"
+          "https://en.wikipedia.org/w/index.php?title=Voldemort&oldid=1383842661"
         ],
-        "checkedAt": "2026-11-19T00:31:16.280Z"
+        "checkedAt": "2026-11-19T00:32:01.099Z"
       }
     },
     {
       "category": "sport_and_leisure",
-      "id": "64730759cf09068746f63758",
-      "correctAnswer": "Triple jump",
+      "id": "622a1c357cc59eab6f950023",
+      "correctAnswer": "Boxing",
       "incorrectAnswers": [
-        "Long jump",
-        "High jump",
-        "Pole vault"
+        "Rugby",
+        "Cricket",
+        "Football"
       ],
       "question": {
-        "text": "Which athletics event consists of a hop, a step and a jump?"
+        "text": "With which sport is Muhammad Ali associated?"
       },
       "tags": [
         "category:sport-and-leisure",
-        "sport:athletics",
-        "sport:sports"
+        "sport:boxing",
+        "sport:combat-sports",
+        "sport:sports",
+        "person:sportspeople",
+        "person:muhammad-ali"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "It has three phases.",
-      "explanation": "The triple jump consists of a hop, a step and a jump, performed in sequence after a run-up.",
+      "hint": "He became a three-time world heavyweight champion and was nicknamed “The Greatest.”",
+      "explanation": "Boxing made Muhammad Ali a world-famous heavyweight champion; he also won Olympic gold as an amateur.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/sports/triple-jump#:~:text=triple%20jump%2C%20event%20in,with%20both%20feet%20together"
+          "https://www.britannica.com/biography/Muhammad-Ali-boxer#:~:text=Muhammad%20Ali%20was%20one,on%20three%20separate%20occasions"
         ],
-        "checkedAt": "2026-11-19T20:36:07.240Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "623b5859fd6c701a921183b3",
-      "correctAnswer": "Australia",
-      "incorrectAnswers": [
-        "China",
-        "Italy",
-        "France"
-      ],
-      "question": {
-        "text": "In which country would you find the Sydney Opera House?"
-      },
-      "tags": [
-        "category:geography",
-        "place:australia",
-        "place:oceania",
-        "place:australasia",
-        "place:landmarks"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Sydney lies on the southeastern coast of the world's smallest continent.",
-      "explanation": "Australia is home to the landmark, whose sail-like roof shells were designed by Danish architect Jørn Utzon.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Sydney-Opera-House#:~:text=The%20Sydney%20Opera%20House%2C,buildings%20in%20the%20world"
-        ],
-        "checkedAt": "2026-11-19T10:33:02.350Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "646339ce01d576cfac3aa3ba",
-      "correctAnswer": "Carol",
-      "incorrectAnswers": [
-        "Blessing",
-        "Chant",
-        "Anthem"
-      ],
-      "question": {
-        "text": "What is the general term for a Christmas song or hymn?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:music",
-        "event:christmas",
-        "event:holidays-and-festivals"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Groups often sing these festive songs while going door to door during the holidays.",
-      "explanation": "Carols are festive songs often associated with Christmas, and the tradition of caroling includes singing them in groups.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T20:35:36.726Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "622a1c367cc59eab6f9500f1",
-      "correctAnswer": "Thor",
-      "incorrectAnswers": [
-        "Odin",
-        "Baldur",
-        "Heimdall"
-      ],
-      "question": {
-        "text": "Which Norse god of thunder wields the hammer Mjölnir?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "topic:norse-mythology",
-        "topic:mythology"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "A Marvel superhero shares his name.",
-      "explanation": "Thor is the Norse god of thunder, known for wielding the hammer Mjölnir.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Thor&oldid=1385983252#:~:text=Thor%20wields%20the%20hammer,owns%20the%20staff%20Gr%C3%AD%C3%B0arv%C3%B6lr"
-        ],
-        "checkedAt": "2026-11-18T14:43:24.807Z"
+        "checkedAt": "2026-11-18T14:42:25.067Z"
       }
     },
     {
       "category": "science",
-      "id": "65056ee67a97013de78b5388",
-      "correctAnswer": "Bones",
+      "id": "622a1c3e7cc59eab6f95224c",
+      "correctAnswer": "Hot",
       "incorrectAnswers": [
-        "Blood",
-        "Skin",
-        "Brain"
+        "Wet",
+        "Windy",
+        "Dark"
       ],
       "question": {
-        "text": "What part of the body is affected by osteoporosis?"
+        "text": "In what conditions do thermophilous plants thrive?"
       },
       "tags": [
         "category:science",
-        "science:medicine",
-        "science:diseases",
-        "science:human-body",
-        "science:skeleton-and-muscles"
+        "science:botany",
+        "science:biology",
+        "science:ecology-and-environment"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "The condition weakens the body's rigid framework, making fractures more likely.",
-      "explanation": "Osteoporosis reduces bone density, leaving bones more fragile and prone to fractures.",
+      "hint": "They are adapted to habitats near volcanic vents and other geothermal sites.",
+      "explanation": "Thermophilous means adapted to high temperatures, so thermophilous plants thrive in hot conditions.",
       "sources": {
-        "urls": [
-          "https://www.britannica.com/science/osteoporosis#:~:text=osteoporosis%2C%20disease%20characterized%20by,fractures%20from%20minor%20stresses"
-        ],
-        "checkedAt": "2026-11-20T16:26:19.366Z"
+        "urls": [],
+        "checkedAt": "2026-11-19T08:10:34.826Z"
       }
     },
     {
-      "category": "food_and_drink",
-      "id": "648888605dba6c873ef6503d",
-      "correctAnswer": "French toast",
+      "category": "music",
+      "id": "622a1c357cc59eab6f94ff3c",
+      "correctAnswer": "Michael Jackson",
       "incorrectAnswers": [
-        "Melba toast",
-        "Flatbread",
-        "Egg bathed toast"
+        "Prince",
+        "Stevie Wonder",
+        "Lionel Richie"
       ],
       "question": {
-        "text": "What is the name of the dish made by dipping bread in a mixture of eggs and milk and frying until golden brown?"
+        "text": "Which American singer, songwriter and dancer released the song 'Don't Stop 'Til You Get Enough'?"
       },
       "tags": [
-        "category:food-and-drink",
-        "food:breakfast",
-        "food:cooking"
+        "category:music",
+        "music:michael-jackson",
+        "music:pop"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "It is often served for breakfast with maple syrup, fruit, or powdered sugar.",
-      "explanation": "French toast is also known as pain perdu, meaning “lost bread,” because it is a traditional way to use stale bread.",
+      "hint": "The disco hit appears on the album Off the Wall, produced by Quincy Jones.",
+      "explanation": "Michael Jackson wrote and produced the song, which became his first solo No. 1 on the Billboard Hot 100 since Ben.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Don%27t_Stop_%27Til_You_Get_Enough&oldid=1386272289#:~:text=%22Don't%20Stop%20'Til%20You,100%20chart%20following%20%22Ben%22"
+        ],
+        "checkedAt": "2026-11-18T14:41:46.747Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "69887588fd433abab5501fa2",
+      "correctAnswer": "Number One Observatory Circle",
+      "incorrectAnswers": [
+        "Blair House",
+        "Camp David",
+        "Gracie Mansion"
+      ],
+      "question": {
+        "text": "What is the official residence of the Vice President of the United States called?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "category:general-knowledge",
+        "topic:politics",
+        "topic:us-politics",
+        "place:washington-dc",
+        "place:united-states",
+        "place:north-america",
+        "place:americas",
+        "place:mid-atlantic"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its address refers to an astronomical facility.",
+      "explanation": "Number One Observatory Circle, on the grounds of the US Naval Observatory in Washington, DC, has been the official vice-presidential residence since 1974.",
+      "sources": {
+        "urls": [
+          "https://georgewbush-whitehouse.archives.gov/history/life/vpresidence.html#:~:text=The%20house%20was%20%22taken,of%20the%20Vice%20President"
+        ],
+        "checkedAt": "2026-11-23T16:09:03.500Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "64e6fd5e0b79e5bedd55c878",
+      "correctAnswer": "New Kids on the Block",
+      "incorrectAnswers": [
+        "New Edition",
+        "New Order",
+        "New Radicals"
+      ],
+      "question": {
+        "text": "Jonathan Knight, a member of which 'New' group that has been singing for 30 years, has publicly talked about his panic attacks?"
+      },
+      "tags": [
+        "category:music",
+        "music:musicians",
+        "music:boy-bands-and-girl-groups",
+        "music:pop"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The Boston boy band had hits such as “Hangin’ Tough” and “Step by Step.”",
+      "explanation": "New Kids on the Block formed in Boston and includes Jonathan’s younger brother Jordan Knight, who became the group’s lead singer.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Jonathan_Knight&oldid=1383792356#:~:text=He%20is%20best%20known,Kids%20on%20the%20Block"
+        ],
+        "checkedAt": "2026-11-20T14:35:59.742Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "64f6d9b9660c3a8d960101e4",
+      "correctAnswer": "The Mona Lisa",
+      "incorrectAnswers": [
+        "The Starry Night",
+        "The Birth of Venus",
+        "The Last Supper"
+      ],
+      "question": {
+        "text": "Which painting is also known as \"La Gioconda\"?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "topic:art",
+        "topic:painting",
+        "work:mona-lisa"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Leonardo da Vinci painted this famous portrait of a woman with an enigmatic smile.",
+      "explanation": "The Mona Lisa is commonly identified as a portrait of Lisa Gherardini, whose husband was the Florentine merchant Francesco del Giocondo.",
       "sources": {
         "urls": [],
-        "checkedAt": "2026-11-19T22:21:04.136Z"
+        "checkedAt": "2026-11-20T14:36:26.800Z"
       }
     }
   ]
