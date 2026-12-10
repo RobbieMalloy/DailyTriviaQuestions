@@ -1,556 +1,86 @@
 {
-  "gameDate": "2026-12-09",
+  "gameDate": "2026-12-10",
   "difficulty": "random",
   "results": [
     {
-      "category": "general_knowledge",
-      "id": "622a1c377cc59eab6f95046f",
-      "correctAnswer": "We Three Kings",
+      "category": "science",
+      "id": "622a1c377cc59eab6f95058a",
+      "correctAnswer": "Life",
       "incorrectAnswers": [
-        "I Saw Three Ships",
-        "Once In Royal David's City",
-        "Good King Wenceslas"
+        "Bell ringing",
+        "Rheumatic diseases",
+        "Syphilis"
       ],
       "question": {
-        "text": "In which Christmas carol do the words \"Myrrh is mine, its bitter perfume breathes a life of gathering gloom\" appear?"
+        "text": "What is biology the study of?"
       },
       "tags": [
-        "category:music",
-        "music:song-lyrics",
-        "event:christmas"
+        "category:science",
+        "science:biology",
+        "topic:ologies-and-phobias"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It covers plants, animals, microbes, and how they function.",
+      "explanation": "Biology's name comes from Greek roots meaning “life” and “study.”",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/science/biology#:~:text=Biology%20is%20a%20branch,and%20their%20vital%20processes"
+        ],
+        "checkedAt": "2026-11-18T16:59:40.998Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "622a1c3c7cc59eab6f9519ea",
+      "correctAnswer": "Jack Swigert",
+      "incorrectAnswers": [
+        "Buzz Aldrin",
+        "Sally Ride",
+        "John Glen"
+      ],
+      "question": {
+        "text": "What Apollo 13 astronaut contacted Mission Control with the words, \"Houston, we've had a problem\"?"
+      },
+      "tags": [
+        "category:history",
+        "category:science",
+        "event:moon-landings",
+        "era:1970s",
+        "era:20th-century",
+        "person:astronauts",
+        "science:space-exploration",
+        "topic:famous-quotes"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The carol names the visitors who brought gold, frankincense, and myrrh to the infant Jesus.",
-      "explanation": "We Three Kings uses myrrh as a symbol of the suffering and death traditionally associated with Jesus’ future.",
+      "hint": "He was serving as Apollo 13's command module pilot during the emergency.",
+      "explanation": "Jack Swigert radioed Mission Control after an oxygen tank failed; Jim Lovell then repeated the problem report.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T16:58:52.493Z"
+        "urls": [
+          "https://www.nasa.gov/missions/apollo/the-hard-won-triumph-of-the-apollo-13-mission-45-years-later/#:~:text=%E2%80%9CHouston%2C%20we%E2%80%99ve%20had%20a,(now%20Johnson%20Space%20Center)"
+        ],
+        "checkedAt": "2026-11-19T00:33:04.576Z"
       }
     },
     {
       "category": "society_and_culture",
-      "id": "639c9db0929b90846f2fc994",
-      "correctAnswer": "Brahma",
+      "id": "6477bad7550bc819ad646b45",
+      "correctAnswer": "Semaphore",
       "incorrectAnswers": [
-        "Vishnu",
-        "Brihaspati",
-        "Krishna"
+        "Telegraph",
+        "Morse Code",
+        "Esperanto"
       ],
       "question": {
-        "text": "What is the name of the Hindu god of creation?"
+        "text": "What is the name of a system of communication using flags, in which arm position is crucial in conveying meaning?"
       },
       "tags": [
         "category:society-and-culture",
-        "topic:hinduism",
-        "topic:religion"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Traditional images show this deity with four faces, each turned toward a different direction.",
-      "explanation": "Brahma is commonly depicted with four heads, symbolizing his ability to see in all directions.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Brahma-Hindu-god#:~:text=Brahma%2C%20one%20of%20the,for%20his%20religious%20wisdom"
-        ],
-        "checkedAt": "2026-11-19T16:23:43.169Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "65056fa87a97013de78b5494",
-      "correctAnswer": "Universal Serial Bus",
-      "incorrectAnswers": [
-        "Unified Speed Bus",
-        "Uniform Serial Bus",
-        "Ultra-high Speed Bus"
-      ],
-      "question": {
-        "text": "For what does USB stand?"
-      },
-      "tags": [
-        "category:science",
-        "category:general-knowledge",
-        "topic:abbreviations-and-acronyms",
-        "science:computing",
-        "science:technology"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The initials name the computer connection standard used by mice, keyboards, and flash drives.",
-      "explanation": "Universal Serial Bus can carry electrical power as well as data, which is why USB connections can charge many devices.",
-      "sources": {
-        "urls": [
-          "https://www.pbs.org/newshour/science/what-is-usb-c-an-engineer-explains-this-one-device-connector-to-rule-them-all#:~:text=USB%20stands%20for%20Universal%20Serial%20Bus"
-        ],
-        "checkedAt": "2026-11-20T16:27:38.093Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c347cc59eab6f94f960",
-      "correctAnswer": "Blindness",
-      "incorrectAnswers": [
-        "Brideshead Revisited",
-        "The House of Mirth",
-        "Wise Blood"
-      ],
-      "question": {
-        "text": "Which book contains the character 'The Dog of Tears'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:literature",
-        "topic:fictional-characters",
-        "topic:modern-fiction"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The dog becomes a companion to the doctor's wife during a mysterious epidemic in a José Saramago novel.",
-      "explanation": "Blindness is an allegory about social breakdown during a mysterious epidemic. The Dog of Tears is a stray that comforts the doctor's wife, the only person unaffected by it.",
-      "sources": {
-        "urls": [
-          "https://doi.org/10.3200/expl.64.2.119-121"
-        ],
-        "checkedAt": "2026-11-18T08:59:11.150Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "62374042cb85f7ce9e949cec",
-      "correctAnswer": "Santo Domingo",
-      "incorrectAnswers": [
-        "Monaco",
-        "Lisbon",
-        "Moroni"
-      ],
-      "question": {
-        "text": "What is the capital city of Dominican Republic?"
-      },
-      "tags": [
-        "category:geography",
-        "place:capital-cities",
-        "place:dominican-republic",
-        "place:north-america",
-        "place:americas",
-        "place:latin-america",
-        "place:caribbean"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its capital sits on the Caribbean coast at the mouth of the Ozama River.",
-      "explanation": "Santo Domingo's Colonial City is a UNESCO World Heritage site, with landmarks from the early Spanish colonial period.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Santo-Domingo#:~:text=Santo%20Domingo%2C%20capital%20of%20the%20Dominican%20Republic"
-        ],
-        "checkedAt": "2026-11-19T09:16:42.176Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "622a1c3b7cc59eab6f9515eb",
-      "correctAnswer": "Glazing pastry",
-      "incorrectAnswers": [
-        "Cleaning vegetables",
-        "Icing cakes",
-        "Cocktail bases"
-      ],
-      "question": {
-        "text": "Eggwash is generally used for what purpose?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "food:cooking",
-        "food:baking"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Brushed on before baking, it gives dough a shiny, golden-brown surface.",
-      "explanation": "Eggwash browns in the oven, giving baked dough a golden sheen; it can also help seeds or sugar stick to the surface.",
-      "sources": {
-        "urls": [
-          "https://www.thespruceeats.com/egg-wash-basics-995653"
-        ],
-        "checkedAt": "2026-11-19T00:31:32.734Z"
-      }
-    },
-    {
-      "category": "general_knowledge",
-      "id": "622a1c3a7cc59eab6f95107d",
-      "correctAnswer": "Bones",
-      "incorrectAnswers": [
-        "Muscles",
-        "Organs",
-        "Tendons"
-      ],
-      "question": {
-        "text": "Ulna, radius and clavicle are all examples of what?"
-      },
-      "tags": [
-        "category:general-knowledge",
-        "category:science",
-        "science:human-body",
-        "science:skeleton-and-muscles"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "They are structural parts of the human skeleton.",
-      "explanation": "Bones include the ulna and radius of the forearm and the clavicle, commonly called the collarbone. The clavicle helps connect the arm to the trunk.",
-      "sources": {
-        "urls": [
-          "https://www.ncbi.nlm.nih.gov/books/NBK535397#:~:text=A%20single%20upper%20extremity,girdle%20(scapula%20and%20clavicle)"
-        ],
-        "checkedAt": "2026-11-18T22:28:45.736Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "636a52b3990390307063f3b6",
-      "correctAnswer": "Walk This Way",
-      "incorrectAnswers": [
-        "Red Red Wine",
-        "A Case of U",
-        "Over the Rainbow"
-      ],
-      "question": {
-        "text": "Which song, originally recorded by Aerosmith, was later covered by Run-DMC?"
-      },
-      "tags": [
-        "category:music",
-        "music:cover-versions",
-        "music:musicians",
-        "music:rock",
-        "music:hip-hop"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its 1986 remake became a landmark rock-and-hip-hop crossover hit.",
-      "explanation": "Run-DMC’s 1986 version became a landmark rap-rock crossover, featuring Aerosmith members Steven Tyler and Joe Perry.",
-      "sources": {
-        "urls": [
-          "https://wgbh.org/lifestyle/2019-06-28/walk-this-way-by-run-dmc-and-aerosmith-celebrates-33-years#:~:text=Run%2DDMC's%20cover%20of%20Aerosmith's,released%20to%20the%20masses"
-        ],
-        "checkedAt": "2026-11-19T14:26:14.964Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "622a1c3f7cc59eab6f952399",
-      "correctAnswer": "Petri dish",
-      "incorrectAnswers": [
-        "Bunson burner",
-        "Erlenmeyer flask",
-        "Graduated cylinder"
-      ],
-      "question": {
-        "text": "What is the name for a shallow dish with a cover, used for science specimens?"
-      },
-      "tags": [
-        "category:science",
-        "science:biology",
-        "science:microbiology",
-        "science:scientific-instruments"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Microbiologists commonly use this covered vessel to grow bacteria on nutrient agar.",
-      "explanation": "The Petri dish is named after German bacteriologist Julius Richard Petri, who developed it while working in Robert Koch’s laboratory.",
-      "sources": {
-        "urls": [
-          "https://www.merriam-webster.com/dictionary/Petri%20dish#:~:text=a%20small%20shallow%20usually,on%20a%20supportive%20medium"
-        ],
-        "checkedAt": "2026-11-19T08:11:00.841Z"
-      }
-    },
-    {
-      "category": "general_knowledge",
-      "id": "65056f547a97013de78b5421",
-      "correctAnswer": "Music",
-      "incorrectAnswers": [
-        "Film",
-        "Dance",
-        "Literature"
-      ],
-      "question": {
-        "text": "The Grammy awards recognize achievements in what branch?"
-      },
-      "tags": [
-        "category:general-knowledge",
-        "category:music",
-        "event:music-awards",
-        "topic:awards-and-honours"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The Recording Academy presents them to honor singers, songwriters, producers, and other recording artists.",
-      "explanation": "The Grammy Awards recognize music, including performance, songwriting, and recording; their statuette is shaped like a gramophone.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/art/Grammy-Award#:~:text=Grammy%20Award%2C%20any%20of,in%20the%20music%20industry"
-        ],
-        "checkedAt": "2026-11-20T16:27:05.539Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "622a1c357cc59eab6f94fff8",
-      "correctAnswer": "Algiers",
-      "incorrectAnswers": [
-        "Oran",
-        "Constantine",
-        "Rabat"
-      ],
-      "question": {
-        "text": "What is the capital of Algeria?"
-      },
-      "tags": [
-        "category:geography",
-        "place:africa",
-        "place:northern-africa",
-        "place:capital-cities"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Algeria's best-known port faces the Mediterranean Sea.",
-      "explanation": "Algiers is a major port on the Bay of Algiers, along the Mediterranean Sea.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Algiers#:~:text=Algiers%20is%20the%20capital,chief%20seaport%20of%20Algeria"
-        ],
-        "checkedAt": "2026-11-18T14:42:17.272Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c3d7cc59eab6f951c45",
-      "correctAnswer": "Dido",
-      "incorrectAnswers": [
-        "Nelly Furtado",
-        "Mariah Carey",
-        "Norah Jones"
-      ],
-      "question": {
-        "text": "Which female singer dueted with Eminem on the 2000 hit 'Stan'?"
-      },
-      "tags": [
-        "category:music",
-        "music:eminem",
-        "music:hip-hop",
-        "music:duets-and-collaborations",
-        "era:2000s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The track samples a British singer’s song “Thank You.”",
-      "explanation": "Dido's 1998 song “Thank You” is sampled in “Stan,” and she sings the track's chorus.",
-      "sources": {
-        "urls": [
-          "https://ew.com/article/2000/12/20/meet-breakout-star-eminems-hit-single-stan/"
-        ],
-        "checkedAt": "2026-11-19T08:10:13.734Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "65056e807a97013de78b52f9",
-      "correctAnswer": "New York City",
-      "incorrectAnswers": [
-        "Paris",
-        "London",
-        "Madrid"
-      ],
-      "question": {
-        "text": "Which of these cities is NOT the capital of its country?"
-      },
-      "tags": [
-        "category:geography",
-        "place:capital-cities",
-        "place:cities",
-        "place:new-york-city",
-        "place:new-york-state",
-        "place:united-states",
-        "place:north-america",
-        "place:americas",
-        "place:mid-atlantic"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "In the United States, Congress and the president are based in a separate federal district.",
-      "explanation": "New York City is the largest city in the United States, but the national capital is Washington, D.C. Paris, London, and Madrid are their countries’ capitals.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-20T14:37:32.947Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "63d9531f168979b94b2e4fa1",
-      "correctAnswer": "Bad Boys",
-      "incorrectAnswers": [
-        "Men in Black",
-        "Independence Day",
-        "Wild Wild West"
-      ],
-      "question": {
-        "text": "What was the name of the popular '90s police film starring Will Smith and Martin Lawrence?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "person:actors",
-        "person:will-smith",
-        "era:1990s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The stars play Miami detectives whose partnership drives the action.",
-      "explanation": "Bad Boys paired Will Smith as Mike Lowrey with Martin Lawrence as Marcus Burnett and launched a film franchise.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/Jerry-Bruckheimer#:~:text=Bad%20Boys%20(1995)%2C%20which,Smith%20and%20Martin%20Lawrence"
-        ],
-        "checkedAt": "2026-11-19T16:25:17.760Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "65056fb07a97013de78b549f",
-      "correctAnswer": "Capillary action",
-      "incorrectAnswers": [
-        "Osmosis",
-        "Viscosity",
-        "Buoyancy"
-      ],
-      "question": {
-        "text": "What is the term for a liquid rising through a narrow tube against gravity?"
-      },
-      "tags": [
-        "category:science",
-        "science:physics"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Paper towels draw up spills through this same phenomenon.",
-      "explanation": "Adhesion to the tube walls and surface tension help drive capillary action; plants also use it to move water through narrow channels.",
-      "sources": {
-        "urls": [
-          "https://davidson.weizmann.ac.il/en/online/askexpert/chemistry/what-capillary-action-and-how-it-affected-gravity-ariel-michal#:~:text=Capillary%20action%20(or%20capillarity),as%20a%20thin%20tube"
-        ],
-        "checkedAt": "2026-11-20T16:27:41.659Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "624333cfcfaae40c12961406",
-      "correctAnswer": "A Cow",
-      "incorrectAnswers": [
-        "A Sow",
-        "A Doe",
-        "A Pen"
-      ],
-      "question": {
-        "text": "What would you call a female elephant?"
-      },
-      "tags": [
-        "category:science",
-        "science:biology",
-        "animal:animals",
-        "animal:mammals",
-        "topic:animal-terminology"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Male elephants are called bulls, using the same livestock terminology found for cattle.",
-      "explanation": "A cow is an adult female elephant; males are called bulls, and young elephants are calves.",
-      "sources": {
-        "urls": [
-          "https://iucn.org/commissions/ssc-groups/mammals/african-elephant-specialist-group/faq#:~:text=Elephants%20have%20little%20in,(cow)%20and%20juvenile%20(calf)"
-        ],
-        "checkedAt": "2026-11-19T11:50:09.247Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "625064bfe12f6dec240bdfca",
-      "correctAnswer": "Young MC",
-      "incorrectAnswers": [
-        "Blind Melon",
-        "The Weather Girls",
-        "Faith No More"
-      ],
-      "question": {
-        "text": "Who had a hit in 1989 with Bust a Move?"
-      },
-      "tags": [
-        "category:music",
-        "music:musicians",
-        "music:charts",
-        "music:one-hit-wonders",
-        "music:hip-hop",
-        "era:1980s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The rapper behind the song was born in London and raised in Queens, New York.",
-      "explanation": "Young MC won a Grammy for Best Rap Performance for “Bust a Move.”",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Young_MC&oldid=1376342820#:~:text=Young%20gained%20fame%20with,for%20Best%20Rap%20Performance"
-        ],
-        "checkedAt": "2026-11-19T11:52:03.343Z"
-      }
-    },
-    {
-      "category": "general_knowledge",
-      "id": "6239f831a72e7a347ac879d5",
-      "correctAnswer": "Sierra",
-      "incorrectAnswers": [
-        "Serious",
-        "Silly",
-        "Salt"
-      ],
-      "question": {
-        "text": "What word is used in the NATO Phonetic Alphabet for the letter S?"
-      },
-      "tags": [
         "category:general-knowledge",
         "topic:alphabets-and-codes"
       ],
@@ -558,392 +88,882 @@
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "This code word is also the name of a mountain range in California.",
-      "explanation": "Sierra is also a Spanish word for a mountain range or a saw; California's Sierra Nevada takes its name from the Spanish phrase for “snowy mountain range.”",
+      "hint": "Naval signalers can spell messages by holding two flags at different angles.",
+      "explanation": "Semaphore combines Greek roots meaning “sign” and “bearer.” Flag semaphore encodes letters through the positions of two flags.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T09:17:37.679Z"
+        "urls": [
+          "https://www.britannica.com/topic/semaphore#:~:text=Semaphore%20signaling%20between%20ships%2C,the%20alphabet%20or%20numbers"
+        ],
+        "checkedAt": "2026-11-19T20:37:02.177Z"
       }
     },
     {
       "category": "science",
-      "id": "65056eb67a97013de78b5345",
-      "correctAnswer": "Soviet Union",
+      "id": "622a1c377cc59eab6f9504fd",
+      "correctAnswer": "A branch of logic focusing on part-whole relationships",
       "incorrectAnswers": [
-        "China",
-        "USA",
-        "Mexico"
+        "The study of weather patterns",
+        "A new-age religion that focuses on astrology",
+        "The process by which toxins are removed from the body"
       ],
       "question": {
-        "text": "What country sent the first human to outer space?"
+        "text": "What is Mereology?"
       },
       "tags": [
         "category:science",
+        "topic:ologies-and-phobias",
+        "science:mathematics",
+        "topic:philosophy"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Philosophers use the term when analyzing how components make up larger entities.",
+      "explanation": "Mereology derives from the Greek meros, meaning “part.”",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/mereology#:~:text=mereology%2C%20branch%20of%20logic%2C,between%20parts%20and%20wholes"
+        ],
+        "checkedAt": "2026-11-18T16:59:14.144Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "645c9f5442ea81e2554c5f14",
+      "correctAnswer": "Eggnog",
+      "incorrectAnswers": [
+        "Hot chocolate",
+        "Mulled wine",
+        "Cider"
+      ],
+      "question": {
+        "text": "What is the name of the cool, creamy Christmas drink that is generally consumed during the holidays?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "category:society-and-culture",
+        "food:drinks",
+        "event:christmas",
+        "event:holidays-and-festivals"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Nutmeg is a common seasoning in this chilled holiday treat.",
+      "explanation": "Eggnog is traditionally made with milk or cream, sugar, and eggs, and is often flavored with nutmeg; some versions include spirits.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/eggnog#:~:text=eggnog%2C%20a%20drink%20thought,and%20New%20Year%E2%80%99s%20holidays"
+        ],
+        "checkedAt": "2026-11-19T18:23:48.051Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "625741263d2f5c16bfb88342",
+      "correctAnswer": "Dune",
+      "incorrectAnswers": [
+        "Das Boot",
+        "Eternal Sunshine of the Spotless Mind",
+        "Vertigo"
+      ],
+      "question": {
+        "text": "Name the movie that matches the following plot summary: 'A noble family becomes embroiled in a war for control over the galaxy's most valuable asset.'"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "topic:film-plots",
+        "topic:science-fiction",
+        "work:dune"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its desert world is home to giant sandworms and a spice essential for interstellar travel.",
+      "explanation": "Dune centers on melange, or spice, which makes interstellar travel possible and turns Arrakis into the focus of imperial power.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T13:13:09.825Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "6aeaccda854eb5f85aa4d011",
+      "correctAnswer": "Georgia O'Keeffe",
+      "incorrectAnswers": [
+        "Mary Cassatt",
+        "Grace Hartigan",
+        "Helen Frankenthaler"
+      ],
+      "question": {
+        "text": "Which American artist is best known for her large close-up paintings of flowers?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "person:artists",
+        "topic:art",
+        "topic:painting",
+        "topic:modern-art"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "She made her home in New Mexico, whose stark landscapes became another signature subject.",
+      "explanation": "Georgia O'Keeffe also became closely associated with New Mexico, painting its desert landscapes and distinctive architecture.",
+      "sources": {
+        "urls": [
+          "https://www.nga.gov/artworks/70178-jack-pulpit-no-3#:~:text=The%20large%2C%20magnified%20representations,her%20most%20famous%20subjects"
+        ],
+        "checkedAt": "2026-11-25T10:31:31.706Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "6610278f5b813cab24c99f50",
+      "correctAnswer": "Gallipoli Campaign",
+      "incorrectAnswers": [
+        "Battle of Troy",
+        "Siege of Constantinople",
+        "Battle of Thermopylae"
+      ],
+      "question": {
+        "text": "During World War I, a significant battle took place in Turkish territory involving ANZAC soldiers. What was this battle known as?"
+      },
+      "tags": [
         "category:history",
-        "place:soviet-union",
-        "topic:famous-firsts",
-        "science:space-exploration",
-        "era:1960s",
+        "category:geography",
+        "event:world-war-i",
+        "event:battles",
+        "topic:military",
+        "place:turkey",
+        "place:asia",
+        "place:middle-east",
+        "place:europe",
+        "place:balkans",
+        "place:mediterranean"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The ANZAC landings took place on a peninsula guarding the Dardanelles strait.",
+      "explanation": "The Gallipoli Campaign ended with Allied forces evacuating the peninsula; its costly landings became central to ANZAC remembrance in Australia and New Zealand.",
+      "sources": {
+        "urls": [
+          "https://nzhistory.govt.nz/landing-of-nz-troops-at-gallipoli-turkey"
+        ],
+        "checkedAt": "2026-11-20T16:28:41.668Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "622a1c397cc59eab6f950e53",
+      "correctAnswer": "Washington Irving",
+      "incorrectAnswers": [
+        "Suzanne Collins",
+        "James Fenimore Cooper",
+        "Donna Leon"
+      ],
+      "question": {
+        "text": "Which author wrote 'Rip Van Winkle'?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "topic:literature",
+        "person:authors",
+        "topic:american-literature",
+        "topic:classic-literature",
+        "topic:short-stories"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The same author created the Headless Horseman in The Legend of Sleepy Hollow.",
+      "explanation": "Washington Irving published the story in The Sketch Book, the same collection that introduced “The Legend of Sleepy Hollow.”",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/Washington-Irving#:~:text=Described%20as%20the%20%E2%80%9Cfirst,first%20American%20short%20stories"
+        ],
+        "checkedAt": "2026-11-18T18:11:13.897Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "622a1c347cc59eab6f94f9fd",
+      "correctAnswer": "Sandro Botticelli",
+      "incorrectAnswers": [
+        "Leonardo da Vinci",
+        "Salvador Dalí",
+        "Vincent van Gogh"
+      ],
+      "question": {
+        "text": "Which artist painted \"The Birth of Venus\"?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "person:artists",
+        "topic:art",
+        "topic:painting",
+        "topic:renaissance-art",
+        "era:renaissance"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He also painted Primavera, another celebrated Renaissance work featuring mythological figures.",
+      "explanation": "Sandro Botticelli’s painting shows Venus arriving on shore on a seashell, inspired by classical mythology.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Birth-of-Venus#:~:text=Birth%20of%20Venus%20%2C,Botticelli%20completed%20about%201485"
+        ],
+        "checkedAt": "2026-11-18T09:21:16.246Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "62611f214b176d54800e3d43",
+      "correctAnswer": "1948",
+      "incorrectAnswers": [
+        "1890",
+        "1966",
+        "2002"
+      ],
+      "question": {
+        "text": "When did the United States enact the Marshall Plan?"
+      },
+      "tags": [
+        "category:history",
+        "category:society-and-culture",
+        "topic:politics",
+        "event:cold-war",
+        "era:1940s",
         "era:20th-century"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Yuri Gagarin launched from Baikonur during the Cold War, behind the Iron Curtain.",
-      "explanation": "Yuri Gagarin's 1961 flight aboard Vostok 1 was organized by the Soviet Union, making him the first human in space.",
+      "hint": "It was enacted the year after the Truman Doctrine was announced.",
+      "explanation": "The Marshall Plan was authorized by the Economic Cooperation Act, which President Truman signed in April 1948 to support Europe's recovery.",
       "sources": {
         "urls": [
-          "https://nasa.gov/image-article/april-1961-first-human-entered-space#:~:text=Yuri%20Gagarin%20from%20the,first%20human%20in%20space"
+          "https://www.britannica.com/event/Marshall-Plan#:~:text=Marshall%20Plan%2C%20(April%201948%E2%80%93December,democratic%20institutions%20could%20survive"
         ],
-        "checkedAt": "2026-11-20T14:37:53.335Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c357cc59eab6f94ff02",
-      "correctAnswer": "Kylie Minogue",
-      "incorrectAnswers": [
-        "Madonna",
-        "Mika",
-        "Hikaru Utada"
-      ],
-      "question": {
-        "text": "Which Australian singer released the song 'Can't Get You Out of My Head'?"
-      },
-      "tags": [
-        "category:music",
-        "music:kylie-minogue",
-        "music:pop"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "She also became famous internationally with a cover of “The Loco-Motion.”",
-      "explanation": "The song was released in 2001 as the lead single from her album Fever and became one of her biggest international hits.",
-      "sources": {
-        "urls": [
-          "https://www.officialcharts.com/chart-news/chart-flashback-2001-kylies-cant-get-you-out-of-my-head-put-the-uk-under-its-spell-20-years-ago-this-week-__16446#:~:text=20%20years%20ago%20this,sixth%20UK%20Number%201"
-        ],
-        "checkedAt": "2026-11-18T14:41:40.298Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c3a7cc59eab6f951309",
-      "correctAnswer": "Architecture",
-      "incorrectAnswers": [
-        "Photography",
-        "Fashion",
-        "Sculpting"
-      ],
-      "question": {
-        "text": "In what field of study would you find a flying buttresses?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:architecture"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "These external stone supports are a hallmark of Gothic cathedrals and help hold up their tall walls.",
-      "explanation": "Architecture studies the design and construction of buildings; flying buttresses transfer roof and wall forces to exterior supports.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/technology/flying-buttress"
-        ],
-        "checkedAt": "2026-11-18T22:29:20.479Z"
+        "checkedAt": "2026-11-19T13:14:31.422Z"
       }
     },
     {
       "category": "science",
-      "id": "622a1c3a7cc59eab6f95100f",
-      "correctAnswer": "Bubonic",
+      "id": "645fcc80541c4d4fc8cf307f",
+      "correctAnswer": "Scattering",
       "incorrectAnswers": [
-        "Septicemic",
-        "Pneumonic",
-        "Pharyngeal"
+        "Cohesion",
+        "Adhesion",
+        "Diffusion"
       ],
       "question": {
-        "text": "Which form of plague is thought to have caused the Black Death?"
+        "text": "In physics, what phenomenon can be defined as \"a change in the direction of motion of a particle because of a collision with another particle\"?"
       },
       "tags": [
         "category:science",
-        "category:history",
-        "science:diseases",
-        "science:medicine",
-        "event:pandemics"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This form is marked by painful swellings in the lymph nodes.",
-      "explanation": "Bubonic plague causes swollen lymph nodes called buboes. Researchers have debated whether other forms of plague also contributed to the Black Death.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/science/bubonic-plague#:~:text=The%20second%20major%20pandemic,in%20the%2014th%20century"
-        ],
-        "checkedAt": "2026-11-18T22:28:19.920Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "624ab0bc348a461bfc670694",
-      "correctAnswer": "The Middle East",
-      "incorrectAnswers": [
-        "Central Asia",
-        "Africa",
-        "South America"
-      ],
-      "question": {
-        "text": "Where in the world are peas originally from?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "category:geography",
-        "food:vegetables",
-        "science:botany",
-        "place:middle-east",
-        "place:asia"
+        "science:physics"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Their earliest cultivation is associated with the Fertile Crescent.",
-      "explanation": "Peas were among the crops domesticated by early farmers in the Fertile Crescent before spreading to other regions.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T11:50:49.395Z"
-      }
-    },
-    {
-      "category": "general_knowledge",
-      "id": "622a1c357cc59eab6f94ff75",
-      "correctAnswer": "Norway",
-      "incorrectAnswers": [
-        "Chile",
-        "Canada",
-        "Iceland"
-      ],
-      "question": {
-        "text": "Which country is the world's leading exporter of salmon?"
-      },
-      "tags": [
-        "category:general-knowledge",
-        "category:geography",
-        "category:food-and-drink",
-        "place:norway",
-        "place:europe",
-        "place:nordic-countries",
-        "food:seafood",
-        "topic:business"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its fjords and extensive coastline support a large farmed Atlantic salmon industry.",
-      "explanation": "Norway’s salmon exports come largely from aquaculture, with the fish shipped to markets around the world.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T14:41:57.942Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "622a1c377cc59eab6f950552",
-      "correctAnswer": "Word origins",
-      "incorrectAnswers": [
-        "The skull",
-        "The age of trees",
-        "Dust in the atmosphere and its effects"
-      ],
-      "question": {
-        "text": "What is Etymology the study of?"
-      },
-      "tags": [
-        "category:science",
-        "category:society-and-culture",
-        "topic:ologies-and-phobias",
-        "topic:etymology",
-        "topic:language"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The greeting “goodbye” developed from “God be with ye,” a classic example of this field’s work.",
-      "explanation": "Etymology studies word origins and traces how words' forms and meanings change over time. The term comes from Greek roots meaning “true sense” and “study.”",
+      "hint": "Particle physicists often study this by firing beams at targets and measuring the particles’ outgoing trajectories.",
+      "explanation": "Scattering changes a particle’s direction through collisions; diffusion is the net spreading of particles through random motion.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/etymology#:~:text=etymology%2C%20the%20history%20of,its%20origins%20and%20derivation"
+          "https://www.britannica.com/science/scattering#:~:text=scattering%2C%20in%20physics%2C%20a,collision%20with%20another%20particle"
         ],
-        "checkedAt": "2026-11-18T16:59:28.921Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "622a1c3a7cc59eab6f951076",
-      "correctAnswer": "Glucose",
-      "incorrectAnswers": [
-        "Cholesterol",
-        "Iron",
-        "Calcium"
-      ],
-      "question": {
-        "text": "Hypoglycemia is the medical term for abnormally low levels of what in the blood?"
-      },
-      "tags": [
-        "category:science",
-        "science:medical-terminology",
-        "science:medicine",
-        "science:diseases",
-        "science:blood-and-cells"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It is the main sugar your cells use for energy.",
-      "explanation": "Hypoglycemia means blood glucose has fallen below normal, often under 70 mg/dL, and can cause shakiness and confusion.",
-      "sources": {
-        "urls": [
-          "https://medlineplus.gov/ency/article/000386.htm#:~:text=Low%20blood%20sugar%20is,and%20is%20too%20low"
-        ],
-        "checkedAt": "2026-11-18T22:28:44.018Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "625698f79da29df7b05f72a9",
-      "correctAnswer": "Letitia Wright",
-      "incorrectAnswers": [
-        "Karen Gillan",
-        "Zendaya",
-        "Marisa Tomei"
-      ],
-      "question": {
-        "text": "The role of Shuri in the Marvel Cinematic Universe is played by which actor?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "category:society-and-culture",
-        "work:marvel-cinematic-universe",
-        "topic:film",
-        "topic:superheroes",
-        "person:actors"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "She also plays Nish in the Black Mirror episode “Black Museum.”",
-      "explanation": "Letitia Wright also appeared as Nish in Black Mirror’s “Black Museum,” an anthology episode centered on a disturbing collection of technologies.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/Letitia-Wright#:~:text=Letitia%20Wright%2C%20a%20Guyanese%2DBritish,film%20Black%20Panther%20(2018)"
-        ],
-        "checkedAt": "2026-11-19T13:12:16.545Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c347cc59eab6f94fb95",
-      "correctAnswer": "\"Jumpin', Jumpin'\" by Destiny's Child",
-      "incorrectAnswers": [
-        "\"A Thousand Miles\" by Vanessa Carlton",
-        "\"Baby Got Back\" by Sir Mix-a-Lot",
-        "\"Hurt\" by Nine Inch Nails"
-      ],
-      "question": {
-        "text": "Which song begins with the lyrics: \"Ladies leave your man at home, the club is full of ballers and their pockets full grown.\"?"
-      },
-      "tags": [
-        "category:music",
-        "music:song-lyrics",
-        "music:beyonce",
-        "music:boy-bands-and-girl-groups",
-        "music:rnb-and-soul"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The R&B group behind “Say My Name” also recorded this club anthem.",
-      "explanation": "Jumpin', Jumpin' appeared on Destiny's Child's second album, The Writing's on the Wall, alongside Say My Name.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Jumpin%27%2C_Jumpin%27&oldid=1383271133#:~:text=%22Jumpin'%2C%20Jumpin'%22%20is%20a,American%20group%20Destiny's%20Child"
-        ],
-        "checkedAt": "2026-11-18T10:19:28.026Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "6b18f1987ab02adb8366b15e",
-      "correctAnswer": "The Blue Mosque",
-      "incorrectAnswers": [
-        "Hagia Sophia",
-        "The Süleymaniye Mosque",
-        "The Ortaköy Mosque"
-      ],
-      "question": {
-        "text": "Which Istanbul mosque is famous for having six minarets?"
-      },
-      "tags": [
-        "category:geography",
-        "category:arts-and-literature",
-        "place:landmarks",
-        "place:religious-buildings",
-        "place:turkey",
-        "place:asia",
-        "place:middle-east"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its interior is famed for intricate İznik tilework.",
-      "explanation": "The Blue Mosque is also known as the Sultan Ahmed Mosque, after the Ottoman sultan who commissioned it.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-12-09T09:02:40.124Z"
+        "checkedAt": "2026-11-19T18:25:05.580Z"
       }
     },
     {
       "category": "society_and_culture",
-      "id": "6486be6659bc33d1c362f32a",
-      "correctAnswer": "The World Trade Organization",
+      "id": "622a1c357cc59eab6f94fcc7",
+      "correctAnswer": "Afroasiatic",
       "incorrectAnswers": [
-        "The World Tourism Organization",
-        "The World Television Organization",
-        "The World Textile Organization"
+        "Kra–Dai",
+        "Niger–Congo",
+        "Austronesian"
       ],
       "question": {
-        "text": "What does the abbreviation 'WTO' stand for?"
+        "text": "The language 'Sudanese Arabic' belongs to which language family?"
       },
       "tags": [
         "category:society-and-culture",
-        "category:general-knowledge",
-        "topic:abbreviations-and-acronyms",
-        "org:international-organisations"
+        "category:geography",
+        "topic:language",
+        "topic:languages-of-the-world"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Arabic belongs to the Semitic branch of a broader language family.",
+      "explanation": "Afroasiatic includes the Semitic branch, which contains Arabic as well as Hebrew and Aramaic.",
+      "sources": {
+        "urls": [
+          "https://ethnologue.com/language/apd"
+        ],
+        "checkedAt": "2026-11-18T13:26:23.787Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "622a1c3b7cc59eab6f95163b",
+      "correctAnswer": "Green",
+      "incorrectAnswers": [
+        "Blue",
+        "Yellow",
+        "Red"
+      ],
+      "question": {
+        "text": "What colour is the flesh of an avocado?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "food:fruit"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its ripe flesh shares the color of spinach leaves.",
+      "explanation": "Green avocado flesh can turn brown after cutting as enzymes react with oxygen in the air.",
+      "sources": {
+        "urls": [
+          "https://www.kew.org/plants/avocado#:~:text=From%20Mexico%20and%20Central,its%20edible%2C%20green%2Dfleshed%20fruits"
+        ],
+        "checkedAt": "2026-11-19T00:31:40.438Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "64824e397778562fd76a9618",
+      "correctAnswer": "Tupac",
+      "incorrectAnswers": [
+        "Notorious B.I.G.",
+        "Nas",
+        "Snoop Dogg"
+      ],
+      "question": {
+        "text": "Which rapper released the song 'California Love'?"
+      },
+      "tags": [
+        "category:music",
+        "music:hip-hop",
+        "music:musicians"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The track is a West Coast hip-hop anthem featuring Dr. Dre.",
+      "explanation": "Tupac's version, featuring Dr. Dre and Roger Troutman, reached No. 1 on the Billboard Hot 100.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T22:20:31.836Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c397cc59eab6f950ca4",
+      "correctAnswer": "The Rolling Stones",
+      "incorrectAnswers": [
+        "McFly",
+        "Delirious?",
+        "Depeche Mode"
+      ],
+      "question": {
+        "text": "Which English rock band released the song 'Honky Tonk Women'?"
+      },
+      "tags": [
+        "category:music",
+        "music:the-rolling-stones",
+        "music:rock"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "This band also had hits with “Satisfaction” and “Paint It, Black.”",
+      "explanation": "The Rolling Stones released the song in 1969; a country-style version called “Country Honk” appeared on their album Let It Bleed.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Honky_Tonk_Women&oldid=1383427211#:~:text=%22Honky%20Tonk%20Women%22%20is,band%20the%20Rolling%20Stones"
+        ],
+        "checkedAt": "2026-11-18T18:10:00.287Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "65056f117a97013de78b53c3",
+      "correctAnswer": "Kabul",
+      "incorrectAnswers": [
+        "Tehran",
+        "Baghdad",
+        "Kathmandu"
+      ],
+      "question": {
+        "text": "What is the capital of Afghanistan?"
+      },
+      "tags": [
+        "category:geography",
+        "place:afghanistan",
+        "place:asia",
+        "place:central-asia",
+        "place:capital-cities"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Its members negotiate tariff rules and settle disputes over goods crossing national borders.",
-      "explanation": "The World Trade Organization is based in Geneva and helps governments negotiate agreements and resolve disputes over international commerce.",
+      "hint": "It sits in a high valley near the Hindu Kush mountains.",
+      "explanation": "Kabul is also Afghanistan’s largest city and lies along the Kabul River.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/World-Trade-Organization#:~:text=The%20World%20Trade%20Organization,Tariffs%20and%20Trade%20(GATT)"
+          "https://www.britannica.com/summary/Kabul#:~:text=Kabul%20has%20been%20the,of%20Afghanistan%20since%201776"
         ],
-        "checkedAt": "2026-11-19T22:20:56.090Z"
+        "checkedAt": "2026-11-20T16:26:35.561Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "622a1c377cc59eab6f950556",
+      "correctAnswer": "The relationships between living organisms and their environment",
+      "incorrectAnswers": [
+        "The death of stars",
+        "Machines and engines",
+        "Ancient Egypt"
+      ],
+      "question": {
+        "text": "What is Ecology the study of?"
+      },
+      "tags": [
+        "category:science",
+        "science:ecology-and-environment",
+        "science:biology",
+        "topic:ologies-and-phobias"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Food webs, habitats, and competition for resources all fall within this field.",
+      "explanation": "Ecology studies the relationships between living organisms and their environment, including how food webs and habitat changes affect species.",
+      "sources": {
+        "urls": [
+          "https://www.merriam-webster.com/dictionary/ecology"
+        ],
+        "checkedAt": "2026-11-18T16:59:29.610Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "623b5778fd6c701a9211835d",
+      "correctAnswer": "Cambodia",
+      "incorrectAnswers": [
+        "Guatemala",
+        "Belgium",
+        "Iraq"
+      ],
+      "question": {
+        "text": "In which country would you find the UNESCO World Heritage site of Angkor Wat?"
+      },
+      "tags": [
+        "category:geography",
+        "category:history",
+        "science:archaeology",
+        "place:asia",
+        "place:southeast-asia",
+        "place:ancient-sites",
+        "place:world-heritage-sites"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its capital is Phnom Penh.",
+      "explanation": "Angkor Wat was built for the Khmer Empire and later became a Buddhist temple. Cambodia features the temple on its national flag.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Angkor-Wat#:~:text=Angkor%20Wat%2C%20temple%20complex,of%20the%20Khmer%20empire"
+        ],
+        "checkedAt": "2026-11-19T09:17:40.457Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "6a9801b6c9cbd5256545a759",
+      "correctAnswer": "Trumpet",
+      "incorrectAnswers": [
+        "Trombone",
+        "French horn",
+        "Tuba"
+      ],
+      "question": {
+        "text": "Which brass instrument is the standard high-pitched lead voice in jazz ensembles?"
+      },
+      "tags": [
+        "category:music",
+        "music:instruments",
+        "music:jazz"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Louis Armstrong and Miles Davis both made this instrument central to their jazz sound.",
+      "explanation": "The trumpet’s bright, penetrating tone helps it carry melodies above the rhythm section. Louis Armstrong and Miles Davis are among its best-known jazz players.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-24T19:12:26.039Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "622a1c397cc59eab6f950fad",
+      "correctAnswer": "Isaac Newton",
+      "incorrectAnswers": [
+        "Charles Darwin",
+        "Galileo Galilei",
+        "Ernest Rutherford"
+      ],
+      "question": {
+        "text": "Which scientist is said to have been inspired to develop his theory of gravity by a falling apple?"
+      },
+      "tags": [
+        "category:science",
+        "category:history",
+        "person:isaac-newton",
+        "person:scientists",
+        "science:physics",
+        "science:forces-and-motion"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "His laws of motion and gravity became central to classical physics.",
+      "explanation": "Isaac Newton's law of universal gravitation describes the same force pulling an apple toward Earth and keeping planets in orbit.",
+      "sources": {
+        "urls": [
+          "https://royalsociety.org/news/2016/11/newton-apple-seeds-come-home-to-the-royal-society#:~:text=Sir%20Isaac%20Newton%2C%20who,revolutionary%20theories%20about%20gravity"
+        ],
+        "checkedAt": "2026-11-18T22:27:58.269Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "62373738cfe13103f55eb59d",
+      "correctAnswer": "Vietnam",
+      "incorrectAnswers": [
+        "Vanuatu",
+        "Vienna",
+        "New Zealand"
+      ],
+      "question": {
+        "text": "Which region of the world uses '.vn' at the end of its web addresses?"
+      },
+      "tags": [
+        "category:geography",
+        "topic:country-codes",
+        "place:vietnam",
+        "place:asia",
+        "place:southeast-asia"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its capital is Hanoi, and it borders China, Laos, and Cambodia.",
+      "explanation": "The .vn domain is the country-code top-level domain assigned to Vietnam.",
+      "sources": {
+        "urls": [
+          "https://vnnic.vn/en/dns/dns-system/domain-name-system#:~:text=In%20Viet%20Nam%2C%20the,the%20national%20domain%20name"
+        ],
+        "checkedAt": "2026-11-19T08:46:50.945Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c347cc59eab6f94f8da",
+      "correctAnswer": "Robert De Niro",
+      "incorrectAnswers": [
+        "Peter Lorre",
+        "Robert Englund",
+        "Joe Pesci"
+      ],
+      "question": {
+        "text": "Which actor played the role of Travis Bickle in Taxi Driver?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "person:actors",
+        "person:robert-de-niro",
+        "era:1970s",
+        "era:20th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The actor later reunited with director Martin Scorsese for Raging Bull.",
+      "explanation": "Robert De Niro earned an Academy Award nomination for playing Travis Bickle.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Taxi-Driver#:~:text=The%20film%20stars%20Robert,veteran%20and%20taxi%20driver"
+        ],
+        "checkedAt": "2026-11-18T08:01:06.060Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "625e9e8c796f721e95543f5d",
+      "correctAnswer": "Yellow",
+      "incorrectAnswers": [
+        "Maroon",
+        "Blue",
+        "White"
+      ],
+      "question": {
+        "text": "Which of these colors would you find on the flag of Ghana?"
+      },
+      "tags": [
+        "category:geography",
+        "category:society-and-culture",
+        "place:ghana",
+        "place:africa",
+        "place:western-africa",
+        "place:sub-saharan-africa",
+        "topic:flags",
+        "topic:national-symbols",
+        "topic:colours"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "A black star sits at the center of the Ghanaian flag’s middle stripe.",
+      "explanation": "Ghana's flag has red, gold, and green horizontal bands with a black star; the gold band is often described as yellow.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Flag_of_Ghana&oldid=1381354646#:~:text=The%20national%20flag%20of,red%20and%20green%20stripes"
+        ],
+        "checkedAt": "2026-11-19T13:13:19.820Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "645c9fc442ea81e2554c5f84",
+      "correctAnswer": "Nosferatu",
+      "incorrectAnswers": [
+        "Dracula",
+        "Frankenstein",
+        "The Wolf Man"
+      ],
+      "question": {
+        "text": "What 1922 F.W. Murnau film is detailed in the movie \"Shadow of the Vampire\"?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "topic:horror",
+        "topic:classic-hollywood",
+        "era:1920s",
+        "era:20th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its eerie Count Orlok is one of silent cinema’s most iconic monsters.",
+      "explanation": "Nosferatu is a silent German Expressionist horror film, and Max Schreck’s eerie Count Orlok became one of cinema’s iconic monsters.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Shadow_of_the_Vampire&oldid=1384609081"
+        ],
+        "checkedAt": "2026-11-19T18:24:08.252Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "62611f9d4b176d54800e3d65",
+      "correctAnswer": "1946",
+      "incorrectAnswers": [
+        "1929",
+        "1960",
+        "1952"
+      ],
+      "question": {
+        "text": "In which year was ENIAC, an early general-purpose electronic computer, publicly unveiled?"
+      },
+      "tags": [
+        "category:history",
+        "category:science",
+        "era:1940s",
+        "era:20th-century",
+        "science:computing",
+        "science:technology"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It was just after the Second World War ended.",
+      "explanation": "ENIAC was unveiled to the public at the University of Pennsylvania in February 1946.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T13:14:41.059Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "622a1c3b7cc59eab6f9515c0",
+      "correctAnswer": "Cherry",
+      "incorrectAnswers": [
+        "Plum",
+        "Apple",
+        "Apricot"
+      ],
+      "question": {
+        "text": "From which fruit is the liqueur Kirsh made?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "food:drinks",
+        "food:alcoholic-drinks",
+        "food:spirits",
+        "food:fruit"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its blossoms are a celebrated sign of spring in Japan.",
+      "explanation": "Cherry is the fruit used for kirsch. The stones are fermented and distilled with the fruit, contributing a subtle almond-like note.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/kirsch#:~:text=kirsch%2C%20dry%2C%20colourless%20brandy,the%20black%20morello%20cherry"
+        ],
+        "checkedAt": "2026-11-19T00:31:26.792Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c3d7cc59eab6f951cab",
+      "correctAnswer": "Paris",
+      "incorrectAnswers": [
+        "New York",
+        "London",
+        "Sydney"
+      ],
+      "question": {
+        "text": "Macaulay Caulkin's folks left him \"Home Alone\" in the original 1990 movie. Where did they go?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "era:1990s",
+        "era:20th-century",
+        "place:paris",
+        "place:france",
+        "place:europe",
+        "place:western-europe",
+        "topic:film"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The family was headed to the capital of France for Christmas.",
+      "explanation": "Paris was the McCallisters' Christmas destination; a power outage made them oversleep, and they rushed to the airport without Kevin.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Home-Alone#:~:text=The%20movie%20begins%20the,sister%2Din%2Dlaw%20and%20their%20children"
+        ],
+        "checkedAt": "2026-11-19T08:10:27.463Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "624333b4cfaae40c129613fb",
+      "correctAnswer": "A Jack",
+      "incorrectAnswers": [
+        "A Drake",
+        "A Dog",
+        "A Hob"
+      ],
+      "question": {
+        "text": "What is the word for a male donkey?"
+      },
+      "tags": [
+        "category:science",
+        "animal:animals",
+        "animal:mammals",
+        "animal:horses",
+        "topic:animal-terminology"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "A female donkey is called a jenny; its male counterpart has a distinct traditional name.",
+      "explanation": "A Jack is a male donkey; females are called jennies, and young donkeys are foals.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/animal/donkey#:~:text=The%20mule%20is%20a,and%20a%20female%20horse"
+        ],
+        "checkedAt": "2026-11-19T11:50:07.224Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "63a039b4c7d86251f9b65ca4",
+      "correctAnswer": "Trinity",
+      "incorrectAnswers": [
+        "Little Boy",
+        "Fat Man",
+        "Big Bang"
+      ],
+      "question": {
+        "text": "What was the name of the first nuclear bomb tested by the United States?"
+      },
+      "tags": [
+        "category:history",
+        "category:science",
+        "era:1940s",
+        "era:20th-century",
+        "event:world-war-ii",
+        "topic:american-history",
+        "topic:military",
+        "science:atoms-and-particles",
+        "place:united-states",
+        "place:north-america",
+        "place:americas"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It was detonated in New Mexico weeks before the bombings of Hiroshima and Nagasaki.",
+      "explanation": "The Trinity test took place on July 16, 1945, near Alamogordo, New Mexico, marking the first nuclear detonation.",
+      "sources": {
+        "urls": [
+          "https://www.nps.gov/articles/000/trinity-test-downwinders.htm#:~:text=Trinity%2C%20the%20world%E2%80%99s%20first,test%2C%20was%20top%20secret"
+        ],
+        "checkedAt": "2026-11-19T16:24:12.051Z"
       }
     }
   ]
