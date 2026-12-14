@@ -1,110 +1,725 @@
 {
-  "gameDate": "2026-12-13",
+  "gameDate": "2026-12-14",
   "difficulty": "medium",
   "results": [
     {
-      "category": "film_and_tv",
-      "id": "6477bad7550bc819ad646b2e",
-      "correctAnswer": "The Office",
+      "category": "history",
+      "id": "65056df37a97013de78b5234",
+      "correctAnswer": "1929",
       "incorrectAnswers": [
-        "Parks and Recreation",
-        "Brooklyn Nine-Nine",
-        "Friends"
+        "1956",
+        "1903",
+        "1991"
       ],
       "question": {
-        "text": "Which television show features the characters Jim Halpert and Pam Beesly?"
+        "text": "When did the Great Depression begin?"
       },
       "tags": [
-        "category:film-and-tv",
-        "category:society-and-culture",
-        "topic:television",
-        "topic:sitcoms",
-        "topic:american-tv",
-        "work:the-office"
+        "category:history",
+        "event:great-depression",
+        "topic:american-history",
+        "topic:economics",
+        "era:1920s",
+        "era:20th-century"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "The series is a mockumentary set in a paper company’s Scranton branch.",
-      "explanation": "The Office is the American adaptation of a British sitcom, with Steve Carell playing Michael Scott.",
+      "hint": "It began the same year as the Wall Street crash known as Black Tuesday.",
+      "explanation": "The Great Depression is generally dated from 1929, following the Wall Street crash; the crisis spread internationally and lasted through much of the 1930s.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T20:36:58.734Z"
+        "urls": [
+          "https://www.britannica.com/event/Great-Depression#:~:text=The%20Great%20Depression%2C%20which,downturn%20in%20modern%20history"
+        ],
+        "checkedAt": "2026-11-20T14:36:48.229Z"
       }
     },
     {
-      "category": "general_knowledge",
-      "id": "6474630cbda4b199c327d0b7",
-      "correctAnswer": "Six of one, half dozen of another",
+      "category": "society_and_culture",
+      "id": "64824f247778562fd76a96cc",
+      "correctAnswer": "Class action",
       "incorrectAnswers": [
-        "A penny for your thoughts",
-        "A bird in the hand is worth two in the bush",
-        "Don't put all your eggs in one basket"
+        "Criminal suit",
+        "Civil litigation",
+        "Small claims"
       ],
       "question": {
-        "text": "What is the idiom used to describe a situation where there is little difference between two options or choices?"
+        "text": "What is the name of the type of lawsuit that represents the common interests of a large group?"
       },
       "tags": [
-        "category:general-knowledge",
         "category:society-and-culture",
-        "topic:idioms-and-phrases",
+        "topic:law-and-crime"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Consumers facing the same alleged harm may join together in one lawsuit.",
+      "explanation": "In a class action, eligible group members may be bound by the case’s outcome even if they did not participate directly.",
+      "sources": {
+        "urls": [
+          "https://www.law.cornell.edu/wex/class_action#:~:text=A%20class%20action%20is,larger%20group%2C%20or%20%22class%22"
+        ],
+        "checkedAt": "2026-11-19T22:20:47.290Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "650570417a97013de78b5569",
+      "correctAnswer": "Carcinogen",
+      "incorrectAnswers": [
+        "Cyanogen",
+        "Dermatogen",
+        "Androgen"
+      ],
+      "question": {
+        "text": "What do we call an agent that causes cancer?"
+      },
+      "tags": [
+        "category:science",
+        "science:diseases",
+        "science:medicine"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Tobacco smoke and ultraviolet radiation are familiar examples of this kind of harmful agent.",
+      "explanation": "Carcinogens can damage DNA or disrupt cell regulation, increasing the risk that cells become cancerous.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/science/carcinogen#:~:text=carcinogen%20%2C%20any%20of,cause%20cancer%20in%20humans"
+        ],
+        "checkedAt": "2026-11-20T16:28:37.027Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "647f9dec3a4302a719271667",
+      "correctAnswer": "A novice",
+      "incorrectAnswers": [
+        "A friar",
+        "A cleric",
+        "A nun"
+      ],
+      "question": {
+        "text": "What is the term for a person who has joined a Catholic religious order, but has not yet taken vows, originating from the Latin for 'new'?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "topic:religion",
+        "topic:christianity",
+        "topic:language",
+        "topic:etymology",
+        "topic:words"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "They are in a period of training before making religious vows.",
+      "explanation": "A novice undergoes a novitiate, a period of preparation and discernment before making religious vows.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T22:20:18.061Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "622a1c3a7cc59eab6f95103c",
+      "correctAnswer": "Ra",
+      "incorrectAnswers": [
+        "Rd",
+        "Gi",
+        "Rm"
+      ],
+      "question": {
+        "text": "What is the chemical symbol for radium?"
+      },
+      "tags": [
+        "category:science",
+        "science:chemistry",
+        "science:chemical-elements"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It sits below barium in Group 2 of the periodic table.",
+      "explanation": "Ra uses the first two letters of radium's name. Radium was named for the rays emitted by its radioactive compounds.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Radium&oldid=1384415975#:~:text=Radium%20is%20a%20chemical,and%20atomic%20number%2088"
+        ],
+        "checkedAt": "2026-11-18T22:28:30.595Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "65056e847a97013de78b52ff",
+      "correctAnswer": "Latin",
+      "incorrectAnswers": [
+        "Greek",
+        "Italian",
+        "Etruscan"
+      ],
+      "question": {
+        "text": "Which language was most commonly spoken in Ancient Rome?"
+      },
+      "tags": [
+        "category:history",
+        "category:society-and-culture",
+        "era:ancient-rome",
+        "era:ancient-world",
+        "topic:latin",
         "topic:language"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Both sides of the comparison add up to the same quantity.",
-      "explanation": "Six of one, half dozen of another treats the alternatives as equivalent: six items and half a dozen are the same amount.",
+      "hint": "The language of Roman law and public life later gave rise to the Romance languages.",
+      "explanation": "Latin is the ancestor of the Romance languages, including Italian, French, Spanish, Portuguese, and Romanian.",
       "sources": {
-        "urls": [
-          "https://www.bbc.co.uk/learningenglish/features/the-english-we-speak/ep-160301#:~:text=We%20normally%20use%20%E2%80%98six,difference%20between%20two%20choices"
-        ],
-        "checkedAt": "2026-11-19T20:36:13.021Z"
+        "urls": [],
+        "checkedAt": "2026-11-20T14:37:34.352Z"
       }
     },
     {
-      "category": "society_and_culture",
-      "id": "626288834b176d54800e3da2",
-      "correctAnswer": "Electronic Arts",
+      "category": "music",
+      "id": "622a1c397cc59eab6f950c3f",
+      "correctAnswer": "Coldplay",
       "incorrectAnswers": [
-        "Playstation",
-        "Nintendo",
-        "Activision"
+        "Keane",
+        "Travis",
+        "Snow Patrol"
       ],
       "question": {
-        "text": "Which brand is associated with the marketing slogan 'Challenge everything'?"
+        "text": "Which British band released the song 'Paradise'?"
       },
       "tags": [
-        "category:society-and-culture",
-        "category:general-knowledge",
-        "topic:advertising-and-slogans",
-        "topic:business",
-        "org:companies"
+        "category:music",
+        "music:musicians",
+        "music:rock",
+        "music:indie-and-alternative"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "This major video game publisher also released The Sims and Madden NFL.",
-      "explanation": "Electronic Arts, commonly known as EA, publishes both The Sims and Madden NFL.",
+      "hint": "Its frontman is Chris Martin.",
+      "explanation": "“Paradise” was released as a single from Coldplay’s fifth studio album, Mylo Xyloto.",
       "sources": {
         "urls": [],
-        "checkedAt": "2026-11-19T14:24:14.518Z"
+        "checkedAt": "2026-11-18T18:09:40.674Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "64dd35bb9cef2bd3a34a8d53",
+      "correctAnswer": "Mark Zuckerberg",
+      "incorrectAnswers": [
+        "Bill Gates",
+        "Steve Jobs",
+        "Jeff Bezos"
+      ],
+      "question": {
+        "text": "Who co-founded Facebook?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "topic:business",
+        "org:companies",
+        "org:tech-companies",
+        "org:social-media-platforms",
+        "person:business-leaders"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He launched the social network from his Harvard dorm room with fellow students.",
+      "explanation": "Mark Zuckerberg first developed Facebook as TheFacebook, a site initially limited to Harvard students.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/money/Mark-Zuckerberg#:~:text=Mark%20Zuckerberg%20is%20an,social%20networking%20site%20Facebook"
+        ],
+        "checkedAt": "2026-11-20T14:35:23.916Z"
       }
     },
     {
       "category": "music",
-      "id": "622a1c397cc59eab6f950c1b",
-      "correctAnswer": "Red Hot Chili Peppers",
+      "id": "625063b5e12f6dec240bdf7c",
+      "correctAnswer": "a-ha",
       "incorrectAnswers": [
-        "The Monkees",
-        "Black Flag",
-        "Journey"
+        "Biz Markie",
+        "Haddaway",
+        "Bobby McFerrin"
       ],
       "question": {
-        "text": "Which American rock band released the song 'Under the Bridge'?"
+        "text": "Who had a hit in 1985 with Take on Me?"
+      },
+      "tags": [
+        "category:music",
+        "music:musicians",
+        "music:charts",
+        "music:punk-and-new-wave",
+        "era:1980s",
+        "era:20th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The Norwegian synth-pop trio became famous for an animated music video that blends live action with comic-book art.",
+      "explanation": "A-ha’s music video combined live action with pencil-sketch animation, helping the song reach a worldwide audience.",
+      "sources": {
+        "urls": [
+          "https://billboard.com/pro/a-ha-take-on-me-number-1-hot-100-rewinding-charts#:~:text=In%201985%2C%20A%2DHa%E2%80%99s%20%E2%80%98Take,1%2C%20Thanks%20to%20MTV"
+        ],
+        "checkedAt": "2026-11-19T11:51:40.727Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "64720cd93bbb58c31f411ccc",
+      "correctAnswer": "Reincarnation",
+      "incorrectAnswers": [
+        "Immortality",
+        "Purgatory",
+        "Afterlife"
+      ],
+      "question": {
+        "text": "What is the term used for the belief that the soul is reborn in a new form after death?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "topic:religion"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Hindu and Buddhist teachings often connect this belief with the cycle called samsara.",
+      "explanation": "Reincarnation is central to many Hindu traditions; Buddhism also teaches cycles of rebirth, though it generally does not describe them as the return of a permanent soul.",
+      "sources": {
+        "urls": [
+          "https://kids.britannica.com/students/article/reincarnation/334381#:~:text=In%20religion%20and%20philosophy%2C,vegetable%2C%20is%20called%20reincarnation"
+        ],
+        "checkedAt": "2026-11-19T20:36:04.277Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "63a0398fc7d86251f9b65c7f",
+      "correctAnswer": "Jafar",
+      "incorrectAnswers": [
+        "Ursula",
+        "Hades",
+        "Maleficent"
+      ],
+      "question": {
+        "text": "What is the name of the villain in Aladdin?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "topic:animated-films",
+        "topic:fictional-characters",
+        "org:disney",
+        "org:film-studios"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He is the Sultan’s scheming royal adviser who wants to control the Genie’s lamp.",
+      "explanation": "Jafar was voiced by Jonathan Freeman, who also played the role in the Broadway musical adaptation.",
+      "sources": {
+        "urls": [
+          "https://d23.com/a-to-z/aladdin-film/#:~:text=Help%20comes%20when%20the,the%20Cave%20of%20Wonders",
+          "https://en.wikipedia.org/w/index.php?title=Jafar_%28Aladdin%29&oldid=1373924955#:~:text=Jafar%20is%20a%20fictional,animated%20film%20Aladdin%20(1992)"
+        ],
+        "checkedAt": "2026-11-19T16:24:04.737Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "6af74ab4034e45b04e31bc7c",
+      "correctAnswer": "Finland",
+      "incorrectAnswers": [
+        "Sweden",
+        "Norway",
+        "Denmark"
+      ],
+      "question": {
+        "text": "Which Nordic country is home to Nokia, which began as a paper mill in 1865?"
+      },
+      "tags": [
+        "category:geography",
+        "category:history",
+        "category:society-and-culture",
+        "place:finland",
+        "place:europe",
+        "place:nordic-countries",
+        "org:companies",
+        "org:tech-companies"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its capital is Helsinki, and it shares a long eastern border with Russia.",
+      "explanation": "Finland is home to Nokia, which expanded from paper production into rubber, cables and electronics before becoming known for mobile phones.",
+      "sources": {
+        "urls": [
+          "https://encyclopedia.com/social-sciences-and-law/economics-business-and-labor/businesses-and-occupations/nokia-corp#:~:text=Originally%20a%20manufacturer%20of,name%20in%20central%20Finland"
+        ],
+        "checkedAt": "2026-11-25T13:02:06.993Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "627164391ba117625baac950",
+      "correctAnswer": "Cuba",
+      "incorrectAnswers": [
+        "Brazil",
+        "Zimbabwe",
+        "Finland"
+      ],
+      "question": {
+        "text": "Which country is associated with the cocktail Mojito?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "category:geography",
+        "food:drinks",
+        "food:alcoholic-drinks",
+        "food:cocktails",
+        "food:world-cuisine",
+        "place:cuba",
+        "place:north-america",
+        "place:americas",
+        "place:latin-america",
+        "place:caribbean"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "This Caribbean island nation is home to Havana, where the mojito is strongly associated with local cocktail culture.",
+      "explanation": "Cuba is widely associated with the mojito, whose mint and lime are muddled before rum and soda are added.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Mojito&oldid=1384555400#:~:text=Mojito%20(%3B%20Spanish%3A%20%5Bmo%CB%88xito%5D),a%20traditional%20Cuban%20punch"
+        ],
+        "checkedAt": "2026-11-19T14:24:48.971Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c347cc59eab6f94fac3",
+      "correctAnswer": "Eddie Redmayne",
+      "incorrectAnswers": [
+        "Steve Carell",
+        "Bradley Cooper",
+        "Benedict Cumberbatch"
+      ],
+      "question": {
+        "text": "Who won the Academy Award for Best Actor for playing Stephen Hawking in The Theory of Everything?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "event:academy-awards",
+        "person:actors",
+        "topic:film",
+        "topic:awards-and-honours"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Nominees in the same category included Steve Carell and Bradley Cooper.",
+      "explanation": "Eddie Redmayne won the Academy Award for Best Actor for playing Stephen Hawking in The Theory of Everything, at the 87th Academy Awards held in 2015.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/Eddie-Redmayne#:~:text=He%20won%20both%20the,Theory%20of%20Everything%20(2014)"
+        ],
+        "checkedAt": "2026-11-18T22:26:33.431Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "648889175dba6c873ef650e1",
+      "correctAnswer": "10",
+      "incorrectAnswers": [
+        "1",
+        "2",
+        "0"
+      ],
+      "question": {
+        "text": "An earthquake with a magnitude of 8 on the Richter scale has waves that are how many times larger than one with a magnitude of 7?"
+      },
+      "tags": [
+        "category:science",
+        "science:volcanoes-and-earthquakes",
+        "science:earth-science",
+        "science:physics"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Each whole-number step on this scale represents a fixed multiplicative change in wave amplitude.",
+      "explanation": "The answer is 10: a one-unit increase on the Richter scale means ten times the measured wave amplitude. The energy released increases by roughly 32 times instead.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/science/Richter-scale"
+        ],
+        "checkedAt": "2026-11-19T22:21:24.413Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "6aeec074c08d94fc732de261",
+      "correctAnswer": "Piña colada",
+      "incorrectAnswers": [
+        "Mojito",
+        "Margarita",
+        "Daiquiri"
+      ],
+      "question": {
+        "text": "Which cocktail is the official drink of Puerto Rico?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "category:society-and-culture",
+        "food:cocktails",
+        "food:alcoholic-drinks",
+        "food:drinks",
+        "food:world-cuisine",
+        "topic:customs-and-traditions",
+        "place:north-america",
+        "place:americas",
+        "place:caribbean",
+        "place:latin-america"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "This creamy rum-based drink is associated with San Juan's Caribe Hilton hotel.",
+      "explanation": "Piña colada is typically made with rum, coconut cream, and pineapple juice; its name means “strained pineapple” in Spanish.",
+      "sources": {
+        "urls": [
+          "https://abcnews.com/GMA/Food/easy-recipe-recreate-original-pina-colada-official-drink/story?id=78757998#:~:text=In%201978%2C%20the%20Pi%C3%B1a,drink%20of%20Puerto%20Rico"
+        ],
+        "checkedAt": "2026-11-25T10:31:40.191Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "62443781746187c5e7be9359",
+      "correctAnswer": "It is used to relieve pain.",
+      "incorrectAnswers": [
+        "It is used in disinfectants and antiseptics.",
+        "It is used in laundry detergent.",
+        "It is used as an ingredient in baking."
+      ],
+      "question": {
+        "text": "What is the chemical nitrous oxide often used for?"
+      },
+      "tags": [
+        "category:science",
+        "science:chemistry",
+        "science:chemical-compounds",
+        "science:medicine",
+        "science:drugs-and-medicines"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Dentists sometimes use this gas during procedures; it is widely nicknamed laughing gas.",
+      "explanation": "Nitrous oxide, also called laughing gas, can be inhaled in controlled doses for pain relief, including during dental care.",
+      "sources": {
+        "urls": [
+          "https://yourroom.health.nsw.gov.au/publicationdocuments/Nitrous_Oxide_Fact_Sheet_updated_2023_2026.pdf#:~:text=Commonly%20known%20as%20%E2%80%98laughing,relief%20in%20clinical%20settings"
+        ],
+        "checkedAt": "2026-11-19T11:50:35.541Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "65056f897a97013de78b546b",
+      "correctAnswer": "Edward II",
+      "incorrectAnswers": [
+        "Romeo and Juliet",
+        "Hamlet",
+        "Midsummer Night's Dream"
+      ],
+      "question": {
+        "text": "Which of these is NOT a work by Shakespeare?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "person:william-shakespeare",
+        "person:playwrights",
+        "topic:literature",
+        "topic:british-literature"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its author, Christopher Marlowe, was a contemporary of Shakespeare.",
+      "explanation": "Edward II is a history play by Christopher Marlowe, depicting the troubled reign of the medieval English king.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-20T16:27:26.251Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "62ab32ff5202de619af28136",
+      "correctAnswer": "BMW",
+      "incorrectAnswers": [
+        "Citroën",
+        "Mercedes-Benz",
+        "Honda"
+      ],
+      "question": {
+        "text": "Which car manufacturer makes the 3-Series?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "category:general-knowledge",
+        "topic:cars-and-motoring",
+        "topic:business",
+        "org:car-manufacturers",
+        "org:companies",
+        "org:brands"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The maker is headquartered in Munich and uses a blue-and-white roundel as its logo.",
+      "explanation": "BMW introduced the 3 Series in 1975, and it became one of the brand's best-known compact executive car lines.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=BMW_3_Series&oldid=1385065921#:~:text=The%20BMW%203%20series,BMW%20since%20May%201975"
+        ],
+        "checkedAt": "2026-11-19T14:25:33.282Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "647129af64c916f9c84814b6",
+      "correctAnswer": "Joseph Fiennes",
+      "incorrectAnswers": [
+        "Tom Hiddleston",
+        "Benedict Cumberbatch",
+        "Hugh Grant"
+      ],
+      "question": {
+        "text": "Who played the title role in the movie Shakespeare In Love?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "person:actors",
+        "topic:film"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He later played Commander Fred Waterford in the television adaptation of The Handmaid's Tale.",
+      "explanation": "Joseph Fiennes played a fictionalized William Shakespeare in the film. Shakespeare in Love won the Academy Award for Best Picture.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Shakespeare_in_Love&oldid=1369929863#:~:text=The%20film%20depicts%20a,of%20Romeo%20and%20Juliet"
+        ],
+        "checkedAt": "2026-11-19T20:35:48.011Z"
+      }
+    },
+    {
+      "category": "general_knowledge",
+      "id": "64e6fd5e0b79e5bedd55c88e",
+      "correctAnswer": "Gecko",
+      "incorrectAnswers": [
+        "Iguana",
+        "Chameleon",
+        "Komodo Dragon"
+      ],
+      "question": {
+        "text": "What is the name of the lizard known for its ability to climb vertical surfaces?"
+      },
+      "tags": [
+        "category:science",
+        "animal:animals",
+        "animal:reptiles",
+        "animal:animal-behaviour"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its toe pads can grip smooth walls and ceilings.",
+      "explanation": "Geckos can cling to surfaces using microscopic structures on their toe pads, which help them adhere even to glass.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/animal/gecko#:~:text=Many%20gecko%20species%20have,climb%20smooth%2C%20vertical%20surfaces"
+        ],
+        "checkedAt": "2026-11-20T14:36:05.009Z"
+      }
+    },
+    {
+      "category": "general_knowledge",
+      "id": "64f6d9b9660c3a8d960101ea",
+      "correctAnswer": "$1.00",
+      "incorrectAnswers": [
+        "$1,000",
+        "$10,000",
+        "$100,000"
+      ],
+      "question": {
+        "text": "What did Mark Zuckerberg ask Facebook for as his salary in 2013?"
+      },
+      "tags": [
+        "category:general-knowledge",
+        "category:society-and-culture",
+        "person:business-leaders",
+        "topic:business",
+        "topic:money-and-finance",
+        "era:2010s",
+        "era:21st-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Like Steve Jobs, he chose a symbolic annual paycheck instead of a conventional executive salary.",
+      "explanation": "Facebook reported Zuckerberg’s base salary as $1.00 in 2013, though his total compensation was higher because it included other costs and benefits.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Mark_Zuckerberg&oldid=1386305098#:~:text=On%20January%201%2C%202013%2C,into%20effect%20for%20Zuckerberg"
+        ],
+        "checkedAt": "2026-11-20T14:36:27.853Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c397cc59eab6f950d55",
+      "correctAnswer": "Foo Fighters",
+      "incorrectAnswers": [
+        "Weezer",
+        "Green Day",
+        "The Killers"
+      ],
+      "question": {
+        "text": "Which band includes 'Dave Grohl'?"
       },
       "tags": [
         "category:music",
@@ -115,830 +730,233 @@
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Anthony Kiedis sings lead, while Flea is the band's famously energetic bassist.",
-      "explanation": "Red Hot Chili Peppers released “Under the Bridge” on their 1991 album Blood Sugar Sex Magik; it became one of their signature songs.",
+      "hint": "After Nirvana ended, Dave Grohl launched this band as its frontman.",
+      "explanation": "Dave Grohl formed Foo Fighters after Nirvana ended and played nearly every instrument on the band's 1995 debut album.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Under_the_Bridge&oldid=1385895186#:~:text=%22Under%20the%20Bridge%22%20is,Sugar%20Sex%20Magik%20(1991)"
+          "https://www.britannica.com/topic/Foo-Fighters#:~:text=Foo%20Fighters%20originated%20in,grunge%20rock%20band%20Nirvana"
         ],
-        "checkedAt": "2026-11-18T18:09:31.369Z"
+        "checkedAt": "2026-11-18T18:10:21.982Z"
       }
     },
     {
-      "category": "general_knowledge",
-      "id": "648888d35dba6c873ef6507f",
-      "correctAnswer": "Crosshairs",
+      "category": "society_and_culture",
+      "id": "6357fd1f68bd5000211e717f",
+      "correctAnswer": "China",
       "incorrectAnswers": [
-        "Target",
-        "Aiming point",
-        "Scope lines"
+        "Mozambique",
+        "Brazil",
+        "Rwanda"
       ],
       "question": {
-        "text": "What is the technical name for the pair of intersecting lines in a firearm scope?"
+        "text": "Cantonese is a language spoken in which of these countries?"
       },
       "tags": [
-        "category:general-knowledge",
-        "topic:military",
-        "topic:weapons"
+        "category:society-and-culture",
+        "category:geography",
+        "topic:languages-of-the-world",
+        "place:china",
+        "place:asia",
+        "place:east-asia"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Microscope users may also see this marker centered in an eyepiece.",
-      "explanation": "Crosshairs are a type of reticle; some scopes use etched markings or patterns instead of simple lines.",
+      "hint": "It is especially associated with Guangdong and nearby Hong Kong.",
+      "explanation": "Cantonese is part of the Yue language group and is widely spoken in southern China.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T22:21:09.172Z"
+        "urls": [
+          "https://www.britannica.com/topic/Cantonese-language#:~:text=Cantonese%20language%2C%20variety%20of,Hong%20Kong%2C%20and%20Macau"
+        ],
+        "checkedAt": "2026-11-19T14:25:51.985Z"
       }
     },
     {
       "category": "music",
-      "id": "625063bce12f6dec240bdf7e",
-      "correctAnswer": "99 Luftballoons",
+      "id": "6488deed50a27f7378a91df4",
+      "correctAnswer": "ZZ Top",
       "incorrectAnswers": [
-        "Bust a Move",
-        "Nothing Compares 2 U",
-        "I'Ve Never Been to Me"
+        "AC/DC",
+        "Metallica",
+        "Guns N' Roses"
       ],
       "question": {
-        "text": "What song did Nena have a hit with in 1984?"
+        "text": "Which rock band's hits include \"Gimme All Your Lovin\" and \"Sharp Dressed Man\"?"
+      },
+      "tags": [
+        "category:music",
+        "music:rock",
+        "music:musicians",
+        "music:charts"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The Texas blues-rock trio is famous for its long-bearded guitarists.",
+      "explanation": "ZZ Top formed in Houston and became known for its blues-rock sound and the long beards worn by two members.",
+      "sources": {
+        "urls": [
+          "https://britannica.com/news/1472052/72139238d1dbf3d277bdb3b8584eecc9#:~:text=Frank%20Beard%2C%20the%20drummer,and%20%E2%80%9CLegs%2C%E2%80%9D%20has%20died"
+        ],
+        "checkedAt": "2026-11-19T22:21:39.872Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "65056f4a7a97013de78b5413",
+      "correctAnswer": "Aardvark",
+      "incorrectAnswers": [
+        "Anteater",
+        "Meerkat",
+        "Armadillo"
+      ],
+      "question": {
+        "text": "Which animal's name comes from Afrikaans words meaning \"earth pig\"?"
+      },
+      "tags": [
+        "category:science",
+        "category:society-and-culture",
+        "animal:animals",
+        "animal:mammals",
+        "animal:african-wildlife",
+        "topic:etymology",
+        "topic:language"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "This nocturnal African mammal uses a long snout to feed on ants and termites.",
+      "explanation": "Aardvark comes from Afrikaans aard, meaning “earth,” and vark, meaning “pig”; despite its name, it is not a pig.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/animal/aardvark#:~:text=The%20name%20aardvark%E2%80%94Afrikaans%20for,face%20and%20burrowing%20habits"
+        ],
+        "checkedAt": "2026-11-20T16:27:00.898Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c357cc59eab6f94fddf",
+      "correctAnswer": "Britney Spears",
+      "incorrectAnswers": [
+        "Madonna",
+        "Janet Jackson",
+        "Christina Aguilera"
+      ],
+      "question": {
+        "text": "Which American singer released the song 'Stronger' in 2000?"
       },
       "tags": [
         "category:music",
         "music:pop",
         "music:musicians",
-        "music:charts",
-        "era:1980s",
+        "era:2000s",
         "era:20th-century"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "A harmless sight in the sky sparks a military escalation in the song’s story.",
-      "explanation": "99 Luftballoons is the German-language original; its English-language adaptation is titled “99 Red Balloons.”",
+      "hint": "Her debut single was the school-set hit “...Baby One More Time.”",
+      "explanation": "Britney Spears included “Stronger” on her second studio album, Oops!... I Did It Again.",
       "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=99_Luftballons&oldid=1386245551#:~:text=An%20English%2Dlanguage%20version%20titled,in%20Europe%20and%20Japan"
-        ],
-        "checkedAt": "2026-11-19T11:51:41.401Z"
+        "urls": [],
+        "checkedAt": "2026-11-01T00:00:00.000Z"
       }
     },
     {
       "category": "geography",
-      "id": "6233890b0161109f922aacc3",
-      "correctAnswer": "Colombia",
+      "id": "622a1c377cc59eab6f9507ee",
+      "correctAnswer": "Africa",
       "incorrectAnswers": [
-        "Brazil",
-        "Argentina",
-        "Venezuela"
+        "South America",
+        "Oceania",
+        "Europe"
       ],
       "question": {
-        "text": "Which South American country has both a Pacific and Atlantic coastline?"
+        "text": "The country of São Tomé and Príncipe is on which continent?"
       },
       "tags": [
         "category:geography",
-        "place:colombia",
-        "place:south-america",
-        "place:americas",
-        "place:latin-america",
-        "place:andes",
-        "place:caribbean",
-        "place:oceans-and-seas"
+        "place:africa",
+        "place:central-africa",
+        "place:sub-saharan-africa"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Its northern shore faces the Caribbean Sea, while its western shore meets the Pacific Ocean.",
-      "explanation": "Colombia borders both the Pacific Ocean and the Caribbean Sea, which is part of the Atlantic basin.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T08:46:32.898Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "622a1c3b7cc59eab6f95162a",
-      "correctAnswer": "Amaretto",
-      "incorrectAnswers": [
-        "Grappa",
-        "Limoncello",
-        "Schnapps"
-      ],
-      "question": {
-        "text": "What drink is an almond liqueur that comes from the Italian word for 'bitter'?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "food:alcoholic-drinks",
-        "food:spirits",
-        "food:drinks"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Some versions get their almond-like flavor from apricot kernels rather than almonds.",
-      "explanation": "Some amaretto gets its almond-like flavor from apricot kernels rather than almonds.",
+      "hint": "Its islands lie in the Gulf of Guinea, off the western coast of the continent that includes Nigeria and Gabon.",
+      "explanation": "São Tomé and Príncipe is an island nation in Africa, named for its two main islands.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/amaretto"
+          "https://www.britannica.com/place/Sao-Tome-and-Principe#:~:text=S%C3%A3o%20Tom%C3%A9%20and%20Pr%C3%ADncipe%2C,the%20Gulf%20of%20Guinea"
         ],
-        "checkedAt": "2026-11-19T00:31:38.338Z"
+        "checkedAt": "2026-11-18T17:00:37.847Z"
       }
     },
     {
-      "category": "society_and_culture",
-      "id": "622a1c3c7cc59eab6f951ad3",
-      "correctAnswer": "Capricorn",
+      "category": "science",
+      "id": "622a1c3a7cc59eab6f950fe6",
+      "correctAnswer": "Stainless Steel",
       "incorrectAnswers": [
-        "Gemini",
-        "Aries",
-        "Scorpio"
+        "Bronze",
+        "Brass",
+        "Cast iron"
       ],
       "question": {
-        "text": "What star sign would you be if you were born on Christmas Day?"
+        "text": "Which alloy was invented by British metallurgist Harry Brearley in 1912?"
       },
       "tags": [
-        "category:society-and-culture",
-        "topic:astrology"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This earth sign's season begins shortly before the end of December.",
-      "explanation": "Capricorn covers birthdays from about December 22 through January 19, so December 25 falls within its date range.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T00:33:23.646Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "63d95301168979b94b2e4f75",
-      "correctAnswer": "The Fresh Prince of Bel-Air",
-      "incorrectAnswers": [
-        "Seinfeld",
-        "Friends",
-        "Home Improvement"
-      ],
-      "question": {
-        "text": "What was the name of the popular '90s sitcom starring Will Smith?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:television",
-        "topic:american-tv",
-        "topic:sitcoms",
-        "person:will-smith",
-        "era:1990s",
+        "category:science",
+        "science:materials",
+        "science:inventions",
+        "person:inventors",
+        "era:1910s",
         "era:20th-century"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Its theme song tells of a young man sent from West Philadelphia to live with relatives in a wealthy Los Angeles neighborhood.",
-      "explanation": "The Fresh Prince of Bel-Air gave Will Smith his first major acting role, with Smith playing a fictionalized version of himself.",
+      "hint": "It is used for cutlery because it does not rust.",
+      "explanation": "Harry Brearley discovered stainless steel in Sheffield in 1912 while seeking a corrosion-resistant steel for gun barrels; its chromium content resists rust.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/biography/Tyra-Banks#:~:text=of%20the%20television%20comedy,a%20Will%20Smith%20vehicle"
+          "https://www.sheffieldmuseums.org.uk/burngreave-voices/BrearleyH.html#:~:text=Harry%20Brearley%20made%20his,stainless%20steel%20in%201913"
         ],
-        "checkedAt": "2026-11-19T16:25:11.494Z"
+        "checkedAt": "2026-11-18T22:28:10.979Z"
       }
     },
     {
-      "category": "history",
-      "id": "622a1c3c7cc59eab6f9517d2",
-      "correctAnswer": "Caligula",
+      "category": "music",
+      "id": "645cb16b7d263fd5097043cf",
+      "correctAnswer": "paso doble",
       "incorrectAnswers": [
-        "Nero",
-        "Commodus",
-        "Augustus"
+        "tango",
+        "salsa",
+        "ballet"
       ],
       "question": {
-        "text": "Which Roman emperor is said to have planned to make his horse Incitatus a consul?"
+        "text": "What is the name of the 2-step dance music that is often played at bullfights?"
       },
       "tags": [
-        "category:history",
-        "person:roman-emperors",
-        "era:ancient-rome",
-        "era:ancient-world"
+        "category:music",
+        "music:world-music",
+        "topic:dance"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "He reigned AD 37-41.",
-      "explanation": "Ancient writers such as Suetonius say Caligula planned a consulship for Incitatus, though historians doubt he meant it seriously.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Incitatus&oldid=1383742010"
-        ],
-        "checkedAt": "2026-11-19T00:32:09.146Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "645c9f8742ea81e2554c5f3d",
-      "correctAnswer": "Bourbon",
-      "incorrectAnswers": [
-        "Scotch",
-        "Rye",
-        "Irish whiskey"
-      ],
-      "question": {
-        "text": "What type of whiskey is Old Rip Van Winkle, a brand made in Kentucky?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "category:general-knowledge",
-        "food:alcoholic-drinks",
-        "food:drinks",
-        "food:spirits",
-        "org:brands"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its mash must contain at least 51% corn.",
-      "explanation": "Bourbon must be made from a grain mixture containing at least 51% corn and aged in new, charred oak barrels.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Old_Rip_Van_Winkle&oldid=1356390385#:~:text=Old%20Rip%20Van%20Winkle,Distillery%20in%20Frankfort%2C%20Kentucky"
-        ],
-        "checkedAt": "2026-11-19T18:23:56.900Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "622a1c3d7cc59eab6f951c7b",
-      "correctAnswer": "Avalon",
-      "incorrectAnswers": [
-        "Camelot",
-        "Lyonesse",
-        "Atlantis"
-      ],
-      "question": {
-        "text": "Which legendary island, known as the \"Isle of Apples\", is said to have been visited by Joseph of Arimathea?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "topic:arthurian-legend",
-        "topic:folklore-and-legends",
-        "topic:fictional-places"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "In Arthurian legend, the wounded King Arthur is taken there after his final battle.",
-      "explanation": "Later medieval tradition connected Avalon with Glastonbury, where monks claimed to have found Arthur’s grave.",
+      "hint": "Its bold, marching rhythm often accompanies a matador's entrance into the ring.",
+      "explanation": "Paso doble is Spanish for “double step”; its marchlike music and choreography evoke a bullfighter and the movement of a cape.",
       "sources": {
         "urls": [],
-        "checkedAt": "2026-11-19T08:10:22.445Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "645a66c9158db1bd1779f1a4",
-      "correctAnswer": "Cows",
-      "incorrectAnswers": [
-        "Horses",
-        "Sheep",
-        "Goats"
-      ],
-      "question": {
-        "text": "Which farm animal is commonly associated with the breeds Jersey, Red Poll, and Angus?"
-      },
-      "tags": [
-        "category:general-knowledge",
-        "category:science",
-        "animal:farm-animals",
-        "animal:mammals",
-        "animal:animals"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Jersey is a well-known dairy breed, while Angus is prized for beef.",
-      "explanation": "Cows include dairy breeds such as Jersey and beef breeds such as Angus; Red Poll is a dual-purpose breed.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T18:23:11.160Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "65056fc67a97013de78b54bd",
-      "correctAnswer": "Alcohol",
-      "incorrectAnswers": [
-        "Butter",
-        "Olive oil",
-        "Ice cream"
-      ],
-      "question": {
-        "text": "Which substance is quickly absorbed through the walls of the stomach?"
-      },
-      "tags": [
-        "category:science",
-        "science:biology",
-        "science:human-body"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Beer, wine, and spirits contain this substance, which can cause intoxication.",
-      "explanation": "Alcohol can pass into the bloodstream through the stomach lining, though most absorption occurs in the small intestine.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-20T16:27:50.617Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c347cc59eab6f94fa0c",
-      "correctAnswer": "Vincent van Gogh",
-      "incorrectAnswers": [
-        "Edvard Munch",
-        "Peter Paul Rubens",
-        "Rembrandt van Rijn"
-      ],
-      "question": {
-        "text": "Which artist painted \"Cafe Terrace at Night\"?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "person:artists",
-        "person:vincent-van-gogh",
-        "topic:art",
-        "topic:painting",
-        "topic:impressionism"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The Dutch post-Impressionist who painted Starry Night also created this work.",
-      "explanation": "Vincent van Gogh painted the scene in Arles, France; the café shown is on the Place du Forum.",
-      "sources": {
-        "urls": [
-          "https://www.krollermuller.nl/en/collection/vincent-van-gogh-terrace-of-a-caf-at-night-place-du-forum-km-108-565#:~:text=Terrace%20of%20a%20Caf%C3%A9,Gogh%20(1853%20%2D%201890)"
-        ],
-        "checkedAt": "2026-11-18T09:21:20.278Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "65056ea17a97013de78b5327",
-      "correctAnswer": "California",
-      "incorrectAnswers": [
-        "Illinois",
-        "Florida",
-        "Indiana"
-      ],
-      "question": {
-        "text": "What is the most populous state of the USA?"
-      },
-      "tags": [
-        "category:geography",
-        "place:california",
-        "place:united-states",
-        "place:north-america",
-        "place:americas",
-        "place:west-coast",
-        "place:us-states",
-        "topic:geographical-records"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its capital is Sacramento, while Los Angeles is its largest city.",
-      "explanation": "California is also home to the San Francisco Bay Area, another major population center.",
-      "sources": {
-        "urls": [
-          "https://www.census.gov/newsroom/press-releases/2021/2020-census-apportionment-results.html#:~:text=The%20most%20populous%20state,populous%20was%20Wyoming%20(576%2C851)"
-        ],
-        "checkedAt": "2026-11-20T14:37:44.897Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "6ac5e5d11660d3d8cbdcfa8d",
-      "correctAnswer": "Rupert Murdoch",
-      "incorrectAnswers": [
-        "Ted Turner",
-        "Sumner Redstone",
-        "Barry Diller"
-      ],
-      "question": {
-        "text": "Which media tycoon founded the Fox News Channel?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:film-and-tv",
-        "category:history",
-        "topic:business",
-        "topic:media-and-journalism",
-        "topic:television",
-        "org:companies"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "His media empire has included The Wall Street Journal and the British newspaper The Sun.",
-      "explanation": "Rupert Murdoch launched Fox News in 1996 as part of his expanding media business.",
-      "sources": {
-        "urls": [
-          "https://britannica.com/biography/Rupert-Murdoch#:~:text=The%20following%20year%20Murdoch,that%20became%20highly%20influential"
-        ],
-        "checkedAt": "2026-11-24T21:47:15.975Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c397cc59eab6f950e22",
-      "correctAnswer": "Frank Herbert",
-      "incorrectAnswers": [
-        "Ursula K. Le Guin",
-        "H. P. Lovecraft",
-        "Edgar Rice Burroughs"
-      ],
-      "question": {
-        "text": "Which author wrote 'Dune'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:literature",
-        "person:authors",
-        "work:dune",
-        "topic:science-fiction",
-        "topic:modern-fiction"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The American science-fiction writer’s son Brian later continued the saga with Kevin J. Anderson.",
-      "explanation": "Frank Herbert’s Dune won both the Hugo and Nebula awards, two of science fiction’s major honors.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Dune-by-Herbert#:~:text=The%20science%20fiction%20novel,first%20published%20in%201965"
-        ],
-        "checkedAt": "2026-11-18T18:11:02.574Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "645c9fc442ea81e2554c5f86",
-      "correctAnswer": "Gaudi",
-      "incorrectAnswers": [
-        "Frank Lloyd Wright",
-        "Le Corbusier",
-        "I.M. Pei"
-      ],
-      "question": {
-        "text": "Which master of Modernismo architecture designed Casa Mila, an iconic building in Barcelona?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "person:architects",
-        "topic:architecture",
-        "place:barcelona",
-        "place:spain",
-        "place:europe",
-        "place:southern-europe",
-        "place:iberia",
-        "place:mediterranean"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The same Catalan architect designed Barcelona’s famous Sagrada Família basilica.",
-      "explanation": "Gaudi's Casa Milà is also known as La Pedrera, meaning “the stone quarry,” because of its rugged, undulating facade.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Casa-Mila#:~:text=Casa%20Mil%C3%A0%2C%20also%20known,Catalan%20architect%20Antoni%20Gaud%C3%AD"
-        ],
-        "checkedAt": "2026-11-19T18:24:08.961Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "64e6536e0b79e5bedd549513",
-      "correctAnswer": "James",
-      "incorrectAnswers": [
-        "Charlie",
-        "Luke",
-        "Henry"
-      ],
-      "question": {
-        "text": "Which Roald Dahl character traveled around in a large fruit?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "person:roald-dahl",
-        "topic:childrens-books",
-        "topic:literature",
-        "topic:fictional-characters"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "A boy's unlikely voyage takes place inside a giant peach.",
-      "explanation": "James is the title character of Dahl's novel James and the Giant Peach; his companions on the journey include a grasshopper and a centipede.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-20T14:35:39.358Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "6293ec247f41d6338b96eeda",
-      "correctAnswer": "William Morton",
-      "incorrectAnswers": [
-        "Mani",
-        "Edward Grace",
-        "John Locke"
-      ],
-      "question": {
-        "text": "Who was thr influential dentist who pioneered the use of anaesthetic?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:science",
-        "category:history",
-        "topic:occupations",
-        "science:medicine"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "A public ether demonstration at Boston's Massachusetts General Hospital helped establish his place in medical history.",
-      "explanation": "William Morton helped popularize surgical anesthesia after demonstrating ether at Massachusetts General Hospital in 1846.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/William-Thomas-Green-Morton#:~:text=William%20Thomas%20Green%20Morton,ether%20anesthesia%20during%20surgery"
-        ],
-        "checkedAt": "2026-11-19T14:25:11.167Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "624ab0b4348a461bfc670691",
-      "correctAnswer": "The Middle East",
-      "incorrectAnswers": [
-        "Europe",
-        "Africa",
-        "South America"
-      ],
-      "question": {
-        "text": "Where in the world are olives originally from?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "category:geography",
-        "food:fruit",
-        "place:middle-east"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Their cultivation dates back to ancient societies around the Levantine shores of the Mediterranean.",
-      "explanation": "Olive domestication is generally traced to the eastern Mediterranean, where olives became a staple food and a source of cooking oil.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T11:50:49.057Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "622a1c3b7cc59eab6f95175b",
-      "correctAnswer": "Delaware",
-      "incorrectAnswers": [
-        "Wilmington",
-        "Maryland",
-        "Pennsylvania"
-      ],
-      "question": {
-        "text": "Which river did George Washington famously cross in the American Revolutionary War?"
-      },
-      "tags": [
-        "category:history",
-        "category:geography",
-        "event:american-revolution",
-        "person:george-washington",
-        "place:rivers",
-        "place:united-states",
-        "place:north-america",
-        "place:americas",
-        "topic:american-history",
-        "topic:military"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The crossing preceded Washington's surprise attack on Hessian troops in Trenton.",
-      "explanation": "The Delaware River crossing on Christmas night 1776 enabled Washington's troops to launch a surprise attack on Hessian forces at Trenton.",
-      "sources": {
-        "urls": [
-          "https://battlefields.org/learn/revolutionary-war/battles/trenton#:~:text=After%20crossing%20the%20Delaware,Hessian%20mercenaries%20at%20Trenton"
-        ],
-        "checkedAt": "2026-11-19T00:31:55.852Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "645f9565541c4d4fc8cf2ed8",
-      "correctAnswer": "Plantain",
-      "incorrectAnswers": [
-        "Casava",
-        "Guava",
-        "Durian"
-      ],
-      "question": {
-        "text": "What is the name of the starchy 'cooking bananas' that can be sautéed and served as a side dish?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "food:fruit",
-        "food:vegetables"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "They are often fried or sautéed while green and served with savory meals in the Caribbean and West Africa.",
-      "explanation": "Plantains are starchier than dessert bananas and are usually cooked before eating. They are common in tropical cuisines.",
-      "sources": {
-        "urls": [
-          "https://www.bbc.com/food/plantain#:~:text=Plantain%20is%20a%20starchy,is%20ripe%20and%20sweeter"
-        ],
-        "checkedAt": "2026-11-19T18:25:00.256Z"
-      }
-    },
-    {
-      "category": "general_knowledge",
-      "id": "6239f8239129041bf3925cca",
-      "correctAnswer": "November",
-      "incorrectAnswers": [
-        "Naughty",
-        "North",
-        "Neat"
-      ],
-      "question": {
-        "text": "What word is used in the NATO Phonetic Alphabet for the letter N?"
-      },
-      "tags": [
-        "category:general-knowledge",
-        "topic:alphabets-and-codes"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its code word is also the name of the month that comes after October.",
-      "explanation": "November is the standardized code word used to make the letter N clear in radio and telephone communication.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T09:17:36.299Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c397cc59eab6f950e21",
-      "correctAnswer": "Herman Melville",
-      "incorrectAnswers": [
-        "Robert A. Heinlein",
-        "James Fenimore Cooper",
-        "Isabel Allende"
-      ],
-      "question": {
-        "text": "Which author wrote 'Moby-Dick'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:literature",
-        "person:authors",
-        "topic:american-literature",
-        "topic:classic-literature"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He also wrote the short story 'Bartleby, the Scrivener.'",
-      "explanation": "Herman Melville had worked aboard whaling ships, and his experiences at sea informed the novel.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Moby-Dick-novel#:~:text=Moby%20Dick%2C%20novel%20by,1851%20as%20The%20Whale"
-        ],
-        "checkedAt": "2026-11-18T18:11:02.231Z"
-      }
-    },
-    {
-      "category": "general_knowledge",
-      "id": "645cb17f7d263fd5097043e1",
-      "correctAnswer": "Defense Readiness Condition",
-      "incorrectAnswers": [
-        "Defensive Control",
-        "Defense Reaction Code",
-        "Deployment Force Condition"
-      ],
-      "question": {
-        "text": "What does the military acronym DEFCON stand for?"
-      },
-      "tags": [
-        "category:general-knowledge",
-        "topic:abbreviations-and-acronyms",
-        "topic:military"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Five levels, with 1 the most serious.",
-      "explanation": "DEFCON stands for Defense Readiness Condition, the US military's alert scale running from 5 (lowest) to 1 (highest).",
-      "sources": {
-        "urls": [
-          "https://military.com/military-life/defcon-levels.html#:~:text=DEFCON%2C%20short%20for%20Defense,a%20potential%20nuclear%20attack"
-        ],
-        "checkedAt": "2026-11-19T18:24:46.794Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "622a1c3a7cc59eab6f9510cd",
-      "correctAnswer": "Pigments from their food",
-      "incorrectAnswers": [
-        "Sunburn",
-        "A pink-pigment gene",
-        "Minerals in the water"
-      ],
-      "question": {
-        "text": "What gives flamingos their pink color?"
-      },
-      "tags": [
-        "category:science",
-        "animal:animals",
-        "animal:birds",
-        "animal:animal-behaviour",
-        "science:biology"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Brine shrimp and algae in their diet contain colorful carotenoids.",
-      "explanation": "Flamingos process carotenoids from algae and crustaceans and deposit them in their feathers, giving the feathers their pink hue.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/animal/flamingo-bird#:~:text=The%20pink%20color%20that,the%20foods%20they%20eat"
-        ],
-        "checkedAt": "2026-11-18T22:29:06.371Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "65056ff17a97013de78b54f8",
-      "correctAnswer": "11",
-      "incorrectAnswers": [
-        "9",
-        "10",
-        "8"
-      ],
-      "question": {
-        "text": "What is the next prime number after 7?"
-      },
-      "tags": [
-        "category:science",
-        "science:mathematics",
-        "science:numbers"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "After 7, skip even numbers and test whether each odd number has any divisors besides 1 and itself.",
-      "explanation": "Eleven is the smallest two-digit prime, and its only positive divisors are 1 and itself.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/science/prime-number"
-        ],
-        "checkedAt": "2026-11-20T16:28:07.403Z"
+        "checkedAt": "2026-11-19T18:24:41.496Z"
       }
     }
   ]
