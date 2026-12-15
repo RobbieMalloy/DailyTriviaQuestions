@@ -1,270 +1,179 @@
 {
-  "gameDate": "2026-12-14",
+  "gameDate": "2026-12-15",
   "difficulty": "medium",
   "results": [
     {
-      "category": "history",
-      "id": "65056df37a97013de78b5234",
-      "correctAnswer": "1929",
+      "category": "sport_and_leisure",
+      "id": "64e6fd1d0b79e5bedd55c837",
+      "correctAnswer": "Assist",
       "incorrectAnswers": [
-        "1956",
-        "1903",
-        "1991"
+        "Shoot",
+        "Block",
+        "Defend"
       ],
       "question": {
-        "text": "When did the Great Depression begin?"
+        "text": "What is the term for the play that helps your hockey teammate score a goal?"
       },
       "tags": [
+        "category:sport-and-leisure",
+        "sport:sports",
+        "sport:sports-rules-and-terms",
+        "sport:ice-hockey",
+        "sport:field-hockey"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The player who passes the puck to the scorer can earn credit without taking the shot.",
+      "explanation": "An assist is credited to a player whose play helps produce a goal; hockey goals can be awarded up to two assists.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-20T14:35:47.092Z"
+      }
+    },
+    {
+      "category": "sport_and_leisure",
+      "id": "6aba0479f1b63503c9eed8d8",
+      "correctAnswer": "Niki Lauda",
+      "incorrectAnswers": [
+        "James Hunt",
+        "Jackie Stewart",
+        "Emerson Fittipaldi"
+      ],
+      "question": {
+        "text": "Which Formula One champion returned to racing six weeks after a crash that nearly killed him?"
+      },
+      "tags": [
+        "category:sport-and-leisure",
         "category:history",
-        "event:great-depression",
-        "topic:american-history",
-        "topic:economics",
-        "era:1920s",
+        "sport:formula-one",
+        "sport:motor-racing",
+        "sport:sports",
+        "person:sportspeople",
+        "event:disasters",
+        "era:1970s",
         "era:20th-century"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "It began the same year as the Wall Street crash known as Black Tuesday.",
-      "explanation": "The Great Depression is generally dated from 1929, following the Wall Street crash; the crisis spread internationally and lasted through much of the 1930s.",
+      "hint": "The fiery 1976 Nürburgring crash left him with severe burns.",
+      "explanation": "Niki Lauda was badly burned in the 1976 German Grand Prix at the Nürburgring, then returned to race at Monza six weeks later.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/event/Great-Depression#:~:text=The%20Great%20Depression%2C%20which,downturn%20in%20modern%20history"
+          "https://formula1.com/en/latest/article/niki-laudas-1976-comeback-at-monza-f1s-best-drives-7.2unsQDzPIUws9wefP9N27Y.html#:~:text=Here%2C%20he%20looks%20back,the%20Nurburgring%20in%201976"
         ],
-        "checkedAt": "2026-11-20T14:36:48.229Z"
+        "checkedAt": "2026-11-24T21:46:36.557Z"
       }
     },
     {
       "category": "society_and_culture",
-      "id": "64824f247778562fd76a96cc",
-      "correctAnswer": "Class action",
+      "id": "62c2f9d8b3eadb0437fda6a8",
+      "correctAnswer": "World Wildlife Fund",
       "incorrectAnswers": [
-        "Criminal suit",
-        "Civil litigation",
-        "Small claims"
+        "Duolingo",
+        "NBC",
+        "Mustang"
       ],
       "question": {
-        "text": "What is the name of the type of lawsuit that represents the common interests of a large group?"
+        "text": "Which of these brands has a panda on its logo?"
       },
       "tags": [
         "category:society-and-culture",
-        "topic:law-and-crime"
+        "category:general-knowledge",
+        "org:brands",
+        "org:charities"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Consumers facing the same alleged harm may join together in one lawsuit.",
-      "explanation": "In a class action, eligible group members may be bound by the case’s outcome even if they did not participate directly.",
+      "hint": "Its familiar black-and-white bear emblem represents an international conservation organization.",
+      "explanation": "World Wildlife Fund launched Earth Hour, an annual event that encourages people to switch off nonessential lights to raise awareness of climate change.",
       "sources": {
         "urls": [
-          "https://www.law.cornell.edu/wex/class_action#:~:text=A%20class%20action%20is,larger%20group%2C%20or%20%22class%22"
+          "https://wwf.panda.org/discover/knowledge_hub/history#:~:text=This%20included%20choosing%20the,the%20now%2Dfamous%20panda%20logo"
         ],
-        "checkedAt": "2026-11-19T22:20:47.290Z"
+        "checkedAt": "2026-11-19T14:25:38.219Z"
       }
     },
     {
       "category": "science",
-      "id": "650570417a97013de78b5569",
-      "correctAnswer": "Carcinogen",
+      "id": "65056fb17a97013de78b54a1",
+      "correctAnswer": "Buoyant force",
       "incorrectAnswers": [
-        "Cyanogen",
-        "Dermatogen",
-        "Androgen"
+        "Shear force",
+        "Viscous force",
+        "Drag force"
       ],
       "question": {
-        "text": "What do we call an agent that causes cancer?"
+        "text": "What upward force acts on an object that is immersed in fluid?"
       },
       "tags": [
         "category:science",
-        "science:diseases",
-        "science:medicine"
+        "science:physics",
+        "science:forces-and-motion"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Tobacco smoke and ultraviolet radiation are familiar examples of this kind of harmful agent.",
-      "explanation": "Carcinogens can damage DNA or disrupt cell regulation, increasing the risk that cells become cancerous.",
+      "hint": "Archimedes' principle says this force equals the weight of the fluid the object displaces.",
+      "explanation": "The buoyant force follows Archimedes' principle: its magnitude equals the weight of the fluid displaced by the immersed object.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/science/carcinogen#:~:text=carcinogen%20%2C%20any%20of,cause%20cancer%20in%20humans"
+          "https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle#:~:text=The%20buoyant%20force%20is,object%20in%20any%20fluid"
         ],
-        "checkedAt": "2026-11-20T16:28:37.027Z"
+        "checkedAt": "2026-11-20T16:27:42.376Z"
       }
     },
     {
-      "category": "society_and_culture",
-      "id": "647f9dec3a4302a719271667",
-      "correctAnswer": "A novice",
+      "category": "science",
+      "id": "6477bada550bc819ad646b54",
+      "correctAnswer": "Agitate",
       "incorrectAnswers": [
-        "A friar",
-        "A cleric",
-        "A nun"
+        "Oscillate",
+        "Dilute",
+        "Tremble"
       ],
       "question": {
-        "text": "What is the term for a person who has joined a Catholic religious order, but has not yet taken vows, originating from the Latin for 'new'?"
+        "text": "In laboratory settings, what word is used to refer to the act of stirring or shaking a liquid?"
       },
       "tags": [
-        "category:society-and-culture",
-        "topic:religion",
-        "topic:christianity",
-        "topic:language",
-        "topic:etymology",
+        "category:science",
+        "science:chemistry",
         "topic:words"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "They are in a period of training before making religious vows.",
-      "explanation": "A novice undergoes a novitiate, a period of preparation and discernment before making religious vows.",
+      "hint": "Laboratory protocols may call for this before testing a sample to make its contents uniform.",
+      "explanation": "Agitating a liquid helps distribute its contents or resuspend settled material; a vortex mixer does this rapidly.",
       "sources": {
         "urls": [],
-        "checkedAt": "2026-11-19T22:20:18.061Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "622a1c3a7cc59eab6f95103c",
-      "correctAnswer": "Ra",
-      "incorrectAnswers": [
-        "Rd",
-        "Gi",
-        "Rm"
-      ],
-      "question": {
-        "text": "What is the chemical symbol for radium?"
-      },
-      "tags": [
-        "category:science",
-        "science:chemistry",
-        "science:chemical-elements"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It sits below barium in Group 2 of the periodic table.",
-      "explanation": "Ra uses the first two letters of radium's name. Radium was named for the rays emitted by its radioactive compounds.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Radium&oldid=1384415975#:~:text=Radium%20is%20a%20chemical,and%20atomic%20number%2088"
-        ],
-        "checkedAt": "2026-11-18T22:28:30.595Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "65056e847a97013de78b52ff",
-      "correctAnswer": "Latin",
-      "incorrectAnswers": [
-        "Greek",
-        "Italian",
-        "Etruscan"
-      ],
-      "question": {
-        "text": "Which language was most commonly spoken in Ancient Rome?"
-      },
-      "tags": [
-        "category:history",
-        "category:society-and-culture",
-        "era:ancient-rome",
-        "era:ancient-world",
-        "topic:latin",
-        "topic:language"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The language of Roman law and public life later gave rise to the Romance languages.",
-      "explanation": "Latin is the ancestor of the Romance languages, including Italian, French, Spanish, Portuguese, and Romanian.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-20T14:37:34.352Z"
+        "checkedAt": "2026-11-19T20:37:05.954Z"
       }
     },
     {
       "category": "music",
-      "id": "622a1c397cc59eab6f950c3f",
-      "correctAnswer": "Coldplay",
+      "id": "62506425e12f6dec240bdf9d",
+      "correctAnswer": "Frankie Goes to Hollywood",
       "incorrectAnswers": [
-        "Keane",
-        "Travis",
-        "Snow Patrol"
+        "Quiet Riot",
+        "Divinyls",
+        "Kajagoogoo"
       ],
       "question": {
-        "text": "Which British band released the song 'Paradise'?"
+        "text": "'Relax' was a 1984 UK number one for which band?"
       },
       "tags": [
         "category:music",
-        "music:musicians",
-        "music:rock",
-        "music:indie-and-alternative"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its frontman is Chris Martin.",
-      "explanation": "“Paradise” was released as a single from Coldplay’s fifth studio album, Mylo Xyloto.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T18:09:40.674Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "64dd35bb9cef2bd3a34a8d53",
-      "correctAnswer": "Mark Zuckerberg",
-      "incorrectAnswers": [
-        "Bill Gates",
-        "Steve Jobs",
-        "Jeff Bezos"
-      ],
-      "question": {
-        "text": "Who co-founded Facebook?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "topic:business",
-        "org:companies",
-        "org:tech-companies",
-        "org:social-media-platforms",
-        "person:business-leaders"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He launched the social network from his Harvard dorm room with fellow students.",
-      "explanation": "Mark Zuckerberg first developed Facebook as TheFacebook, a site initially limited to Harvard students.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/money/Mark-Zuckerberg#:~:text=Mark%20Zuckerberg%20is%20an,social%20networking%20site%20Facebook"
-        ],
-        "checkedAt": "2026-11-20T14:35:23.916Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "625063b5e12f6dec240bdf7c",
-      "correctAnswer": "a-ha",
-      "incorrectAnswers": [
-        "Biz Markie",
-        "Haddaway",
-        "Bobby McFerrin"
-      ],
-      "question": {
-        "text": "Who had a hit in 1985 with Take on Me?"
-      },
-      "tags": [
-        "category:music",
-        "music:musicians",
         "music:charts",
-        "music:punk-and-new-wave",
+        "music:pop",
+        "music:musicians",
         "era:1980s",
         "era:20th-century"
       ],
@@ -272,427 +181,564 @@
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "The Norwegian synth-pop trio became famous for an animated music video that blends live action with comic-book art.",
-      "explanation": "A-ha’s music video combined live action with pencil-sketch animation, helping the song reach a worldwide audience.",
+      "hint": "The band's name nods to the film capital.",
+      "explanation": "Frankie Goes to Hollywood's debut single 'Relax' reached number one in the UK in January 1984 after a BBC ban.",
       "sources": {
         "urls": [
-          "https://billboard.com/pro/a-ha-take-on-me-number-1-hot-100-rewinding-charts#:~:text=In%201985%2C%20A%2DHa%E2%80%99s%20%E2%80%98Take,1%2C%20Thanks%20to%20MTV"
+          "https://en.wikipedia.org/w/index.php?title=Relax_%28song%29&oldid=1378556264"
         ],
-        "checkedAt": "2026-11-19T11:51:40.727Z"
+        "checkedAt": "2026-11-19T11:51:50.153Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c367cc59eab6f950205",
+      "correctAnswer": "Stanley Kubrick",
+      "incorrectAnswers": [
+        "Steven Spielberg",
+        "Woody Allen",
+        "Martin Scorsese"
+      ],
+      "question": {
+        "text": "Which director directed 2001: A Space Odyssey?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "person:film-directors",
+        "person:stanley-kubrick",
+        "topic:film",
+        "topic:science-fiction"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The same filmmaker also directed Dr. Strangelove and The Shining.",
+      "explanation": "Stanley Kubrick co-wrote the screenplay with science-fiction author Arthur C. Clarke, whose story “The Sentinel” helped inspire the film.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=2001%3A_A_Space_Odyssey&oldid=1385176798#:~:text=2001%3A%20A%20Space%20Odyssey,directed%20by%20Stanley%20Kubrick"
+        ],
+        "checkedAt": "2026-11-18T15:44:34.703Z"
       }
     },
     {
       "category": "society_and_culture",
-      "id": "64720cd93bbb58c31f411ccc",
-      "correctAnswer": "Reincarnation",
+      "id": "622a1c367cc59eab6f950134",
+      "correctAnswer": "Oedipus",
       "incorrectAnswers": [
-        "Immortality",
-        "Purgatory",
-        "Afterlife"
+        "Jason",
+        "Hercules",
+        "Perseus"
       ],
       "question": {
-        "text": "What is the term used for the belief that the soul is reborn in a new form after death?"
+        "text": "In Greek mythology, who solved the riddle of the Sphinx?"
       },
       "tags": [
         "category:society-and-culture",
-        "topic:religion"
+        "topic:greek-mythology",
+        "topic:mythology"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Hindu and Buddhist teachings often connect this belief with the cycle called samsara.",
-      "explanation": "Reincarnation is central to many Hindu traditions; Buddhism also teaches cycles of rebirth, though it generally does not describe them as the return of a permanent soul.",
+      "hint": "Freud’s famous complex is named after this Theban hero.",
+      "explanation": "Oedipus answered that it was a human: crawling as a baby, walking on two legs as an adult, and using a cane in old age.",
       "sources": {
         "urls": [
-          "https://kids.britannica.com/students/article/reincarnation/334381#:~:text=In%20religion%20and%20philosophy%2C,vegetable%2C%20is%20called%20reincarnation"
+          "https://www.britannica.com/topic/Oedipus-Greek-mythology#:~:text=Oedipus%20successfully%20answered%20the,the%20Sphinx%20killed%20herself"
         ],
-        "checkedAt": "2026-11-19T20:36:04.277Z"
+        "checkedAt": "2026-11-18T15:43:45.788Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c397cc59eab6f950cbd",
+      "correctAnswer": "Pink Floyd",
+      "incorrectAnswers": [
+        "Wings",
+        "Rudimental",
+        "The Alan Parsons Project"
+      ],
+      "question": {
+        "text": "Which English rock band released the studio album 'Wish You Were Here'?"
+      },
+      "tags": [
+        "category:music",
+        "music:pink-floyd",
+        "music:rock",
+        "music:albums"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Their previous album became famous for its prism-and-rainbow cover.",
+      "explanation": "Pink Floyd's album includes “Shine On You Crazy Diamond,” a song written in tribute to former band member Syd Barrett.",
+      "sources": {
+        "urls": [
+          "https://shop.pinkfloyd.com/products/wish-you-were-here-cd#:~:text=Wish%20You%20Were%20Here,1975%20by%20Harvest%20Records"
+        ],
+        "checkedAt": "2026-11-18T18:10:04.782Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "622a1c367cc59eab6f9503b2",
+      "correctAnswer": "Bethlehem",
+      "incorrectAnswers": [
+        "Jerusalem",
+        "Jericho",
+        "Nazareth"
+      ],
+      "question": {
+        "text": "Which city is believed to be the birthplace of Jesus of Nazareth?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "category:geography",
+        "place:cities",
+        "place:israel",
+        "place:asia",
+        "place:middle-east",
+        "place:levant",
+        "topic:christianity",
+        "topic:religion",
+        "work:the-bible"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The Gospel accounts place the nativity in the town also associated with King David.",
+      "explanation": "Bethlehem is home to the Church of the Nativity, a major pilgrimage site associated with Jesus’s birth.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Bethlehem#:~:text=Christian%20theologians%20link%20this,was%20born%20in%20Bethlehem"
+        ],
+        "checkedAt": "2026-11-18T16:58:06.551Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c3c7cc59eab6f95198e",
+      "correctAnswer": "Ladies Love Cool James",
+      "incorrectAnswers": [
+        "Live Laugh Cool Jokes",
+        "Little Lean Cool Jams",
+        "Look Look Cool Jives"
+      ],
+      "question": {
+        "text": "What does LL Cool J.'s name stand for?"
+      },
+      "tags": [
+        "category:music",
+        "category:society-and-culture",
+        "music:hip-hop",
+        "music:musicians",
+        "topic:abbreviations-and-acronyms",
+        "topic:pseudonyms"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The initials introduce a playful boast about his appeal, followed by a familiar shortened form of his given name.",
+      "explanation": "LL Cool J stands for Ladies Love Cool James. The rapper's birth name is James Todd Smith.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/LL-Cool-J#:~:text=Rapper%20LL%20Cool%20J%E2%80%99s,%E2%80%9CLadies%20Love%20Cool%20James.%E2%80%9D"
+        ],
+        "checkedAt": "2026-11-19T00:32:55.091Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "639c9da4929b90846f2fc97c",
+      "correctAnswer": "Classical",
+      "incorrectAnswers": [
+        "Gothic",
+        "Baroque",
+        "Modernist"
+      ],
+      "question": {
+        "text": "The Pantheon in Rome is an example of what style of architecture?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "category:history",
+        "place:rome",
+        "place:italy",
+        "place:europe",
+        "place:southern-europe",
+        "place:landmarks",
+        "era:ancient-rome",
+        "topic:architecture"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its columns and temple-like portico echo ancient Greek and Roman design.",
+      "explanation": "The Pantheon is an example of Classical architecture, drawing on the design traditions of ancient Greece and Rome.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T16:23:39.685Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "6262af424b176d54800e3db9",
+      "correctAnswer": "I don't care",
+      "incorrectAnswers": [
+        "Interdependent carers",
+        "In da crew",
+        "I'm doing crap"
+      ],
+      "question": {
+        "text": "If someone typed the letters 'IDC' in a message, what would they mean?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "category:general-knowledge",
+        "topic:abbreviations-and-acronyms",
+        "topic:internet-culture",
+        "topic:slang"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The initials expand into a casual first-person response often used to brush off a choice.",
+      "explanation": "IDC is informal texting shorthand for “I don't care”; its tone can come across as dismissive.",
+      "sources": {
+        "urls": [
+          "https://www.howtogeek.com/726026/what-does-idc-mean-and-how-do-you-use-it#:~:text=IDC%20stands%20for%20%22I%20don't%20care.%22"
+        ],
+        "checkedAt": "2026-11-19T14:24:19.786Z"
       }
     },
     {
       "category": "film_and_tv",
-      "id": "63a0398fc7d86251f9b65c7f",
-      "correctAnswer": "Jafar",
+      "id": "62573f609da29df7b05f7398",
+      "correctAnswer": "An agent of the secret police, spying on a writer and his lover, finds himself becoming absorbed by their lives.",
       "incorrectAnswers": [
-        "Ursula",
-        "Hades",
-        "Maleficent"
+        "A young F.B.I. cadet must receive the help of a cannibal to help catch another serial killer.",
+        "A screenwriter develops a relationship with a faded film star determined to make a return.",
+        "A mentally unstable veteran has urges for violence after witnessing decadence and sleaze."
       ],
       "question": {
-        "text": "What is the name of the villain in Aladdin?"
+        "text": "What is the plot of the movie The Lives of Others?"
       },
       "tags": [
         "category:film-and-tv",
         "topic:film",
-        "topic:animated-films",
-        "topic:fictional-characters",
-        "org:disney",
-        "org:film-studios"
+        "topic:film-plots",
+        "topic:world-cinema",
+        "topic:spy-fiction"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "He is the Sultan’s scheming royal adviser who wants to control the Genie’s lamp.",
-      "explanation": "Jafar was voiced by Jonathan Freeman, who also played the role in the Broadway musical adaptation.",
+      "hint": "The Stasi was East Germany’s state security service during the Cold War.",
+      "explanation": "The Lives of Others follows Stasi officer Gerd Wiesler as he monitors playwright Georg Dreyman and actress Christa-Maria Sieland; the surveillance gradually changes his loyalties.",
       "sources": {
-        "urls": [
-          "https://d23.com/a-to-z/aladdin-film/#:~:text=Help%20comes%20when%20the,the%20Cave%20of%20Wonders",
-          "https://en.wikipedia.org/w/index.php?title=Jafar_%28Aladdin%29&oldid=1373924955#:~:text=Jafar%20is%20a%20fictional,animated%20film%20Aladdin%20(1992)"
-        ],
-        "checkedAt": "2026-11-19T16:24:04.737Z"
+        "urls": [],
+        "checkedAt": "2026-11-19T13:12:31.867Z"
       }
     },
     {
-      "category": "history",
-      "id": "6af74ab4034e45b04e31bc7c",
-      "correctAnswer": "Finland",
+      "category": "geography",
+      "id": "647129af64c916f9c84814b2",
+      "correctAnswer": "California",
+      "incorrectAnswers": [
+        "Texas",
+        "New York",
+        "Florida"
+      ],
+      "question": {
+        "text": "Which U.S. state has the largest sub-national economy in the world?"
+      },
+      "tags": [
+        "category:geography",
+        "category:general-knowledge",
+        "category:society-and-culture",
+        "place:california",
+        "place:us-states",
+        "place:united-states",
+        "place:north-america",
+        "place:americas",
+        "place:west-coast",
+        "topic:economics",
+        "topic:business"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Silicon Valley and Hollywood are both located in this state.",
+      "explanation": "Technology, entertainment, agriculture, and international trade all contribute to California's vast economy.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T20:35:47.297Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "6b0e67e7ea2a98719673dc72",
+      "correctAnswer": "Charles Babbage",
+      "incorrectAnswers": [
+        "Alan Turing",
+        "George Boole",
+        "John von Neumann"
+      ],
+      "question": {
+        "text": "Which English mathematician designed the Analytical Engine, a forerunner of the modern computer?"
+      },
+      "tags": [
+        "category:science",
+        "category:history",
+        "person:inventors",
+        "science:computing",
+        "science:inventions",
+        "science:technology"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He also designed the Difference Engine, an earlier mechanical calculating machine.",
+      "explanation": "Charles Babbage's Analytical Engine was never completed, but its design included features such as a processor and memory. Ada Lovelace wrote notes describing how it could carry out calculations.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/technology/Analytical-Engine#:~:text=Analytical%20Engine%2C%20generally%20considered,in%20the%2019th%20century"
+        ],
+        "checkedAt": "2026-12-01T10:17:53.224Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "622a1c3b7cc59eab6f9516fc",
+      "correctAnswer": "John Lennon",
+      "incorrectAnswers": [
+        "Muhammad Ali",
+        "Josef Stalin",
+        "Geri Halliwell"
+      ],
+      "question": {
+        "text": "Who caused outrage with the quote 'We are more popular than Jesus now'?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "category:music",
+        "music:the-beatles",
+        "music:musicians",
+        "topic:famous-quotes",
+        "topic:pop-culture"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He was a member of the British band whose hits included “Hey Jude” and “Let It Be.”",
+      "explanation": "John Lennon made the remark in a 1966 interview. It sparked backlash, especially in the United States, where some radio stations boycotted the Beatles and fans burned their records.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=More_popular_than_Jesus&oldid=1386329799"
+        ],
+        "checkedAt": "2026-11-19T00:31:44.650Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "625e9fa8796f721e95543fad",
+      "correctAnswer": "Puerto Rico",
       "incorrectAnswers": [
         "Sweden",
-        "Norway",
-        "Denmark"
+        "Sri Lanka",
+        "Iceland"
       ],
       "question": {
-        "text": "Which Nordic country is home to Nokia, which began as a paper mill in 1865?"
+        "text": "Which country's flag fits the description of 'Five equal horizontal bands of red alternating with white. A blue triangle on the left containing a white star.'?"
       },
       "tags": [
         "category:geography",
-        "category:history",
-        "category:society-and-culture",
-        "place:finland",
-        "place:europe",
-        "place:nordic-countries",
-        "org:companies",
-        "org:tech-companies"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its capital is Helsinki, and it shares a long eastern border with Russia.",
-      "explanation": "Finland is home to Nokia, which expanded from paper production into rubber, cables and electronics before becoming known for mobile phones.",
-      "sources": {
-        "urls": [
-          "https://encyclopedia.com/social-sciences-and-law/economics-business-and-labor/businesses-and-occupations/nokia-corp#:~:text=Originally%20a%20manufacturer%20of,name%20in%20central%20Finland"
-        ],
-        "checkedAt": "2026-11-25T13:02:06.993Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "627164391ba117625baac950",
-      "correctAnswer": "Cuba",
-      "incorrectAnswers": [
-        "Brazil",
-        "Zimbabwe",
-        "Finland"
-      ],
-      "question": {
-        "text": "Which country is associated with the cocktail Mojito?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "category:geography",
-        "food:drinks",
-        "food:alcoholic-drinks",
-        "food:cocktails",
-        "food:world-cuisine",
-        "place:cuba",
-        "place:north-america",
-        "place:americas",
-        "place:latin-america",
-        "place:caribbean"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This Caribbean island nation is home to Havana, where the mojito is strongly associated with local cocktail culture.",
-      "explanation": "Cuba is widely associated with the mojito, whose mint and lime are muddled before rum and soda are added.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Mojito&oldid=1384555400#:~:text=Mojito%20(%3B%20Spanish%3A%20%5Bmo%CB%88xito%5D),a%20traditional%20Cuban%20punch"
-        ],
-        "checkedAt": "2026-11-19T14:24:48.971Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94fac3",
-      "correctAnswer": "Eddie Redmayne",
-      "incorrectAnswers": [
-        "Steve Carell",
-        "Bradley Cooper",
-        "Benedict Cumberbatch"
-      ],
-      "question": {
-        "text": "Who won the Academy Award for Best Actor for playing Stephen Hawking in The Theory of Everything?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "event:academy-awards",
-        "person:actors",
-        "topic:film",
-        "topic:awards-and-honours"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Nominees in the same category included Steve Carell and Bradley Cooper.",
-      "explanation": "Eddie Redmayne won the Academy Award for Best Actor for playing Stephen Hawking in The Theory of Everything, at the 87th Academy Awards held in 2015.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/Eddie-Redmayne#:~:text=He%20won%20both%20the,Theory%20of%20Everything%20(2014)"
-        ],
-        "checkedAt": "2026-11-18T22:26:33.431Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "648889175dba6c873ef650e1",
-      "correctAnswer": "10",
-      "incorrectAnswers": [
-        "1",
-        "2",
-        "0"
-      ],
-      "question": {
-        "text": "An earthquake with a magnitude of 8 on the Richter scale has waves that are how many times larger than one with a magnitude of 7?"
-      },
-      "tags": [
-        "category:science",
-        "science:volcanoes-and-earthquakes",
-        "science:earth-science",
-        "science:physics"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Each whole-number step on this scale represents a fixed multiplicative change in wave amplitude.",
-      "explanation": "The answer is 10: a one-unit increase on the Richter scale means ten times the measured wave amplitude. The energy released increases by roughly 32 times instead.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/science/Richter-scale"
-        ],
-        "checkedAt": "2026-11-19T22:21:24.413Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "6aeec074c08d94fc732de261",
-      "correctAnswer": "Piña colada",
-      "incorrectAnswers": [
-        "Mojito",
-        "Margarita",
-        "Daiquiri"
-      ],
-      "question": {
-        "text": "Which cocktail is the official drink of Puerto Rico?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "category:society-and-culture",
-        "food:cocktails",
-        "food:alcoholic-drinks",
-        "food:drinks",
-        "food:world-cuisine",
-        "topic:customs-and-traditions",
-        "place:north-america",
-        "place:americas",
+        "topic:flags",
+        "topic:national-symbols",
         "place:caribbean",
-        "place:latin-america"
+        "place:north-america",
+        "place:americas"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "This creamy rum-based drink is associated with San Juan's Caribe Hilton hotel.",
-      "explanation": "Piña colada is typically made with rum, coconut cream, and pineapple juice; its name means “strained pineapple” in Spanish.",
+      "hint": "Its flag echoes Cuba’s, with the colors of the stripes and triangle reversed.",
+      "explanation": "Puerto Rico’s flag shares its basic design with Cuba’s flag, but the red and blue elements are reversed.",
       "sources": {
         "urls": [
-          "https://abcnews.com/GMA/Food/easy-recipe-recreate-original-pina-colada-official-drink/story?id=78757998#:~:text=In%201978%2C%20the%20Pi%C3%B1a,drink%20of%20Puerto%20Rico"
+          "https://en.wikipedia.org/w/index.php?title=Flag_of_Puerto_Rico&oldid=1383660815"
         ],
-        "checkedAt": "2026-11-25T10:31:40.191Z"
+        "checkedAt": "2026-11-19T13:13:32.142Z"
       }
     },
     {
-      "category": "science",
-      "id": "62443781746187c5e7be9359",
-      "correctAnswer": "It is used to relieve pain.",
+      "category": "geography",
+      "id": "63b058724799123c67712f2f",
+      "correctAnswer": "Kangchenjunga",
       "incorrectAnswers": [
-        "It is used in disinfectants and antiseptics.",
-        "It is used in laundry detergent.",
-        "It is used as an ingredient in baking."
+        "Nanda Devi",
+        "Kamet",
+        "Mt. Everest"
       ],
       "question": {
-        "text": "What is the chemical nitrous oxide often used for?"
+        "text": "Which is the highest mountain in India?"
       },
       "tags": [
-        "category:science",
-        "science:chemistry",
-        "science:chemical-compounds",
-        "science:medicine",
-        "science:drugs-and-medicines"
+        "category:geography",
+        "place:india",
+        "place:asia",
+        "place:south-asia",
+        "place:himalayas",
+        "place:mountains",
+        "topic:geographical-records"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Dentists sometimes use this gas during procedures; it is widely nicknamed laughing gas.",
-      "explanation": "Nitrous oxide, also called laughing gas, can be inhaled in controlled doses for pain relief, including during dental care.",
+      "hint": "It is the world's third-highest peak and stands on the India–Nepal border.",
+      "explanation": "Kangchenjunga is the highest peak in India and the third-highest mountain in the world.",
       "sources": {
         "urls": [
-          "https://yourroom.health.nsw.gov.au/publicationdocuments/Nitrous_Oxide_Fact_Sheet_updated_2023_2026.pdf#:~:text=Commonly%20known%20as%20%E2%80%98laughing,relief%20in%20clinical%20settings"
+          "https://c2c.wii.gov.in/khangchendzonga-national-park#:~:text=The%20park%20has%20Mt,of%208%2C586%20m%20asl"
         ],
-        "checkedAt": "2026-11-19T11:50:35.541Z"
+        "checkedAt": "2026-11-19T16:24:41.646Z"
+      }
+    },
+    {
+      "category": "general_knowledge",
+      "id": "6463398e01d576cfac3aa38e",
+      "correctAnswer": "Lone Wolf",
+      "incorrectAnswers": [
+        "Black Sheep",
+        "Han Solo",
+        "Alpha Male"
+      ],
+      "question": {
+        "text": "What is the term for a canis lupus that prefers to live independent of others or leaves its pack?"
+      },
+      "tags": [
+        "category:general-knowledge",
+        "category:science",
+        "animal:animals",
+        "animal:mammals",
+        "animal:animal-behaviour",
+        "topic:animal-terminology"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The expression contrasts this species’ social pack behavior with an animal outside the group.",
+      "explanation": "Lone Wolf is a common metaphor for someone who prefers acting alone, though wolves are social animals that usually live in packs.",
+      "sources": {
+        "urls": [
+          "https://www.fws.gov/story/leaving-pack#:~:text=Every%20year%2C%20individual%20wolves,wolf%E2%80%9D%20in%20the%20wild"
+        ],
+        "checkedAt": "2026-11-19T20:35:27.607Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "622a1c387cc59eab6f950ad7",
+      "correctAnswer": "France",
+      "incorrectAnswers": [
+        "Monaco",
+        "Algeria",
+        "Belgium"
+      ],
+      "question": {
+        "text": "Which of these countries borders Spain?"
+      },
+      "tags": [
+        "category:geography",
+        "topic:borders",
+        "place:spain",
+        "place:europe",
+        "place:iberia",
+        "place:southern-europe",
+        "place:france",
+        "place:western-europe"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The Pyrenees form much of this neighboring country's boundary with Spain.",
+      "explanation": "France and Spain meet along the Pyrenees, which stretch from the Bay of Biscay to the Mediterranean.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=France&oldid=1386236169#:~:text=Metropolitan%20France%20shares%20borders,Spain%20to%20the%20south"
+        ],
+        "checkedAt": "2026-11-18T18:08:37.331Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "622a1c3b7cc59eab6f95173f",
+      "correctAnswer": "Mini",
+      "incorrectAnswers": [
+        "Beetle",
+        "Porsche 911",
+        "E-Type"
+      ],
+      "question": {
+        "text": "Which iconic car did Austin And Morris launch in 1959?"
+      },
+      "tags": [
+        "category:general-knowledge",
+        "category:society-and-culture",
+        "topic:cars-and-motoring",
+        "topic:transport",
+        "org:car-manufacturers",
+        "org:brands",
+        "era:1950s",
+        "era:20th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its wheels were mounted near the corners, a layout that maximized room inside.",
+      "explanation": "The original model was sold as the Austin Seven and the Morris Mini-Minor, reflecting the two marques named in the question.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/technology/Mini#:~:text=It%20was%20the%20British,it%20is%20now%20known"
+        ],
+        "checkedAt": "2026-11-19T00:31:52.353Z"
       }
     },
     {
       "category": "arts_and_literature",
-      "id": "65056f897a97013de78b546b",
-      "correctAnswer": "Edward II",
+      "id": "64dfa27da6681754ea052bb4",
+      "correctAnswer": "John Grisham",
       "incorrectAnswers": [
-        "Romeo and Juliet",
-        "Hamlet",
-        "Midsummer Night's Dream"
+        "Stephen King",
+        "J.K. Rowling",
+        "Dan Brown"
       ],
       "question": {
-        "text": "Which of these is NOT a work by Shakespeare?"
+        "text": "Which author had a No. 1 bestseller in 2015 with his latest legal thriller 'Rogue Lawyer'?"
       },
       "tags": [
         "category:arts-and-literature",
-        "person:william-shakespeare",
-        "person:playwrights",
+        "person:authors",
         "topic:literature",
-        "topic:british-literature"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its author, Christopher Marlowe, was a contemporary of Shakespeare.",
-      "explanation": "Edward II is a history play by Christopher Marlowe, depicting the troubled reign of the medieval English king.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-20T16:27:26.251Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "62ab32ff5202de619af28136",
-      "correctAnswer": "BMW",
-      "incorrectAnswers": [
-        "Citroën",
-        "Mercedes-Benz",
-        "Honda"
-      ],
-      "question": {
-        "text": "Which car manufacturer makes the 3-Series?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:general-knowledge",
-        "topic:cars-and-motoring",
-        "topic:business",
-        "org:car-manufacturers",
-        "org:companies",
-        "org:brands"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The maker is headquartered in Munich and uses a blue-and-white roundel as its logo.",
-      "explanation": "BMW introduced the 3 Series in 1975, and it became one of the brand's best-known compact executive car lines.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=BMW_3_Series&oldid=1385065921#:~:text=The%20BMW%203%20series,BMW%20since%20May%201975"
-        ],
-        "checkedAt": "2026-11-19T14:25:33.282Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "647129af64c916f9c84814b6",
-      "correctAnswer": "Joseph Fiennes",
-      "incorrectAnswers": [
-        "Tom Hiddleston",
-        "Benedict Cumberbatch",
-        "Hugh Grant"
-      ],
-      "question": {
-        "text": "Who played the title role in the movie Shakespeare In Love?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "person:actors",
-        "topic:film"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He later played Commander Fred Waterford in the television adaptation of The Handmaid's Tale.",
-      "explanation": "Joseph Fiennes played a fictionalized William Shakespeare in the film. Shakespeare in Love won the Academy Award for Best Picture.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Shakespeare_in_Love&oldid=1369929863#:~:text=The%20film%20depicts%20a,of%20Romeo%20and%20Juliet"
-        ],
-        "checkedAt": "2026-11-19T20:35:48.011Z"
-      }
-    },
-    {
-      "category": "general_knowledge",
-      "id": "64e6fd5e0b79e5bedd55c88e",
-      "correctAnswer": "Gecko",
-      "incorrectAnswers": [
-        "Iguana",
-        "Chameleon",
-        "Komodo Dragon"
-      ],
-      "question": {
-        "text": "What is the name of the lizard known for its ability to climb vertical surfaces?"
-      },
-      "tags": [
-        "category:science",
-        "animal:animals",
-        "animal:reptiles",
-        "animal:animal-behaviour"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its toe pads can grip smooth walls and ceilings.",
-      "explanation": "Geckos can cling to surfaces using microscopic structures on their toe pads, which help them adhere even to glass.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/animal/gecko#:~:text=Many%20gecko%20species%20have,climb%20smooth%2C%20vertical%20surfaces"
-        ],
-        "checkedAt": "2026-11-20T14:36:05.009Z"
-      }
-    },
-    {
-      "category": "general_knowledge",
-      "id": "64f6d9b9660c3a8d960101ea",
-      "correctAnswer": "$1.00",
-      "incorrectAnswers": [
-        "$1,000",
-        "$10,000",
-        "$100,000"
-      ],
-      "question": {
-        "text": "What did Mark Zuckerberg ask Facebook for as his salary in 2013?"
-      },
-      "tags": [
-        "category:general-knowledge",
-        "category:society-and-culture",
-        "person:business-leaders",
-        "topic:business",
-        "topic:money-and-finance",
+        "topic:american-literature",
+        "topic:modern-fiction",
         "era:2010s",
         "era:21st-century"
       ],
@@ -700,263 +746,238 @@
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Like Steve Jobs, he chose a symbolic annual paycheck instead of a conventional executive salary.",
-      "explanation": "Facebook reported Zuckerberg’s base salary as $1.00 in 2013, though his total compensation was higher because it included other costs and benefits.",
+      "hint": "He also wrote The Firm, a legal thriller adapted into a film.",
+      "explanation": "John Grisham practiced law before becoming a full-time novelist, drawing on that background for many of his legal thrillers.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Mark_Zuckerberg&oldid=1386305098#:~:text=On%20January%201%2C%202013%2C,into%20effect%20for%20Zuckerberg"
+          "https://jgrisham.com/rogue-lawyer#:~:text=%231%20NEW%20YORK%20TIMES,at%20his%20very%20best"
         ],
-        "checkedAt": "2026-11-20T14:36:27.853Z"
+        "checkedAt": "2026-11-20T14:35:30.221Z"
       }
     },
     {
-      "category": "music",
-      "id": "622a1c397cc59eab6f950d55",
-      "correctAnswer": "Foo Fighters",
+      "category": "film_and_tv",
+      "id": "6abdf8bdd9f0c9095dfbb315",
+      "correctAnswer": "Dick Van Dyke",
       "incorrectAnswers": [
-        "Weezer",
-        "Green Day",
-        "The Killers"
+        "Gene Kelly",
+        "Fred Astaire",
+        "Bing Crosby"
       ],
       "question": {
-        "text": "Which band includes 'Dave Grohl'?"
+        "text": "Which American actor played Bert the chimney sweep in 'Mary Poppins'?"
       },
       "tags": [
-        "category:music",
-        "music:musicians",
-        "music:rock"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "After Nirvana ended, Dave Grohl launched this band as its frontman.",
-      "explanation": "Dave Grohl formed Foo Fighters after Nirvana ended and played nearly every instrument on the band's 1995 debut album.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Foo-Fighters#:~:text=Foo%20Fighters%20originated%20in,grunge%20rock%20band%20Nirvana"
-        ],
-        "checkedAt": "2026-11-18T18:10:21.982Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "6357fd1f68bd5000211e717f",
-      "correctAnswer": "China",
-      "incorrectAnswers": [
-        "Mozambique",
-        "Brazil",
-        "Rwanda"
-      ],
-      "question": {
-        "text": "Cantonese is a language spoken in which of these countries?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:geography",
-        "topic:languages-of-the-world",
-        "place:china",
-        "place:asia",
-        "place:east-asia"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It is especially associated with Guangdong and nearby Hong Kong.",
-      "explanation": "Cantonese is part of the Yue language group and is widely spoken in southern China.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Cantonese-language#:~:text=Cantonese%20language%2C%20variety%20of,Hong%20Kong%2C%20and%20Macau"
-        ],
-        "checkedAt": "2026-11-19T14:25:51.985Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "6488deed50a27f7378a91df4",
-      "correctAnswer": "ZZ Top",
-      "incorrectAnswers": [
-        "AC/DC",
-        "Metallica",
-        "Guns N' Roses"
-      ],
-      "question": {
-        "text": "Which rock band's hits include \"Gimme All Your Lovin\" and \"Sharp Dressed Man\"?"
-      },
-      "tags": [
-        "category:music",
-        "music:rock",
-        "music:musicians",
-        "music:charts"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The Texas blues-rock trio is famous for its long-bearded guitarists.",
-      "explanation": "ZZ Top formed in Houston and became known for its blues-rock sound and the long beards worn by two members.",
-      "sources": {
-        "urls": [
-          "https://britannica.com/news/1472052/72139238d1dbf3d277bdb3b8584eecc9#:~:text=Frank%20Beard%2C%20the%20drummer,and%20%E2%80%9CLegs%2C%E2%80%9D%20has%20died"
-        ],
-        "checkedAt": "2026-11-19T22:21:39.872Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "65056f4a7a97013de78b5413",
-      "correctAnswer": "Aardvark",
-      "incorrectAnswers": [
-        "Anteater",
-        "Meerkat",
-        "Armadillo"
-      ],
-      "question": {
-        "text": "Which animal's name comes from Afrikaans words meaning \"earth pig\"?"
-      },
-      "tags": [
-        "category:science",
-        "category:society-and-culture",
-        "animal:animals",
-        "animal:mammals",
-        "animal:african-wildlife",
-        "topic:etymology",
-        "topic:language"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This nocturnal African mammal uses a long snout to feed on ants and termites.",
-      "explanation": "Aardvark comes from Afrikaans aard, meaning “earth,” and vark, meaning “pig”; despite its name, it is not a pig.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/animal/aardvark#:~:text=The%20name%20aardvark%E2%80%94Afrikaans%20for,face%20and%20burrowing%20habits"
-        ],
-        "checkedAt": "2026-11-20T16:27:00.898Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c357cc59eab6f94fddf",
-      "correctAnswer": "Britney Spears",
-      "incorrectAnswers": [
-        "Madonna",
-        "Janet Jackson",
-        "Christina Aguilera"
-      ],
-      "question": {
-        "text": "Which American singer released the song 'Stronger' in 2000?"
-      },
-      "tags": [
-        "category:music",
-        "music:pop",
-        "music:musicians",
-        "era:2000s",
+        "category:film-and-tv",
+        "topic:film",
+        "topic:classic-hollywood",
+        "person:actors",
+        "era:1960s",
         "era:20th-century"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Her debut single was the school-set hit “...Baby One More Time.”",
-      "explanation": "Britney Spears included “Stronger” on her second studio album, Oops!... I Did It Again.",
+      "hint": "He later played inventor Caractacus Potts in Chitty Chitty Bang Bang.",
+      "explanation": "Dick Van Dyke also played the elderly bank chairman Mr. Dawes Sr. in Mary Poppins, wearing heavy makeup for the role.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-01T00:00:00.000Z"
+        "urls": [
+          "https://d23.com/walt-disney-legend/dick-van-dyke#:~:text=One%20of%20Hollywood%E2%80%99s%20most,Award%C2%AE%2Dwinning%20feature%20Mary%20Poppins"
+        ],
+        "checkedAt": "2026-11-24T21:46:46.829Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "6477bad7550bc819ad646b33",
+      "correctAnswer": "Garlic",
+      "incorrectAnswers": [
+        "Lemon",
+        "Egg",
+        "Chickpea"
+      ],
+      "question": {
+        "text": "What is the main ingredient of aioli sauce?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "food:sauces-and-condiments"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "A pungent bulb gives this Mediterranean sauce its characteristic flavor.",
+      "explanation": "Traditional aioli is an emulsion of crushed garlic and olive oil; many modern recipes add egg yolk for a creamier texture.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/aioli#:~:text=aioli%2C%20sauce%20consisting%20primarily,garlic%20and%20olive%20oil"
+        ],
+        "checkedAt": "2026-11-19T20:37:00.197Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "62573f679da29df7b05f739a",
+      "correctAnswer": "City Lights",
+      "incorrectAnswers": [
+        "Pulp Fiction",
+        "The Terminator",
+        "The Truman Show"
+      ],
+      "question": {
+        "text": "Name the movie that matches the following plot summary: 'A tramp who has fallen in love with a blind flower girl saves money to help her medically.'"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "topic:film-plots",
+        "topic:classic-hollywood",
+        "topic:romance",
+        "topic:comedy",
+        "era:1930s",
+        "era:20th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Charlie Chaplin's iconic silent-film character, the Little Tramp, stars in this story.",
+      "explanation": "City Lights was released in 1931, after sound films had become popular, but Chaplin chose to make it as a silent film.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/City-Lights-film"
+        ],
+        "checkedAt": "2026-11-19T13:12:32.538Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "622a1c397cc59eab6f950df8",
+      "correctAnswer": "Isaac Newton",
+      "incorrectAnswers": [
+        "Daniel Defoe",
+        "Percy Bysshe Shelley",
+        "Walter Scott"
+      ],
+      "question": {
+        "text": "Which author wrote 'Philosophiae Naturalis Principia Mathematica'?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "category:science",
+        "topic:literature",
+        "person:authors",
+        "person:isaac-newton",
+        "science:physics",
+        "topic:non-fiction"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its author also formulated the laws of motion and universal gravitation.",
+      "explanation": "Published in 1687, Isaac Newton's work also set out his theory of universal gravitation.",
+      "sources": {
+        "urls": [
+          "https://britannica.com/print/article/369153#:~:text=Title%20page%20from%20Isaac,Naturalis%20Principia%20Mathematica%20(1687"
+        ],
+        "checkedAt": "2026-11-18T18:10:50.198Z"
       }
     },
     {
       "category": "geography",
-      "id": "622a1c377cc59eab6f9507ee",
-      "correctAnswer": "Africa",
+      "id": "625e9e96796f721e95543f5f",
+      "correctAnswer": "Nine horizontal stripes of blue and white, with a blue square in the top left containing a white cross.",
       "incorrectAnswers": [
-        "South America",
-        "Oceania",
-        "Europe"
+        "Red with a white crescent moon and star.",
+        "Three equal horizontal bands of white, blue, and red",
+        "Red with five yellow stars in the top left."
       ],
       "question": {
-        "text": "The country of São Tomé and Príncipe is on which continent?"
+        "text": "What does the flag of Greece look like?"
       },
       "tags": [
         "category:geography",
-        "place:africa",
-        "place:central-africa",
-        "place:sub-saharan-africa"
+        "topic:flags",
+        "topic:national-symbols",
+        "place:greece",
+        "place:europe",
+        "place:southern-europe"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Its islands lie in the Gulf of Guinea, off the western coast of the continent that includes Nigeria and Gabon.",
-      "explanation": "São Tomé and Príncipe is an island nation in Africa, named for its two main islands.",
+      "hint": "Its pattern is traditionally linked to the Greek War of Independence motto, Freedom or Death.",
+      "explanation": "Greece’s flag has a design often linked to the syllables of the independence slogan “Freedom or Death”; its central emblem reflects the country’s Orthodox Christian heritage.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/place/Sao-Tome-and-Principe#:~:text=S%C3%A3o%20Tom%C3%A9%20and%20Pr%C3%ADncipe%2C,the%20Gulf%20of%20Guinea"
+          "https://en.wikipedia.org/w/index.php?title=Flag_of_Greece&oldid=1383973458"
         ],
-        "checkedAt": "2026-11-18T17:00:37.847Z"
+        "checkedAt": "2026-11-19T13:13:20.484Z"
       }
     },
     {
       "category": "science",
-      "id": "622a1c3a7cc59eab6f950fe6",
-      "correctAnswer": "Stainless Steel",
+      "id": "649c8996e3aef0a3c23f63f6",
+      "correctAnswer": "Krypton",
       "incorrectAnswers": [
-        "Bronze",
-        "Brass",
-        "Cast iron"
+        "Argon",
+        "Helium",
+        "Xenon"
       ],
       "question": {
-        "text": "Which alloy was invented by British metallurgist Harry Brearley in 1912?"
+        "text": "In 1898, which noble gas was discovered and named after the Greek word for 'hidden'?"
       },
       "tags": [
         "category:science",
-        "science:materials",
-        "science:inventions",
-        "person:inventors",
-        "era:1910s",
-        "era:20th-century"
+        "category:history",
+        "science:chemistry",
+        "science:chemical-elements",
+        "era:19th-century"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "It is used for cutlery because it does not rust.",
-      "explanation": "Harry Brearley discovered stainless steel in Sheffield in 1912 while seeking a corrosion-resistant steel for gun barrels; its chromium content resists rust.",
+      "hint": "It was found in the tiny residue left after liquid air was boiled away.",
+      "explanation": "Krypton makes up only a tiny fraction of Earth's atmosphere, so it had to be isolated from liquefied air.",
       "sources": {
-        "urls": [
-          "https://www.sheffieldmuseums.org.uk/burngreave-voices/BrearleyH.html#:~:text=Harry%20Brearley%20made%20his,stainless%20steel%20in%201913"
-        ],
-        "checkedAt": "2026-11-18T22:28:10.979Z"
+        "urls": [],
+        "checkedAt": "2026-11-20T10:30:03.962Z"
       }
     },
     {
-      "category": "music",
-      "id": "645cb16b7d263fd5097043cf",
-      "correctAnswer": "paso doble",
+      "category": "arts_and_literature",
+      "id": "622a1c3a7cc59eab6f9512f0",
+      "correctAnswer": "Macbeth",
       "incorrectAnswers": [
-        "tango",
-        "salsa",
-        "ballet"
+        "Richard III",
+        "Hamlet",
+        "Romeo & Juliet"
       ],
       "question": {
-        "text": "What is the name of the 2-step dance music that is often played at bullfights?"
+        "text": "Name the Shakespeare play from this plot summary: \"Urged on by his wife, a man murders his king in order to take his place\"."
       },
       "tags": [
-        "category:music",
-        "music:world-music",
-        "topic:dance"
+        "category:arts-and-literature",
+        "person:william-shakespeare",
+        "work:macbeth",
+        "topic:literature"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Its bold, marching rhythm often accompanies a matador's entrance into the ring.",
-      "explanation": "Paso doble is Spanish for “double step”; its marchlike music and choreography evoke a bullfighter and the movement of a cape.",
+      "hint": "Three witches prophesy that its central figure will become king of Scotland.",
+      "explanation": "Macbeth is a tragedy in which the title character's encounter with three witches helps set his ambition in motion.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T18:24:41.496Z"
+        "urls": [
+          "https://www.bbc.co.uk/bitesize/articles/zrd7xbk"
+        ],
+        "checkedAt": "2026-11-18T22:29:19.105Z"
       }
     }
   ]

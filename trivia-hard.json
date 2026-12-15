@@ -1,52 +1,484 @@
 {
-  "gameDate": "2026-12-14",
+  "gameDate": "2026-12-15",
   "difficulty": "hard",
   "results": [
     {
-      "category": "science",
-      "id": "650570157a97013de78b552c",
-      "correctAnswer": "Birds",
+      "category": "food_and_drink",
+      "id": "6271641d1ba117625baac948",
+      "correctAnswer": "Soju",
       "incorrectAnswers": [
-        "Snakes",
-        "Mammals",
-        "Fish"
+        "Canelazo",
+        "Rakı",
+        "Tuba"
       ],
       "question": {
-        "text": "What are budgerigars?"
+        "text": "Which of these is a popular drink in Korea?"
       },
       "tags": [
-        "category:science",
-        "animal:birds",
-        "animal:animals"
+        "category:food-and-drink",
+        "food:drinks",
+        "food:alcoholic-drinks",
+        "food:spirits",
+        "food:world-cuisine",
+        "food:southeast-asian-cuisine",
+        "place:south-korea",
+        "place:asia",
+        "place:east-asia"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "These small Australian pets are often called budgies.",
-      "explanation": "Budgerigars are small parrots native to Australia; “budgie” is a shortened form of their name.",
+      "hint": "It is commonly served in small green bottles at Korean meals.",
+      "explanation": "Soju is one of South Korea’s best-known alcoholic drinks, and its alcohol content varies by style and brand.",
       "sources": {
         "urls": [
-          "https://www.audubon.org/field-guide/bird/budgerigar#:~:text=The%20Budgerigar%20is%20a,head%2C%20very%20small%20bill"
+          "https://www.cambridge.org/core/books/abs/soju/introduction/B790012B45F757641748C3849B10BEFD#:~:text=Soju%2C%20the%20%E2%80%9Cnational%E2%80%9D%20distilled,world%E2%80%99s%20most%20popular%20drinks"
         ],
-        "checkedAt": "2026-11-20T16:28:18.816Z"
+        "checkedAt": "2026-11-19T14:24:46.161Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c347cc59eab6f94fa67",
+      "correctAnswer": "Christian Bale",
+      "incorrectAnswers": [
+        "John Hawkes",
+        "Jeremy Renner",
+        "Mark Ruffalo"
+      ],
+      "question": {
+        "text": "Who won the Academy Award for Best Supporting Actor for playing Dicky Eklund in The Fighter?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "category:society-and-culture",
+        "event:academy-awards",
+        "topic:awards-and-honours",
+        "topic:film",
+        "person:actors"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The actor who played Batman in Christopher Nolan’s trilogy took this role.",
+      "explanation": "Christian Bale won the Academy Award for Best Supporting Actor for playing Dicky Eklund in The Fighter, at the 83rd Academy Awards held in 2011.",
+      "sources": {
+        "urls": [
+          "https://web.archive.org/web/20200807020324/https:/www.reuters.com/article/us-oscars-supportactor-idUSTRE71R0OX20110228#:~:text=Welsh%2Dborn%20actor%20Christian%20Bale,champ%20in%20%E2%80%9CThe%20Fighter%E2%80%9D"
+        ],
+        "checkedAt": "2026-11-18T09:21:42.375Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "627164a11ba117625baac96a",
+      "correctAnswer": "Guaro",
+      "incorrectAnswers": [
+        "Unicum",
+        "Sang Som Rum",
+        "Sangria"
+      ],
+      "question": {
+        "text": "Which of these is a popular drink in Costa Rica?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "category:geography",
+        "food:drinks",
+        "food:alcoholic-drinks",
+        "food:spirits",
+        "food:world-cuisine",
+        "place:costa-rica",
+        "place:north-america",
+        "place:americas",
+        "place:latin-america",
+        "place:central-america"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "This clear sugarcane-based liquor is especially associated with Costa Rica.",
+      "explanation": "Guaro is a sugarcane-based liquor popular in Costa Rica. Unicum is Hungarian, Sang Som is Thai rum, and sangria is a wine punch associated with Spain.",
+      "sources": {
+        "urls": [
+          "https://ticotimes.net/2021/07/11/giving-guaro-a-second-sip-2#:~:text=People%20have%20been%20making,Costa%20Rica%20in%201850"
+        ],
+        "checkedAt": "2026-11-19T14:24:58.137Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "645bc4634638d58091b1b9ce",
+      "correctAnswer": "National Aeronautics and Space Administration",
+      "incorrectAnswers": [
+        "National Astronaut and Shuttle Association",
+        "National Aerospace and Shuttle Administration",
+        "National Aerospace and Space Association"
+      ],
+      "question": {
+        "text": "What does the acronym NASA stand for?"
+      },
+      "tags": [
+        "category:science",
+        "category:general-knowledge",
+        "science:space-exploration",
+        "org:nasa",
+        "topic:abbreviations-and-acronyms"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The U.S. agency behind the Apollo moon landings and Mars rover missions.",
+      "explanation": "NASA stands for National Aeronautics and Space Administration. It was established in 1958, succeeding the National Advisory Committee for Aeronautics.",
+      "sources": {
+        "urls": [
+          "https://nasa.gov/learning-resources/for-kids-and-students/what-is-nasa#:~:text=NASA%20stands%20for%20National%20Aeronautics%20and%20Space%20Administration"
+        ],
+        "checkedAt": "2026-11-19T18:23:31.712Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c377cc59eab6f950694",
+      "correctAnswer": "Keira Knightley",
+      "incorrectAnswers": [
+        "Laura Linney",
+        "Sarah Paulson",
+        "Melissa Leo"
+      ],
+      "question": {
+        "text": "Which actress has starred in films including Atonement and Love Actually?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "person:actors"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "She played Elizabeth Bennet in the 2005 film adaptation of Pride and Prejudice.",
+      "explanation": "Keira Knightley also portrayed Elizabeth Swann in the Pirates of the Caribbean film series.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-18T17:00:05.146Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c357cc59eab6f94fe64",
+      "correctAnswer": "Britney Spears",
+      "incorrectAnswers": [
+        "Christina Aguilera",
+        "Jessica Simpson",
+        "Mandy Moore"
+      ],
+      "question": {
+        "text": "Which American singer, songwriter, dancer and actress released the studio album 'Femme Fatale'?"
+      },
+      "tags": [
+        "category:music",
+        "music:albums",
+        "music:pop",
+        "music:musicians"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Her debut single began with the phrase “...Baby One More Time.”",
+      "explanation": "Britney Spears released Femme Fatale in 2011, her seventh studio album.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Femme_Fatale_%28Britney_Spears_album%29&oldid=1386409085#:~:text=Femme%20Fatale%20is%20the,American%20singer%20Britney%20Spears"
+        ],
+        "checkedAt": "2026-11-18T14:41:12.810Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "639c9dbc929b90846f2fc9ab",
+      "correctAnswer": "Medina",
+      "incorrectAnswers": [
+        "Mecca",
+        "Jerusalem",
+        "Baghdad"
+      ],
+      "question": {
+        "text": "What is the name of the Islamic holy city where the prophet Muhammad was buried?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "topic:islam",
+        "topic:religion",
+        "place:cities",
+        "place:saudi-arabia",
+        "place:asia",
+        "place:middle-east",
+        "place:gulf-states"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Before becoming known by its present name, the city was called Yathrib.",
+      "explanation": "Medina is also known as the Prophet’s City. The Hijra from Mecca to Medina marks the starting point of the Islamic calendar.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Medina-Saudi-Arabia#:~:text=Medina%20is%20celebrated%20as,his%20body%20is%20entombed"
+        ],
+        "checkedAt": "2026-11-19T16:23:46.644Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "622a1c3b7cc59eab6f9513c2",
+      "correctAnswer": "The Neverending Story",
+      "incorrectAnswers": [
+        "Mio, My Son",
+        "The Adventures of Tom Sawyer",
+        "The Alchemist"
+      ],
+      "question": {
+        "text": "In which book does the character 'Bastian Balthazar Bux' appear?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "topic:literature",
+        "topic:modern-fiction",
+        "topic:childrens-books",
+        "topic:fantasy",
+        "topic:fictional-characters"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Michael Ende wrote this fantasy novel about a boy drawn into a magical book.",
+      "explanation": "The Neverending Story draws Bastian into the world of the book he is reading.",
+      "sources": {
+        "urls": [
+          "https://encyclopedia.com/children/academic-and-educational-journals/neverending-story#:~:text=A%20fairy%20tale%20in,create%20a%20secure%20self%2Didentity"
+        ],
+        "checkedAt": "2026-11-19T00:31:16.979Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c367cc59eab6f9503b3",
+      "correctAnswer": "John Reginald Christie",
+      "incorrectAnswers": [
+        "John Wayne Gacy",
+        "Ted Bundy",
+        "Ed Gein"
+      ],
+      "question": {
+        "text": "Which notorious murderer, hanged in July 1953, had his story told in the film \"Ten Rillington Place\"?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "category:history",
+        "category:society-and-culture",
+        "topic:film",
+        "topic:law-and-crime",
+        "person:criminals-and-outlaws",
+        "era:1950s",
+        "era:20th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Richard Attenborough portrayed the killer in the film adaptation.",
+      "explanation": "John Reginald Christie was a British serial killer whose crimes at 10 Rillington Place led to the wrongful execution of Timothy Evans.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=10_Rillington_Place&oldid=1380103791#:~:text=The%20film%20dramatises%20the,his%20neighbour%20Timothy%20Evans"
+        ],
+        "checkedAt": "2026-11-18T15:46:15.219Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "63b0587a4799123c67712f3c",
+      "correctAnswer": "Golden Eagle",
+      "incorrectAnswers": [
+        "Red-tailed Hawk",
+        "Barn Owl",
+        "Horned Owl"
+      ],
+      "question": {
+        "text": "What is the national bird of Mexico?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "category:geography",
+        "category:science",
+        "topic:national-symbols",
+        "place:mexico",
+        "place:north-america",
+        "place:americas",
+        "place:latin-america",
+        "animal:animals",
+        "animal:birds",
+        "animal:birds-of-prey"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Mexico's flag shows the bird perched on a cactus with a snake in its beak.",
+      "explanation": "The Golden Eagle appears on Mexico's coat of arms, inspired by the legend that guided the Mexica to found Tenochtitlan.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Coat_of_arms_of_Mexico&oldid=1363496173#:~:text=The%20golden%20eagle%20is,official%20bird%20of%20Mexico"
+        ],
+        "checkedAt": "2026-11-19T16:24:45.113Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "6477bb12550bc819ad646b65",
+      "correctAnswer": "Antimatter",
+      "incorrectAnswers": [
+        "Dark matter",
+        "Fluid matter",
+        "Matter waves"
+      ],
+      "question": {
+        "text": "What type of matter is a positron?"
+      },
+      "tags": [
+        "category:science",
+        "science:physics",
+        "science:atoms-and-particles"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It is the electron’s counterpart, with the same mass but the opposite electric charge.",
+      "explanation": "Antimatter consists of antiparticles, and a positron is the electron’s antiparticle; when they meet, they can annihilate and produce photons.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/science/antimatter#:~:text=Examples%20of%20antimatter%20particles,positrons%2C%20antiprotons%2C%20and%20antineutrons"
+        ],
+        "checkedAt": "2026-11-19T20:37:09.764Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "622a1c3a7cc59eab6f951375",
+      "correctAnswer": "Jerusalem Delivered",
+      "incorrectAnswers": [
+        "Inferno",
+        "Metamorphoses",
+        "Pan Tadeusz"
+      ],
+      "question": {
+        "text": "In which book does 'Godfrey of Bouillon' appear?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "topic:literature",
+        "topic:poetry"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Torquato Tasso’s epic poem follows Christian knights during the First Crusade.",
+      "explanation": "Godfrey of Bouillon was the historical leader of the First Crusade, and Tasso portrays him leading the Christian army in the poem.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Jerusalem_Delivered&oldid=1383797691#:~:text=is%20an%20epic%20poem,order%20to%20take%20Jerusalem"
+        ],
+        "checkedAt": "2026-11-19T00:31:06.449Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "6357fd0f68bd5000211e7178",
+      "correctAnswer": "Portuguese",
+      "incorrectAnswers": [
+        "Swahili",
+        "Cantonese",
+        "Telugu"
+      ],
+      "question": {
+        "text": "Which of these languages would you find spoken in Mozambique?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "category:geography",
+        "topic:languages-of-the-world",
+        "place:africa",
+        "place:southern-africa",
+        "place:sub-saharan-africa"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Mozambique's colonial history links its official language to the Iberian nation west of Spain.",
+      "explanation": "Portuguese is Mozambique’s official language, though many local languages are also spoken there.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Mozambique#:~:text=In%20Mozambique%2C%20Portuguese%20is,as%20their%20primary%20language"
+        ],
+        "checkedAt": "2026-11-19T14:25:50.571Z"
       }
     },
     {
       "category": "geography",
-      "id": "623735b3cfe13103f55eb55c",
-      "correctAnswer": "Poland",
+      "id": "6233863f62eaad73716a8cc0",
+      "correctAnswer": "Antarctica",
       "incorrectAnswers": [
-        "Palau",
-        "Palestine",
-        "Portugal"
+        "The United Kingdom",
+        "The United States of America",
+        "Australia"
       ],
       "question": {
-        "text": "Which region of the world uses '.pl' at the end of its web addresses?"
+        "text": "Where is Queen Maud Land located?"
       },
       "tags": [
         "category:geography",
-        "topic:country-codes",
+        "place:antarctica",
+        "place:polar-regions"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It is part of the continent centered on the South Pole.",
+      "explanation": "Queen Maud Land is named for Norway's Queen Maud, and Norway maintains a territorial claim to this region of Antarctica.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Queen-Maud-Land#:~:text=Queen%20Maud%20Land%20%2C,to%20Enderby%20Land%20(east)"
+        ],
+        "checkedAt": "2026-11-19T08:46:11.867Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "622a1c357cc59eab6f94ffbb",
+      "correctAnswer": "Warsaw",
+      "incorrectAnswers": [
+        "Krakow",
+        "Poznan",
+        "Lodz"
+      ],
+      "question": {
+        "text": "What is the capital of Poland?"
+      },
+      "tags": [
+        "category:geography",
+        "place:capital-cities",
         "place:poland",
         "place:europe",
         "place:central-europe"
@@ -55,923 +487,506 @@
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Its capital is Warsaw, and it lies between Germany and Belarus.",
-      "explanation": "Poland's internet country code is .pl. (IANA ccTLD list)",
+      "hint": "The Vistula River flows through Poland's capital.",
+      "explanation": "Warsaw’s historic center was largely rebuilt after its destruction during World War II and is now a UNESCO World Heritage Site.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=.pl&oldid=1372877640#:~:text=.pl%20is%20the%20Internet,research%20and%20development%20organization"
+          "https://en.wikipedia.org/w/index.php?title=Warsaw&oldid=1386394836#:~:text=Warsaw%2C%20officially%20the%20Capital,populous%20city%20of%20Poland"
         ],
-        "checkedAt": "2026-11-19T08:46:39.576Z"
+        "checkedAt": "2026-11-18T14:42:08.452Z"
       }
     },
     {
-      "category": "music",
-      "id": "622a1c357cc59eab6f94fec2",
-      "correctAnswer": "Kate Bush",
+      "category": "history",
+      "id": "6aaa31ef91be767fb7e94282",
+      "correctAnswer": "The Great Sphinx",
       "incorrectAnswers": [
-        "David Bowie",
-        "John Lennon",
-        "George Michael"
+        "Colossus of Rhodes",
+        "Statue of Zeus at Olympia",
+        "Colossi of Memnon"
       ],
       "question": {
-        "text": "Which British recording artist, singer, songwriter, musician and record producer released the studio album 'The Red Shoes'?"
+        "text": "Which colossal statue is believed to depict the pharaoh Khafre?"
       },
       "tags": [
-        "category:music",
-        "music:musicians",
-        "music:albums",
-        "music:pop"
+        "category:history",
+        "category:science",
+        "place:ancient-sites",
+        "place:landmarks",
+        "science:archaeology",
+        "era:ancient-egypt",
+        "era:ancient-world"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Her breakthrough single was inspired by Emily Brontë's novel about Cathy and Heathcliff.",
-      "explanation": "Kate Bush wrote and produced The Red Shoes, which includes the singles “Rubberband Girl” and “Moments of Pleasure.”",
+      "hint": "Its lion's body and human head stand near the pyramids at Giza.",
+      "explanation": "The Great Sphinx was carved from the limestone bedrock at Giza, though the identity of its face remains debated.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Kate_Bush&oldid=1386099955#:~:text=Bush's%20seventh%20studio%20album%2C,released%20in%20November%201993"
+          "https://www.britannica.com/topic/Great-Sphinx#:~:text=Great%20Sphinx%20of%20Giza%2C,and%20depicts%20his%20face"
         ],
-        "checkedAt": "2026-11-18T14:41:31.819Z"
+        "checkedAt": "2026-11-24T19:13:03.203Z"
       }
     },
     {
       "category": "science",
-      "id": "64e6536e0b79e5bedd54950d",
-      "correctAnswer": "Novocaine",
+      "id": "622a1c3f7cc59eab6f952381",
+      "correctAnswer": "Aspirin",
       "incorrectAnswers": [
-        "Lidocaine",
-        "Cocaine",
-        "Morphine"
+        "Lemon Juice",
+        "Stomach Bile",
+        "Wine"
       ],
       "question": {
-        "text": "In 1905, German chemist Alfred Einhorn synthesised which local anesthetic, later widely used in dentistry?"
+        "text": "Acetylsalicylic acid is more commonly known as what?"
       },
       "tags": [
         "category:science",
-        "category:history",
-        "science:chemistry",
-        "science:chemical-compounds",
-        "science:medicine",
         "science:drugs-and-medicines",
-        "era:1900s",
+        "science:medicine"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "This widely used medicine can ease pain, lower fever, and reduce inflammation.",
+      "explanation": "Aspirin can reduce pain, fever, and inflammation; in low doses, it also inhibits platelets from clumping together.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/science/aspirin#:~:text=Aspirin%20is%20also%20known%20as%20acetylsalicylic%20acid"
+        ],
+        "checkedAt": "2026-11-19T08:10:59.150Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "6abca98eb2c606ec4b447a15",
+      "correctAnswer": "World Meteorological Organization",
+      "incorrectAnswers": [
+        "World Health Organization",
+        "International Maritime Organization",
+        "UN Environment Programme"
+      ],
+      "question": {
+        "text": "Which organization maintains the rotating lists of names given to hurricanes?"
+      },
+      "tags": [
+        "category:general-knowledge",
+        "category:science",
+        "org:international-organisations",
+        "science:weather-and-climate"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "This UN body coordinates national weather services and climate observations.",
+      "explanation": "The World Meteorological Organization coordinates regional committees that maintain tropical-cyclone name lists; names of especially destructive storms can be retired.",
+      "sources": {
+        "urls": [
+          "https://community.wmo.int/site/knowledge-hub/programmes-and-initiatives/tropical-cyclone-programme-tcp/tropical-cyclone-naming#:~:text=WMO%20maintains%20rotating%20lists,each%20Tropical%20Cyclone%20basin"
+        ],
+        "checkedAt": "2026-11-24T21:46:45.415Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "645cb162602ff42ca52fb43a",
+      "correctAnswer": "Ghost in the Machine",
+      "incorrectAnswers": [
+        "Synchronicity",
+        "Reggatta de Blanc",
+        "Outlandos d'Amour"
+      ],
+      "question": {
+        "text": "What is the name of the 1981 album by The Police that was named after a 1967 book by Arthur Koestler?"
+      },
+      "tags": [
+        "category:music",
+        "music:albums",
+        "music:musicians",
+        "music:rock",
+        "music:punk-and-new-wave",
+        "era:1980s",
         "era:20th-century"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Dentists used its brand name.",
-      "explanation": "Alfred Einhorn synthesised procaine in 1905, marketed as Novocain, a safer local anesthetic than cocaine.",
+      "hint": "The book's title evokes a mind-body puzzle often linked to Descartes.",
+      "explanation": "Ghost in the Machine takes its title from Arthur Koestler’s book, which in turn echoes philosopher Gilbert Ryle’s critique of mind-body dualism.",
       "sources": {
         "urls": [
-          "https://invent.org/inductees/alfred-einhorn#:~:text=German%20chemist%20Alfred%20Einhorn,recognized%20dental%20anesthetic%20Novocain",
-          "https://www.woodlibrarymuseum.org/museum/novocain/#:~:text=Procaine%20was%20first%20made,a%20German%20born%20chemist"
+          "https://rollingstone.com/music/features/the-police-are-back-19811126#:~:text=Ghost%20in%20the%20Machine,book%20by%20Arthur%20Koestler"
         ],
-        "checkedAt": "2026-11-20T14:35:38.306Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "625006d50d86c8f685d80f00",
-      "correctAnswer": "Orzo",
-      "incorrectAnswers": [
-        "Pastina",
-        "Strozzapreti",
-        "Bavette"
-      ],
-      "question": {
-        "text": "Which pasta's name means 'Barley'?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "food:pasta",
-        "food:italian-cuisine",
-        "topic:language",
-        "topic:italian-language",
-        "topic:translations"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This rice-shaped pasta is named for a grain often used in brewing beer.",
-      "explanation": "Orzo is a rice-shaped pasta often used in soups, salads, and pilafs; its name comes from the Italian word for barley.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Orzo&oldid=1380652761#:~:text=The%20name%20orzo%20is,word%20usually%20means%20'barley'"
-        ],
-        "checkedAt": "2026-11-19T11:51:33.980Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "623b57fafd6c701a9211838e",
-      "correctAnswer": "Yemen",
-      "incorrectAnswers": [
-        "France",
-        "Australia",
-        "Turkey"
-      ],
-      "question": {
-        "text": "In which country would you find the Socotra Archipelago?"
-      },
-      "tags": [
-        "category:geography",
-        "place:asia",
-        "place:middle-east",
-        "place:indian-ocean-islands",
-        "place:islands"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The islands lie in the Arabian Sea, off the southern coast of the Arabian Peninsula.",
-      "explanation": "Yemen’s Socotra is famed for its unusual dragon’s blood trees and many species found nowhere else.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Socotra#:~:text=Socotra%2C%20island%20in%20the,to%20which%20it%20belongs"
-        ],
-        "checkedAt": "2026-11-19T10:32:53.590Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "62373603cfe13103f55eb592",
-      "correctAnswer": "United States Virgin Islands",
-      "incorrectAnswers": [
-        "Bolivia",
-        "Latvia",
-        "Venezuela"
-      ],
-      "question": {
-        "text": "Which region of the world uses '.vi' at the end of its web addresses?"
-      },
-      "tags": [
-        "category:geography",
-        "topic:country-codes",
-        "place:north-america",
-        "place:americas",
-        "place:caribbean"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This Caribbean island territory lies east of Puerto Rico.",
-      "explanation": "The United States Virgin Islands are a Caribbean territory made up chiefly of St. Thomas, St. John, and St. Croix.",
-      "sources": {
-        "urls": [
-          "https://secure.nic.vi/index.php/knowledgebase/4/FAQ.html#:~:text=The%20.VI%20domain%20is,United%20States%20Virgin%20Islands"
-        ],
-        "checkedAt": "2026-11-19T08:46:49.610Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "64e6528a0b79e5bedd549473",
-      "correctAnswer": "The levee",
-      "incorrectAnswers": [
-        "The dam",
-        "The bridge",
-        "The roof"
-      ],
-      "question": {
-        "text": "According to Led Zeppelin, what is 'goin' to break' if it keeps on rainin'?"
-      },
-      "tags": [
-        "category:music",
-        "music:led-zeppelin",
-        "music:song-lyrics",
-        "music:rock"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The song draws on a blues song inspired by the catastrophic 1927 Mississippi River flood.",
-      "explanation": "Led Zeppelin's “When the Levee Breaks” reworks a 1929 blues recording by Memphis Minnie and Kansas Joe McCoy, inspired by the 1927 Mississippi flood.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-12-10T10:11:39.233Z"
+        "checkedAt": "2026-11-19T18:24:38.316Z"
       }
     },
     {
       "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94f93d",
-      "correctAnswer": "Say Anything...",
+      "id": "622a1c347cc59eab6f94f91b",
+      "correctAnswer": "Bringing Up Baby",
       "incorrectAnswers": [
-        "The Adventures of Robin Hood",
-        "The Silence of the Lambs",
-        "The Treasure of the Sierra Madre"
+        "The Crying Game",
+        "To Kill a Mockingbird",
+        "The Night of the Hunter"
       ],
       "question": {
-        "text": "Which film contains the character 'Lloyd Dobler'?"
+        "text": "Which film contains the character 'Susan Vance'?"
       },
       "tags": [
         "category:film-and-tv",
         "topic:film",
-        "topic:fictional-characters"
+        "topic:fictional-characters",
+        "topic:comedy"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "John Cusack plays him in a romantic comedy remembered for a boombox held aloft outside a bedroom window.",
-      "explanation": "Say Anything... stars John Cusack as Lloyd Dobler, whose boombox serenade became one of the film’s most iconic scenes.",
+      "hint": "This screwball comedy stars Katharine Hepburn and Cary Grant, and features a tame leopard.",
+      "explanation": "Bringing Up Baby is a 1938 screwball comedy in which Susan Vance draws paleontologist David Huxley into a series of chaotic mishaps.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/Say-Anything#:~:text=was%20in%20the%201989,the%2022%2Dyear%2Dold%20Lloyd%20Dobler"
+          "https://en.wikipedia.org/w/index.php?title=Bringing_Up_Baby&oldid=1378976266#:~:text=The%20day%20before%20his,on%20a%20golf%20course"
         ],
-        "checkedAt": "2026-11-18T08:39:58.809Z"
+        "checkedAt": "2026-11-18T08:39:48.426Z"
       }
     },
     {
-      "category": "film_and_tv",
-      "id": "622a1c377cc59eab6f950702",
-      "correctAnswer": "Sandra Bullock",
+      "category": "history",
+      "id": "65056f497a97013de78b5412",
+      "correctAnswer": "Dwight D. Eisenhower",
       "incorrectAnswers": [
-        "Charlize Theron",
-        "Emma Thompson",
-        "Maggie Smith"
+        "Bernard Montgomery",
+        "Erwin Rommel",
+        "Arthur Tedder"
       ],
       "question": {
-        "text": "Which actress has starred in films including Gravity and Crash?"
+        "text": "Who was appointed Supreme Allied Commander during the invasion of the Normandy in 1944?"
       },
       "tags": [
-        "category:film-and-tv",
-        "person:actors",
-        "topic:film"
+        "category:history",
+        "event:world-war-ii",
+        "event:battles",
+        "topic:military",
+        "era:1940s",
+        "era:20th-century",
+        "place:france",
+        "place:europe",
+        "place:western-europe"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "She played an undercover FBI agent in the comedy Miss Congeniality.",
-      "explanation": "Sandra Bullock won the Academy Award for Best Actress for The Blind Side.",
+      "hint": "He later became the 34th president of the United States.",
+      "explanation": "Dwight D. Eisenhower coordinated Allied forces from several nations; after the war, he was elected U.S. president.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Sandra_Bullock&oldid=1386015027"
+          "https://www.britannica.com/event/Normandy-Invasion"
         ],
-        "checkedAt": "2026-11-18T17:00:16.532Z"
+        "checkedAt": "2026-11-20T16:27:00.525Z"
       }
     },
     {
-      "category": "film_and_tv",
-      "id": "6257411f3d2f5c16bfb88340",
-      "correctAnswer": "A young boy, left without attention, delves into a life of petty crime.",
+      "category": "arts_and_literature",
+      "id": "64720648222d3df382f0c86b",
+      "correctAnswer": "War and Peace",
       "incorrectAnswers": [
-        "A sole survivor tells of the twisty events leading up to a horrific gun battle on a boat.",
-        "The final secretary for Adolf Hitler tells of the Nazi dictator's final days.",
-        "An aspiring musician enters the Land of the Dead to find his great-great-grandfather."
+        "Anna Karenina",
+        "The Brothers Karamazov",
+        "Crime and Punishment"
       ],
       "question": {
-        "text": "What is the plot of the movie The 400 Blows?"
+        "text": "Which novel by Leo Tolstoy was published in separate parts from 1865 to 1869?"
       },
       "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:film-plots",
-        "topic:world-cinema"
+        "category:arts-and-literature",
+        "person:authors",
+        "person:leo-tolstoy",
+        "era:19th-century",
+        "topic:literature",
+        "topic:classic-literature",
+        "topic:russian-literature"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "François Truffaut drew partly on his own unhappy childhood when creating the film’s central character.",
-      "explanation": "The 400 Blows follows a neglected schoolboy whose misbehavior leads to petty crime. François Truffaut drew on his own childhood experiences, and the film introduced Antoine Doinel, who returned in later films.",
+      "hint": "Tolstoy's sprawling historical epic follows Russian families during Napoleon's invasion of Russia.",
+      "explanation": "War and Peace blends fictional characters with historical figures, including Napoleon and Tsar Alexander I, amid the campaigns against France.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T13:13:09.159Z"
+        "urls": [
+          "https://www.britannica.com/topic/War-and-Peace#:~:text=War%20and%20Peace%2C%20historical,i%20mir%20in%201865%E2%80%9369"
+        ],
+        "checkedAt": "2026-11-19T20:35:54.994Z"
       }
     },
     {
       "category": "science",
-      "id": "64e652c10b79e5bedd54948e",
-      "correctAnswer": "Iron",
+      "id": "622a1c3a7cc59eab6f9510ab",
+      "correctAnswer": "Eyes",
       "incorrectAnswers": [
-        "Aluminum",
-        "Copper",
-        "Silver"
+        "Lips",
+        "Heart",
+        "Brain"
       ],
       "question": {
-        "text": "Sir Henry Bessemer improved steel making by pumping air into which metal to remove impurities?"
+        "text": "On what part of the body is an 'LTK procedure' performed?"
       },
       "tags": [
         "category:science",
-        "category:history",
-        "science:materials",
-        "science:chemistry",
-        "science:chemical-elements",
-        "era:industrial-revolution"
+        "science:medicine",
+        "science:human-body",
+        "science:senses"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Hematite is one of its principal ores, and rust forms when it reacts with oxygen.",
-      "explanation": "Iron was refined through the Bessemer process, which used blasts of air to oxidize impurities; the heat from those reactions helped keep the metal molten.",
-      "sources": {
-        "urls": [
-          "https://britannica.com/technology/Bessemer-process/Introduction#:~:text=the%20process%20forces%20air,them%20into%20separable%20slag",
-          "https://lindahall.org/about/news/scientist-of-the-day/henry-bessemer"
-        ],
-        "checkedAt": "2026-12-09T10:08:49.977Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "6237417acb85f7ce9e949d6a",
-      "correctAnswer": "Ulaanbaatar",
-      "incorrectAnswers": [
-        "Skopje",
-        "Gitega",
-        "Niamey"
-      ],
-      "question": {
-        "text": "What is the capital city of Mongolia?"
-      },
-      "tags": [
-        "category:geography",
-        "place:capital-cities",
-        "place:mongolia",
-        "place:asia",
-        "place:east-asia"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It is Mongolia’s largest city and lies along the Tuul River.",
-      "explanation": "Ulaanbaatar means “Red Hero” in Mongolian; the city began as a nomadic monastic center before settling at its present site.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Ulaanbaatar#:~:text=Ulaanbaatar%2C%20capital%20and%20largest%20city%20of%20Mongolia"
-        ],
-        "checkedAt": "2026-11-19T09:17:00.090Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "622a1c377cc59eab6f9507e7",
-      "correctAnswer": "North America",
-      "incorrectAnswers": [
-        "South America",
-        "Oceania",
-        "Europe"
-      ],
-      "question": {
-        "text": "The country of Saint Kitts and Nevis is on which continent?"
-      },
-      "tags": [
-        "category:geography",
-        "place:north-america",
-        "place:americas",
-        "place:caribbean"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its islands lie in the Caribbean, within the Lesser Antilles.",
-      "explanation": "Saint Kitts and Nevis lies in the Caribbean, whose islands are generally considered part of North America.",
+      "hint": "The procedure uses laser-generated heat to reshape the cornea.",
+      "explanation": "Eyes are treated with laser thermokeratoplasty, which uses heat to alter the cornea's shape and correct certain vision problems.",
       "sources": {
         "urls": [],
-        "checkedAt": "2026-11-18T17:00:35.793Z"
+        "checkedAt": "2026-11-18T22:28:58.103Z"
       }
     },
     {
       "category": "music",
-      "id": "622a1c397cc59eab6f950c0c",
-      "correctAnswer": "Muse",
+      "id": "622a1c387cc59eab6f950bcd",
+      "correctAnswer": "R.E.M.",
       "incorrectAnswers": [
-        "Tears for Fears",
-        "Bullet For My Valentine",
-        "Enter Shikari"
+        "Counting Crows",
+        "Gin Blossoms",
+        "Hootie & the Blowfish"
       ],
       "question": {
-        "text": "Which English rock band released the album 'The Resistance'?"
+        "text": "Which American alternative rock band released the studio album 'New Adventures in Hi-Fi'?"
       },
       "tags": [
         "category:music",
-        "music:albums",
         "music:musicians",
-        "music:rock"
+        "music:indie-and-alternative",
+        "music:albums"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The band also recorded the songs “Uprising” and “Supermassive Black Hole.”",
-      "explanation": "The Resistance was Muse's fifth studio album and features the hit single “Uprising” and the three-part “Exogenesis: Symphony.”",
+      "hint": "The Georgia band behind “Losing My Religion” also released this album.",
+      "explanation": "R.E.M. recorded much of the album on the road during its 1995 Monster tour, giving it a travelogue-like feel.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T18:09:27.222Z"
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=New_Adventures_in_Hi-Fi&oldid=1378551976#:~:text=New%20Adventures%20in%20Hi%2DFi,alternative%20rock%20band%20R.E.M"
+        ],
+        "checkedAt": "2026-11-18T18:09:12.706Z"
       }
     },
     {
-      "category": "geography",
-      "id": "623385f162eaad73716a8ca2",
-      "correctAnswer": "Peru",
+      "category": "history",
+      "id": "64974e400752843c0d8aada7",
+      "correctAnswer": "Bonn",
       "incorrectAnswers": [
-        "Algeria",
-        "Papua New Guinea",
-        "Finland"
+        "Munich",
+        "Berlin",
+        "Frankfurt"
       ],
       "question": {
-        "text": "In which country are the Nazca Lines?"
+        "text": "Which German city served as the capital of West Germany from 1949 until reunification in 1990?"
       },
       "tags": [
+        "category:history",
         "category:geography",
-        "place:peru",
-        "place:south-america",
-        "place:americas",
-        "place:latin-america",
-        "place:andes",
-        "place:ancient-sites"
+        "place:cities",
+        "place:capital-cities",
+        "place:germany",
+        "place:europe",
+        "place:central-europe",
+        "place:western-europe",
+        "era:20th-century",
+        "event:cold-war",
+        "topic:politics"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The lines were etched into a desert plateau on South America's Pacific coast.",
-      "explanation": "The Nazca Lines are enormous geoglyphs of animals and geometric shapes in southern Peru, best seen from the air.",
+      "hint": "The Rhine-side city was also the birthplace of Ludwig van Beethoven.",
+      "explanation": "Bonn was chosen as West Germany’s provisional capital. After reunification, parliament voted to move the seat of government to Berlin, a transfer completed in 1999.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-21T08:26:12.195Z"
+        "urls": [
+          "https://www.britannica.com/place/Bonn#:~:text=From%201949%20to%201990%2C,capital%20of%20West%20Germany"
+        ],
+        "checkedAt": "2026-11-19T22:22:15.820Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "62506407e12f6dec240bdf94",
+      "correctAnswer": "Buster Poindexter",
+      "incorrectAnswers": [
+        "Bow Wow Wow",
+        "Crash Test Dummies",
+        "Andrea True Connection"
+      ],
+      "question": {
+        "text": "'Hot, Hot, Hot' was a one hit wonder in 1987 by which artist?"
+      },
+      "tags": [
+        "category:music",
+        "music:charts",
+        "music:one-hit-wonders",
+        "music:pop",
+        "era:1980s",
+        "era:20th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The performer was an alter ego of New York Dolls frontman David Johansen.",
+      "explanation": "Buster Poindexter's hit was a cover of “Hot Hot Hot,” a soca song originally recorded by Arrow.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Hot_Hot_Hot&oldid=1373616382"
+        ],
+        "checkedAt": "2026-11-19T11:51:48.129Z"
       }
     },
     {
       "category": "sport_and_leisure",
-      "id": "622a1c347cc59eab6f94f879",
-      "correctAnswer": "Athletics",
+      "id": "6b0fb741ea2a98719673dd66",
+      "correctAnswer": "Sergey Bubka",
       "incorrectAnswers": [
-        "Rugby Union",
-        "Ice Hockey",
-        "Cycling"
+        "Renaud Lavillenie",
+        "Yelena Isinbayeva",
+        "Armand Duplantis"
       ],
       "question": {
-        "text": "With which sport is Hicham El Guerrouj associated?"
+        "text": "Which Ukrainian pole vaulter was the first to clear six meters?"
       },
       "tags": [
         "category:sport-and-leisure",
         "sport:athletics",
         "sport:sports",
-        "person:sportspeople"
+        "sport:sports-trophies-and-records",
+        "person:sportspeople",
+        "topic:famous-firsts"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "He set world records in the 1,500 meters and the mile.",
-      "explanation": "Athletics includes track events, and Hicham El Guerrouj won Olympic gold in both the 1,500 meters and 5,000 meters at the 2004 Athens Games.",
+      "hint": "He was often called the “Tsar of the Pole” during his dominant career.",
+      "explanation": "Bubka broke the men's pole vault world record 35 times across indoor and outdoor competition.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/biography/Hicham-El-Guerrouj"
+          "https://worldathletics.org/news/feature/sergey-bubka-first-six-metre-pole-vault"
         ],
-        "checkedAt": "2026-11-18T08:00:36.418Z"
-      }
-    },
-    {
-      "category": "sport_and_leisure",
-      "id": "622a1c367cc59eab6f950078",
-      "correctAnswer": "Belgium",
-      "incorrectAnswers": [
-        "France",
-        "Italy",
-        "Austria"
-      ],
-      "question": {
-        "text": "Where were the 1920 Olympics held?"
-      },
-      "tags": [
-        "category:sport-and-leisure",
-        "category:geography",
-        "category:history",
-        "sport:olympic-games",
-        "sport:sports",
-        "place:belgium",
-        "place:europe",
-        "place:benelux",
-        "place:western-europe",
-        "era:1920s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The host country is home to Brussels and the port city of Antwerp.",
-      "explanation": "Belgium hosted the first Summer Olympics held after World War I; the 1916 Games had been canceled because of the war.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=1920_Summer_Olympics&oldid=1380786826#:~:text=commonly%20known%20as%20Antwerp,1920%20in%20Antwerp%2C%20Belgium"
-        ],
-        "checkedAt": "2026-11-18T14:42:50.192Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "6ab761465e1f40ab5b557e73",
-      "correctAnswer": "Theodore Gericault",
-      "incorrectAnswers": [
-        "Eugène Delacroix",
-        "Jean-Auguste-Dominique Ingres",
-        "Jacques-Louis David"
-      ],
-      "question": {
-        "text": "Which French painter's 1819 canvas 'The Raft of the Medusa' caused a scandal at the Paris Salon?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "category:history",
-        "era:19th-century",
-        "person:artists",
-        "topic:art",
-        "topic:painting"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "His early painting The Charging Chasseur shows a mounted soldier wheeling into battle.",
-      "explanation": "Théodore Géricault based the canvas on survivors of the French frigate Méduse, whose wreck had become a national scandal.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/The-Raft-of-the-Medusa#:~:text=The%20Raft%20of%20the,starving%20on%20a%20raft"
-        ],
-        "checkedAt": "2026-11-24T21:46:26.972Z"
+        "checkedAt": "2026-12-02T10:09:46.946Z"
       }
     },
     {
       "category": "music",
-      "id": "636a5269990390307063f396",
-      "correctAnswer": "Gloria",
+      "id": "622a1c397cc59eab6f950c55",
+      "correctAnswer": "Iron Maiden",
       "incorrectAnswers": [
-        "Higher Ground",
-        "Red Red Wine",
-        "Hallelujah"
+        "Judas Priest",
+        "Motörhead",
+        "Saxon"
       ],
       "question": {
-        "text": "Which song was originally recorded by Them and was later covered by Patti Smith?"
+        "text": "Which English heavy metal band released the song 'Hallowed Be Thy Name'?"
       },
       "tags": [
         "category:music",
-        "music:cover-versions",
         "music:musicians",
-        "music:rock",
-        "music:punk-and-new-wave"
+        "music:heavy-metal"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Patti Smith expanded the garage-rock original with a spoken-word opening about sin.",
-      "explanation": "Patti Smith's version opens her 1975 debut album, Horses, with a new verse before moving into the familiar refrain.",
+      "hint": "The song closes the band's landmark album The Number of the Beast.",
+      "explanation": "Iron Maiden's song closes its 1982 album The Number of the Beast and became a longtime concert favorite.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Gloria_%28Them_song%29&oldid=1371146231"
+          "https://en.wikipedia.org/w/index.php?title=Hallowed_Be_Thy_Name_%28song%29&oldid=1371155624#:~:text=%22Hallowed%20Be%20Thy%20Name%22,Number%20of%20the%20Beast"
         ],
-        "checkedAt": "2026-11-19T14:26:05.070Z"
+        "checkedAt": "2026-11-18T18:09:45.495Z"
       }
     },
     {
       "category": "history",
-      "id": "622a1c3c7cc59eab6f9519ca",
-      "correctAnswer": "New Zealand",
+      "id": "639ae2c6929b90846f2fc8b4",
+      "correctAnswer": "L'Anse aux Meadows",
       "incorrectAnswers": [
-        "Hawaii",
-        "Japan",
-        "Mauritius"
+        "Quebec",
+        "Hedgesville",
+        "Iceland"
       ],
       "question": {
-        "text": "What land did Abel Tasman 'discover' in 1642?"
+        "text": "What was the name of the Viking settlement that was established in Newfoundland, Canada?"
       },
       "tags": [
-        "category:geography",
         "category:history",
-        "era:17th-century",
-        "era:age-of-exploration",
-        "person:explorers",
-        "place:australasia",
-        "place:new-zealand",
-        "place:oceania",
-        "topic:exploration"
+        "category:geography",
+        "science:archaeology",
+        "place:ancient-sites",
+        "place:canada",
+        "place:atlantic-canada",
+        "place:north-america",
+        "place:americas",
+        "era:viking-age"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The island group lies southeast of Australia and has two main islands.",
-      "explanation": "Tasman was the first European known to reach New Zealand, though Māori had settled there centuries earlier.",
+      "hint": "It is a UNESCO World Heritage site where archaeologists found remains of Norse turf buildings.",
+      "explanation": "L'Anse aux Meadows contains remains of Norse-style buildings, evidence of a European presence in North America centuries before Columbus.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T00:33:02.115Z"
+        "urls": [
+          "https://thecanadianencyclopedia.ca/en/article/lanse-aux-meadows#:~:text=L%E2%80%99Anse%20aux%20Meadows%20is,Newfoundland%E2%80%99s%20Great%20Northern%20Peninsula"
+        ],
+        "checkedAt": "2026-11-19T16:23:18.443Z"
       }
     },
     {
       "category": "geography",
-      "id": "623388d90161109f922aacb0",
-      "correctAnswer": "Minnesota",
+      "id": "622a1c387cc59eab6f9508ae",
+      "correctAnswer": "South Africa",
       "incorrectAnswers": [
-        "Florida",
-        "Vermont",
-        "North Carolina"
+        "Lesotho",
+        "Eswatini",
+        "Angola"
       ],
       "question": {
-        "text": "Which of the 48 contiguous US states extends farthest north?"
+        "text": "Which of these countries borders Botswana?"
       },
       "tags": [
         "category:geography",
-        "place:us-states",
-        "place:united-states",
-        "place:north-america",
-        "place:americas",
-        "place:midwest",
-        "topic:geographical-records"
+        "topic:borders",
+        "place:africa",
+        "place:southern-africa",
+        "place:sub-saharan-africa",
+        "place:south-africa"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The Northwest Angle, a small area on Lake of the Woods, is separated from the rest of its state by Canadian territory.",
-      "explanation": "Minnesota's Northwest Angle is the northernmost point in the contiguous United States, lying north of the 49th parallel and separated from the rest of the state by Lake of the Woods.",
+      "hint": "The nation containing Johannesburg and Cape Town shares a border with Botswana.",
+      "explanation": "South Africa shares Botswana's southern border. Botswana also borders Namibia, Zimbabwe, and Zambia.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/place/Minnesota#:~:text=A%20small%20extension%20of,48%20conterminous%20U.S.%20states"
+          "https://www.britannica.com/place/Botswana#:~:text=Botswana%20is%20bounded%20by,the%20southeast%20and%20south"
         ],
-        "checkedAt": "2026-11-19T08:46:31.231Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "6237403dcb85f7ce9e949cea",
-      "correctAnswer": "Roseau",
-      "incorrectAnswers": [
-        "Georgetown",
-        "Nouakchott",
-        "Valletta"
-      ],
-      "question": {
-        "text": "What is the capital city of Dominica?"
-      },
-      "tags": [
-        "category:geography",
-        "place:capital-cities",
-        "place:cities",
-        "place:north-america",
-        "place:americas",
-        "place:caribbean"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Dominica's main port and largest settlement lies on the island's western coast.",
-      "explanation": "Roseau is also Dominica's largest city and principal port.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Roseau#:~:text=Roseau%2C%20capital%20and%20chief,in%20the%20Caribbean%20Sea"
-        ],
-        "checkedAt": "2026-11-19T09:16:41.831Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "637162621bf863c45ca6c372",
-      "correctAnswer": "Una hirundo non facit ver",
-      "incorrectAnswers": [
-        "Carpe diem",
-        "Dies irae",
-        "Faber est suae quisque fortunae"
-      ],
-      "question": {
-        "text": "Which of these Latin phrases means 'One swallow does not make summer'?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "topic:latin",
-        "topic:translations",
-        "topic:idioms-and-phrases"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "A bird in the proverb is a harbinger of spring.",
-      "explanation": "'Una hirundo non facit ver' is the Latin form of the proverb one swallow does not make a summer.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T14:26:26.633Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "6237429bcb85f7ce9e949dde",
-      "correctAnswer": "Dili",
-      "incorrectAnswers": [
-        "Yerevan",
-        "Nuku'alofa",
-        "Kigali"
-      ],
-      "question": {
-        "text": "What is the capital city of Timor-Leste?"
-      },
-      "tags": [
-        "category:geography",
-        "place:capital-cities",
-        "place:asia",
-        "place:southeast-asia"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The capital is on the northern coast of Timor island in Southeast Asia.",
-      "explanation": "Dili was the center of Portuguese administration on the island of Timor.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Dili#:~:text=Dili%2C%20city%20and%20capital%20of%20East%20Timor"
-        ],
-        "checkedAt": "2026-11-19T09:17:16.645Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "63a03979c7d86251f9b65c64",
-      "correctAnswer": "The Evil Queen",
-      "incorrectAnswers": [
-        "The Wicked Witch",
-        "Maleficent",
-        "The Lady of the Lake"
-      ],
-      "question": {
-        "text": "What is the name of the witch in Snow White and the Seven Dwarfs?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "category:society-and-culture",
-        "topic:fictional-characters",
-        "topic:animated-films",
-        "topic:fairy-tales",
-        "org:disney"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "She disguises herself as an old peddler to offer Snow White a poisoned apple.",
-      "explanation": "The Evil Queen disguises herself as an old peddler and tricks Snow White with a poisoned apple.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Snow-White-and-the-Seven-Dwarfs-film-1937#:~:text=The%20cast%20included%20Adriana,Roy%20Atwell%20as%20Doc"
-        ],
-        "checkedAt": "2026-11-19T16:24:01.247Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "622a1c367cc59eab6f9503fc",
-      "correctAnswer": "Eliot Ness",
-      "incorrectAnswers": [
-        "Melvin Purvis",
-        "J. Edgar Hoover",
-        "Frank Hamer"
-      ],
-      "question": {
-        "text": "Which Prohibition agent led the 'Untouchables' team that went after Al Capone?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:history",
-        "topic:law-and-crime",
-        "topic:organised-crime",
-        "event:prohibition",
-        "place:united-states",
-        "place:north-america",
-        "place:americas",
-        "era:1920s",
-        "era:1930s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "A 1987 film made him a household name.",
-      "explanation": "Eliot Ness's team was called incorruptible because its members refused bribes. The television series later dramatized their pursuit of Capone.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/Eliot-Ness#:~:text=Eliot%20Ness%20(born%20April,underworld%20network%20in%20Chicago"
-        ],
-        "checkedAt": "2026-11-18T16:58:25.649Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "648891c14cd3f064f443dc53",
-      "correctAnswer": "Jerusalem",
-      "incorrectAnswers": [
-        "Alexandria",
-        "Istanbul",
-        "Rome"
-      ],
-      "question": {
-        "text": "Godfrey of Bouillon was a leader of the First Crusade and was elected ruler of what city after its capture?"
-      },
-      "tags": [
-        "category:history",
-        "category:geography",
-        "event:crusades",
-        "era:middle-ages",
-        "era:11th-century",
-        "place:israel",
-        "place:asia",
-        "place:middle-east",
-        "place:levant",
-        "place:mediterranean"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The Crusaders' campaign centered on a city revered by Jews, Christians, and Muslims.",
-      "explanation": "Godfrey declined the title of king, instead taking the title 'Advocate of the Holy Sepulchre' as ruler of Jerusalem.",
-      "sources": {
-        "urls": [
-          "https://www.encyclopedia.com/people/history/french-history-biographies/godfrey-bouillon#:~:text=he%20was%20chosen%2C%20after,the%20Kingdom%20of%20Jerusalem"
-        ],
-        "checkedAt": "2026-11-19T22:21:31.814Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94fac0",
-      "correctAnswer": "Gary Oldman",
-      "incorrectAnswers": [
-        "Timothée Chalamet",
-        "Daniel Day-Lewis",
-        "Daniel Kaluuya"
-      ],
-      "question": {
-        "text": "Who won the Academy Award for Best Actor for playing Winston Churchill in Darkest Hour?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "event:academy-awards",
-        "person:actors",
-        "topic:awards-and-honours",
-        "topic:film"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Nominees in the same category included Timothée Chalamet and Daniel Day-Lewis.",
-      "explanation": "Gary Oldman won the Academy Award for Best Actor for playing Winston Churchill in Darkest Hour, at the 90th Academy Awards held in 2018.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/Gary-Oldman#:~:text=British%20actor%20Gary%20Oldman,of%20Winston%20Churchill%20in"
-        ],
-        "checkedAt": "2026-11-18T10:16:23.240Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "6476390cf05ea6d6f587a184",
-      "correctAnswer": "Sweden",
-      "incorrectAnswers": [
-        "Norway",
-        "Finland",
-        "Denmark"
-      ],
-      "question": {
-        "text": "What country's government resigned due to Gustav V's 1914 borggardstalet or 'courtyard speech'?"
-      },
-      "tags": [
-        "category:history",
-        "category:geography",
-        "category:society-and-culture",
-        "place:sweden",
-        "place:europe",
-        "place:nordic-countries",
-        "era:1910s",
-        "era:20th-century",
-        "topic:politics",
-        "person:monarchs"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Gustav V ruled the Scandinavian kingdom whose capital is Stockholm.",
-      "explanation": "In Sweden, Gustav V's call for stronger military defenses clashed with Prime Minister Karl Staaff's government and triggered a constitutional crisis.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/history-of-Sweden/Sweden-in-the-20th-century"
-        ],
-        "checkedAt": "2026-11-19T20:36:43.306Z"
+        "checkedAt": "2026-11-18T17:00:51.601Z"
       }
     }
   ]
