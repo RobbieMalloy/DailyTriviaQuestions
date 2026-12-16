@@ -1,57 +1,432 @@
 {
-  "gameDate": "2026-12-15",
+  "gameDate": "2026-12-16",
   "difficulty": "medium",
   "results": [
     {
-      "category": "sport_and_leisure",
-      "id": "64e6fd1d0b79e5bedd55c837",
-      "correctAnswer": "Assist",
+      "category": "music",
+      "id": "64824e707778562fd76a964e",
+      "correctAnswer": "Guys and Dolls",
       "incorrectAnswers": [
-        "Shoot",
-        "Block",
-        "Defend"
+        "Grease",
+        "West Side Story",
+        "A Chorus Line"
       ],
       "question": {
-        "text": "What is the term for the play that helps your hockey teammate score a goal?"
+        "text": "Which musical features the songs 'Adelaide's Lament' and 'Luck Be a Lady'?"
       },
       "tags": [
-        "category:sport-and-leisure",
-        "sport:sports",
-        "sport:sports-rules-and-terms",
-        "sport:ice-hockey",
-        "sport:field-hockey"
+        "category:music",
+        "category:arts-and-literature",
+        "music:musicals",
+        "topic:theatre"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "The player who passes the puck to the scorer can earn credit without taking the shot.",
-      "explanation": "An assist is credited to a player whose play helps produce a goal; hockey goals can be awarded up to two assists.",
+      "hint": "This Broadway musical follows gamblers and showgirls in New York City.",
+      "explanation": "Guys and Dolls features a score by Frank Loesser and is based on stories by Damon Runyon.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-20T14:35:47.092Z"
+        "urls": [
+          "https://www.bbc.co.uk/programmes/b00czkq3#:~:text=Set%20in%20a%20New,You're%20Rocking%20the%20Boat'"
+        ],
+        "checkedAt": "2026-11-19T22:20:34.943Z"
       }
     },
     {
       "category": "sport_and_leisure",
-      "id": "6aba0479f1b63503c9eed8d8",
-      "correctAnswer": "Niki Lauda",
+      "id": "6b165107adafb2d5272e9659",
+      "correctAnswer": "Jeet Kune Do",
       "incorrectAnswers": [
-        "James Hunt",
-        "Jackie Stewart",
-        "Emerson Fittipaldi"
+        "Wing Chun",
+        "Taekwondo",
+        "Hapkido"
       ],
       "question": {
-        "text": "Which Formula One champion returned to racing six weeks after a crash that nearly killed him?"
+        "text": "Which martial art did Bruce Lee develop?"
       },
       "tags": [
         "category:sport-and-leisure",
+        "sport:combat-sports",
+        "sport:sports"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its approach emphasizes adapting to an opponent rather than sticking to a rigid style.",
+      "explanation": "Jeet Kune Do emphasizes interception and adaptation over a fixed set of techniques; its name means “the way of the intercepting fist.”",
+      "sources": {
+        "urls": [
+          "https://bruceleefoundation.org/jeetkunedo/#:~:text=Bruce%20Lee%20developed%20an,of%20the%20Intercepting%20Fist)"
+        ],
+        "checkedAt": "2026-12-07T10:18:00.308Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "63f394fe989356ef48370bdb",
+      "correctAnswer": "Jupiter",
+      "incorrectAnswers": [
+        "Saturn",
+        "Mars",
+        "Neptune"
+      ],
+      "question": {
+        "text": "Which planet is known for having the Great Red Spot?"
+      },
+      "tags": [
+        "category:science",
+        "science:astronomy",
+        "science:solar-system"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its moons include Ganymede, the largest moon in the solar system.",
+      "explanation": "Jupiter’s Great Red Spot is a giant storm in its atmosphere that has been observed for centuries.",
+      "sources": {
+        "urls": [
+          "https://science.nasa.gov/jupiter/jupiter-facts/#:~:text=Jupiter%E2%80%99s%20iconic%20Great%20Red,for%20hundreds%20of%20years"
+        ],
+        "checkedAt": "2026-11-19T18:22:55.547Z"
+      }
+    },
+    {
+      "category": "general_knowledge",
+      "id": "65056f3c7a97013de78b53ff",
+      "correctAnswer": "Bird",
+      "incorrectAnswers": [
+        "Reptile",
+        "Mammal",
+        "Fish"
+      ],
+      "question": {
+        "text": "What kind of animal is a cassowary?"
+      },
+      "tags": [
+        "category:science",
+        "animal:animals",
+        "animal:birds",
+        "animal:australian-wildlife"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It has feathers and powerful legs, but cannot fly.",
+      "explanation": "A cassowary is a large, flightless bird native to New Guinea and parts of Australia.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/animal/cassowary#:~:text=Cassowary%2C%20(genus%20Casuarius)%2C%20any,of%20the%20Australo%2DPapuan%20region"
+        ],
+        "checkedAt": "2026-11-20T16:26:55.520Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "64e6fca90b79e5bedd55c7fb",
+      "correctAnswer": "Taxi",
+      "incorrectAnswers": [
+        "Friends",
+        "Seinfeld",
+        "The Office"
+      ],
+      "question": {
+        "text": "In which sitcom is the Sunshine Cab Company the main setting?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:television",
+        "topic:sitcoms",
+        "topic:american-tv"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its ensemble follows New York cab drivers and their dispatcher on the job and in their personal lives.",
+      "explanation": "Taxi featured Danny DeVito as Louie De Palma, the sharp-tongued dispatcher at the cab company.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Taxi-American-television-program#:~:text=Taxi%20is%20an%20ensemble,City%E2%80%93based%20Sunshine%20Cab%20Company"
+        ],
+        "checkedAt": "2026-11-26T10:10:57.595Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "622a1c3c7cc59eab6f95197e",
+      "correctAnswer": "Dunkirk",
+      "incorrectAnswers": [
+        "Calais",
+        "La Havre",
+        "Dieppe"
+      ],
+      "question": {
+        "text": "From which French port did 200,000 British troops flee in 1940?"
+      },
+      "tags": [
+        "category:geography",
         "category:history",
-        "sport:formula-one",
-        "sport:motor-racing",
+        "era:1940s",
+        "era:20th-century",
+        "event:world-war-ii",
+        "place:cities",
+        "place:europe",
+        "place:france",
+        "place:western-europe",
+        "topic:military"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The evacuation was known as Operation Dynamo and took place during the German advance across northern France.",
+      "explanation": "Dunkirk was the site of Operation Dynamo, which evacuated more than 300,000 Allied troops across the English Channel in 1940.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/event/Dunkirk-evacuation#:~:text=From%20May%2026%20to,safely%20evacuated%20from%20Dunkirk"
+        ],
+        "checkedAt": "2026-11-19T00:32:53.687Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "63d95326168979b94b2e4fa9",
+      "correctAnswer": "Ernest Rutherford",
+      "incorrectAnswers": [
+        "Albert Einstein",
+        "J. J. Thomson",
+        "Niels Bohr"
+      ],
+      "question": {
+        "text": "Who discovered the structure of the atom?"
+      },
+      "tags": [
+        "category:science",
+        "category:history",
+        "science:atoms-and-particles",
+        "science:physics",
+        "person:scientists"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "A few alpha particles rebounded from thin gold foil, revealing a tiny, dense center inside the atom.",
+      "explanation": "Ernest Rutherford inferred the atom's compact, positively charged nucleus after some alpha particles bounced sharply off thin gold foil.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T16:25:19.151Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "6af58eb704b1c90efe25b105",
+      "correctAnswer": "Bruce Lee",
+      "incorrectAnswers": [
+        "Chuck Norris",
+        "Jackie Chan",
+        "Jet Li"
+      ],
+      "question": {
+        "text": "Uma Thurman's yellow tracksuit in Kill Bill is a tribute to which martial arts legend?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "category:sport-and-leisure",
+        "topic:film",
+        "sport:combat-sports",
+        "sport:sports"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The look recreates an outfit worn by the star of Game of Death.",
+      "explanation": "Bruce Lee wore a similar yellow-and-black tracksuit in Game of Death, which was released after his death.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Kill_Bill%3A_Volume_1&oldid=1387222997#:~:text=The%20Bride's%20yellow%20tracksuit%2C,film%20Game%20of%20Death"
+        ],
+        "checkedAt": "2026-11-25T13:01:51.206Z"
+      }
+    },
+    {
+      "category": "general_knowledge",
+      "id": "64e653000b79e5bedd5494e7",
+      "correctAnswer": "1:40 PM",
+      "incorrectAnswers": [
+        "12:00 PM",
+        "2:30 PM",
+        "3:00 PM"
+      ],
+      "question": {
+        "text": "If your friends say to meet them 130 minutes after 11:30 AM, at what time of day would you meet up?"
+      },
+      "tags": [
+        "category:general-knowledge",
+        "category:science",
+        "topic:calendar-and-time",
+        "science:mathematics"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Break 130 minutes into two hours and ten minutes, then add that to 11:30 AM.",
+      "explanation": "130 minutes is 2 hours and 10 minutes; adding that to 11:30 AM crosses noon and gives 1:40 PM.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-28T10:11:56.090Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "6af794e4034e45b04e31bcd6",
+      "correctAnswer": "Harpo",
+      "incorrectAnswers": [
+        "Groucho",
+        "Chico",
+        "Zeppo"
+      ],
+      "question": {
+        "text": "Which of the Marx Brothers never spoke on screen?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "category:society-and-culture",
+        "person:actors",
+        "person:comedians",
+        "topic:comedy",
+        "topic:classic-hollywood"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "His trademark performance relied on a horn and expressive pantomime rather than dialogue.",
+      "explanation": "Harpo Marx's screen persona communicated through pantomime and horn sounds, though he could speak offscreen.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-25T13:02:19.299Z"
+      }
+    },
+    {
+      "category": "sport_and_leisure",
+      "id": "6ae03f7e3f3b0b676f6e9a89",
+      "correctAnswer": "Floyd Mayweather",
+      "incorrectAnswers": [
+        "Rocky Marciano",
+        "Joe Calzaghe",
+        "Ricardo Lopez"
+      ],
+      "question": {
+        "text": "Which boxer retired from professional boxing with a perfect 50-0 record?"
+      },
+      "tags": [
+        "category:sport-and-leisure",
+        "sport:boxing",
+        "sport:combat-sports",
         "sport:sports",
-        "person:sportspeople",
-        "event:disasters",
+        "sport:sports-trophies-and-records",
+        "person:sportspeople"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "His 50th win came in a widely publicized bout against UFC star Conor McGregor.",
+      "explanation": "Floyd Mayweather reached 50 wins by defeating Conor McGregor, surpassing the 49-0 record that had been associated with Rocky Marciano.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/Floyd-Mayweather-Jr#:~:text=Following%20the%20bout%2C%20Mayweather,a%2050%E2%80%930%20career%20record"
+        ],
+        "checkedAt": "2026-11-24T21:48:21.039Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "646140f34d46e537ca8cda26",
+      "correctAnswer": "The fiddle",
+      "incorrectAnswers": [
+        "The piano",
+        "The guitar",
+        "The trumpet"
+      ],
+      "question": {
+        "text": "What folksy state instrument of Missouri often accompanies the state folk dance, the square dance?"
+      },
+      "tags": [
+        "category:music",
+        "category:geography",
+        "music:instruments",
+        "place:us-states",
+        "place:united-states",
+        "place:north-america",
+        "place:americas",
+        "place:midwest"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "A bow moves across its strings, producing the bright, lively sound common in traditional dance music.",
+      "explanation": "The fiddle is the folk-music name for a violin, whose bright, rhythmic sound suits dance tunes.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T20:34:18.797Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "622a1c367cc59eab6f950266",
+      "correctAnswer": "Julienne",
+      "incorrectAnswers": [
+        "Riband",
+        "Shaved",
+        "Sharded"
+      ],
+      "question": {
+        "text": "Which cooking term is used to describe vegetables cut into very thin strips?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "food:cooking"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "A classic French vegetable soup is named for this way of preparing its vegetables.",
+      "explanation": "Julienne cuts expose more surface area, helping vegetables cook quickly and evenly; the term is also used for a classic French vegetable soup.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Julienning&oldid=1368436617#:~:text=Julienne%2C%20allumette%2C%20or%20French,strips%2C%20similar%20to%20matchsticks"
+        ],
+        "checkedAt": "2026-11-18T15:44:59.483Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c3c7cc59eab6f951a46",
+      "correctAnswer": "Carrie",
+      "incorrectAnswers": [
+        "Star Wars",
+        "The Godfather",
+        "Jaws"
+      ],
+      "question": {
+        "text": "The line \"There're all gonna laugh at you\" is from which 70's film?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "topic:film-quotes",
+        "topic:famous-quotes",
+        "topic:horror",
         "era:1970s",
         "era:20th-century"
       ],
@@ -59,686 +434,63 @@
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "The fiery 1976 Nürburgring crash left him with severe burns.",
-      "explanation": "Niki Lauda was badly burned in the 1976 German Grand Prix at the Nürburgring, then returned to race at Monza six weeks later.",
+      "hint": "The horror film builds toward a bullied high school student's disastrous prom night.",
+      "explanation": "Carrie is based on Stephen King’s first published novel, and director Brian De Palma made its prom scene one of horror cinema’s most famous sequences.",
       "sources": {
         "urls": [
-          "https://formula1.com/en/latest/article/niki-laudas-1976-comeback-at-monza-f1s-best-drives-7.2unsQDzPIUws9wefP9N27Y.html#:~:text=Here%2C%20he%20looks%20back,the%20Nurburgring%20in%201976"
+          "https://bfi.org.uk/features/carrie-films-influenced-brian-de-palma-sissy-spacek#:~:text=Carrie%3A%205%20films%20that,De%20Palma%E2%80%99s%20teen%2Dhorror%20classic"
         ],
-        "checkedAt": "2026-11-24T21:46:36.557Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "62c2f9d8b3eadb0437fda6a8",
-      "correctAnswer": "World Wildlife Fund",
-      "incorrectAnswers": [
-        "Duolingo",
-        "NBC",
-        "Mustang"
-      ],
-      "question": {
-        "text": "Which of these brands has a panda on its logo?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:general-knowledge",
-        "org:brands",
-        "org:charities"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its familiar black-and-white bear emblem represents an international conservation organization.",
-      "explanation": "World Wildlife Fund launched Earth Hour, an annual event that encourages people to switch off nonessential lights to raise awareness of climate change.",
-      "sources": {
-        "urls": [
-          "https://wwf.panda.org/discover/knowledge_hub/history#:~:text=This%20included%20choosing%20the,the%20now%2Dfamous%20panda%20logo"
-        ],
-        "checkedAt": "2026-11-19T14:25:38.219Z"
+        "checkedAt": "2026-11-22T10:21:22.262Z"
       }
     },
     {
       "category": "science",
-      "id": "65056fb17a97013de78b54a1",
-      "correctAnswer": "Buoyant force",
+      "id": "622a1c3f7cc59eab6f9523ae",
+      "correctAnswer": "Geyser",
       "incorrectAnswers": [
-        "Shear force",
-        "Viscous force",
-        "Drag force"
+        "Volcano",
+        "Jetsam",
+        "Geotherm"
       ],
       "question": {
-        "text": "What upward force acts on an object that is immersed in fluid?"
+        "text": "What is the name for a hot spring that shoots steam into the air?"
       },
       "tags": [
         "category:science",
-        "science:physics",
-        "science:forces-and-motion"
+        "science:earth-science"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Archimedes' principle says this force equals the weight of the fluid the object displaces.",
-      "explanation": "The buoyant force follows Archimedes' principle: its magnitude equals the weight of the fluid displaced by the immersed object.",
+      "hint": "Yellowstone's Old Faithful periodically sends bursts of hot water and vapor skyward.",
+      "explanation": "Geysers erupt when heated underground water builds enough pressure to burst through the surface; Old Faithful in Yellowstone is a famous example.",
       "sources": {
         "urls": [
-          "https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle#:~:text=The%20buoyant%20force%20is,object%20in%20any%20fluid"
+          "https://www.merriam-webster.com/dictionary/geyser#:~:text=A%20hot%20spring%20that,is%20called%20a%20geyser"
         ],
-        "checkedAt": "2026-11-20T16:27:42.376Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "6477bada550bc819ad646b54",
-      "correctAnswer": "Agitate",
-      "incorrectAnswers": [
-        "Oscillate",
-        "Dilute",
-        "Tremble"
-      ],
-      "question": {
-        "text": "In laboratory settings, what word is used to refer to the act of stirring or shaking a liquid?"
-      },
-      "tags": [
-        "category:science",
-        "science:chemistry",
-        "topic:words"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Laboratory protocols may call for this before testing a sample to make its contents uniform.",
-      "explanation": "Agitating a liquid helps distribute its contents or resuspend settled material; a vortex mixer does this rapidly.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T20:37:05.954Z"
+        "checkedAt": "2026-11-19T08:11:03.208Z"
       }
     },
     {
       "category": "music",
-      "id": "62506425e12f6dec240bdf9d",
-      "correctAnswer": "Frankie Goes to Hollywood",
+      "id": "622a1c357cc59eab6f94fddb",
+      "correctAnswer": "Nicki Minaj",
       "incorrectAnswers": [
-        "Quiet Riot",
-        "Divinyls",
-        "Kajagoogoo"
+        "Cardi B",
+        "Iggy Azalea",
+        "Missy Elliott"
       ],
       "question": {
-        "text": "'Relax' was a 1984 UK number one for which band?"
+        "text": "Which rapper is featured on Madonna's 2015 song 'Bitch I'm Madonna'?"
       },
       "tags": [
         "category:music",
-        "music:charts",
+        "music:madonna",
+        "music:duets-and-collaborations",
+        "music:musicians",
         "music:pop",
-        "music:musicians",
-        "era:1980s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The band's name nods to the film capital.",
-      "explanation": "Frankie Goes to Hollywood's debut single 'Relax' reached number one in the UK in January 1984 after a BBC ban.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Relax_%28song%29&oldid=1378556264"
-        ],
-        "checkedAt": "2026-11-19T11:51:50.153Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c367cc59eab6f950205",
-      "correctAnswer": "Stanley Kubrick",
-      "incorrectAnswers": [
-        "Steven Spielberg",
-        "Woody Allen",
-        "Martin Scorsese"
-      ],
-      "question": {
-        "text": "Which director directed 2001: A Space Odyssey?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "person:film-directors",
-        "person:stanley-kubrick",
-        "topic:film",
-        "topic:science-fiction"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The same filmmaker also directed Dr. Strangelove and The Shining.",
-      "explanation": "Stanley Kubrick co-wrote the screenplay with science-fiction author Arthur C. Clarke, whose story “The Sentinel” helped inspire the film.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=2001%3A_A_Space_Odyssey&oldid=1385176798#:~:text=2001%3A%20A%20Space%20Odyssey,directed%20by%20Stanley%20Kubrick"
-        ],
-        "checkedAt": "2026-11-18T15:44:34.703Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "622a1c367cc59eab6f950134",
-      "correctAnswer": "Oedipus",
-      "incorrectAnswers": [
-        "Jason",
-        "Hercules",
-        "Perseus"
-      ],
-      "question": {
-        "text": "In Greek mythology, who solved the riddle of the Sphinx?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "topic:greek-mythology",
-        "topic:mythology"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Freud’s famous complex is named after this Theban hero.",
-      "explanation": "Oedipus answered that it was a human: crawling as a baby, walking on two legs as an adult, and using a cane in old age.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Oedipus-Greek-mythology#:~:text=Oedipus%20successfully%20answered%20the,the%20Sphinx%20killed%20herself"
-        ],
-        "checkedAt": "2026-11-18T15:43:45.788Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c397cc59eab6f950cbd",
-      "correctAnswer": "Pink Floyd",
-      "incorrectAnswers": [
-        "Wings",
-        "Rudimental",
-        "The Alan Parsons Project"
-      ],
-      "question": {
-        "text": "Which English rock band released the studio album 'Wish You Were Here'?"
-      },
-      "tags": [
-        "category:music",
-        "music:pink-floyd",
-        "music:rock",
-        "music:albums"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Their previous album became famous for its prism-and-rainbow cover.",
-      "explanation": "Pink Floyd's album includes “Shine On You Crazy Diamond,” a song written in tribute to former band member Syd Barrett.",
-      "sources": {
-        "urls": [
-          "https://shop.pinkfloyd.com/products/wish-you-were-here-cd#:~:text=Wish%20You%20Were%20Here,1975%20by%20Harvest%20Records"
-        ],
-        "checkedAt": "2026-11-18T18:10:04.782Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "622a1c367cc59eab6f9503b2",
-      "correctAnswer": "Bethlehem",
-      "incorrectAnswers": [
-        "Jerusalem",
-        "Jericho",
-        "Nazareth"
-      ],
-      "question": {
-        "text": "Which city is believed to be the birthplace of Jesus of Nazareth?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:geography",
-        "place:cities",
-        "place:israel",
-        "place:asia",
-        "place:middle-east",
-        "place:levant",
-        "topic:christianity",
-        "topic:religion",
-        "work:the-bible"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The Gospel accounts place the nativity in the town also associated with King David.",
-      "explanation": "Bethlehem is home to the Church of the Nativity, a major pilgrimage site associated with Jesus’s birth.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Bethlehem#:~:text=Christian%20theologians%20link%20this,was%20born%20in%20Bethlehem"
-        ],
-        "checkedAt": "2026-11-18T16:58:06.551Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c3c7cc59eab6f95198e",
-      "correctAnswer": "Ladies Love Cool James",
-      "incorrectAnswers": [
-        "Live Laugh Cool Jokes",
-        "Little Lean Cool Jams",
-        "Look Look Cool Jives"
-      ],
-      "question": {
-        "text": "What does LL Cool J.'s name stand for?"
-      },
-      "tags": [
-        "category:music",
-        "category:society-and-culture",
         "music:hip-hop",
-        "music:musicians",
-        "topic:abbreviations-and-acronyms",
-        "topic:pseudonyms"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The initials introduce a playful boast about his appeal, followed by a familiar shortened form of his given name.",
-      "explanation": "LL Cool J stands for Ladies Love Cool James. The rapper's birth name is James Todd Smith.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/LL-Cool-J#:~:text=Rapper%20LL%20Cool%20J%E2%80%99s,%E2%80%9CLadies%20Love%20Cool%20James.%E2%80%9D"
-        ],
-        "checkedAt": "2026-11-19T00:32:55.091Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "639c9da4929b90846f2fc97c",
-      "correctAnswer": "Classical",
-      "incorrectAnswers": [
-        "Gothic",
-        "Baroque",
-        "Modernist"
-      ],
-      "question": {
-        "text": "The Pantheon in Rome is an example of what style of architecture?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "category:history",
-        "place:rome",
-        "place:italy",
-        "place:europe",
-        "place:southern-europe",
-        "place:landmarks",
-        "era:ancient-rome",
-        "topic:architecture"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its columns and temple-like portico echo ancient Greek and Roman design.",
-      "explanation": "The Pantheon is an example of Classical architecture, drawing on the design traditions of ancient Greece and Rome.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T16:23:39.685Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "6262af424b176d54800e3db9",
-      "correctAnswer": "I don't care",
-      "incorrectAnswers": [
-        "Interdependent carers",
-        "In da crew",
-        "I'm doing crap"
-      ],
-      "question": {
-        "text": "If someone typed the letters 'IDC' in a message, what would they mean?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:general-knowledge",
-        "topic:abbreviations-and-acronyms",
-        "topic:internet-culture",
-        "topic:slang"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The initials expand into a casual first-person response often used to brush off a choice.",
-      "explanation": "IDC is informal texting shorthand for “I don't care”; its tone can come across as dismissive.",
-      "sources": {
-        "urls": [
-          "https://www.howtogeek.com/726026/what-does-idc-mean-and-how-do-you-use-it#:~:text=IDC%20stands%20for%20%22I%20don't%20care.%22"
-        ],
-        "checkedAt": "2026-11-19T14:24:19.786Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "62573f609da29df7b05f7398",
-      "correctAnswer": "An agent of the secret police, spying on a writer and his lover, finds himself becoming absorbed by their lives.",
-      "incorrectAnswers": [
-        "A young F.B.I. cadet must receive the help of a cannibal to help catch another serial killer.",
-        "A screenwriter develops a relationship with a faded film star determined to make a return.",
-        "A mentally unstable veteran has urges for violence after witnessing decadence and sleaze."
-      ],
-      "question": {
-        "text": "What is the plot of the movie The Lives of Others?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:film-plots",
-        "topic:world-cinema",
-        "topic:spy-fiction"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The Stasi was East Germany’s state security service during the Cold War.",
-      "explanation": "The Lives of Others follows Stasi officer Gerd Wiesler as he monitors playwright Georg Dreyman and actress Christa-Maria Sieland; the surveillance gradually changes his loyalties.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T13:12:31.867Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "647129af64c916f9c84814b2",
-      "correctAnswer": "California",
-      "incorrectAnswers": [
-        "Texas",
-        "New York",
-        "Florida"
-      ],
-      "question": {
-        "text": "Which U.S. state has the largest sub-national economy in the world?"
-      },
-      "tags": [
-        "category:geography",
-        "category:general-knowledge",
-        "category:society-and-culture",
-        "place:california",
-        "place:us-states",
-        "place:united-states",
-        "place:north-america",
-        "place:americas",
-        "place:west-coast",
-        "topic:economics",
-        "topic:business"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Silicon Valley and Hollywood are both located in this state.",
-      "explanation": "Technology, entertainment, agriculture, and international trade all contribute to California's vast economy.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T20:35:47.297Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "6b0e67e7ea2a98719673dc72",
-      "correctAnswer": "Charles Babbage",
-      "incorrectAnswers": [
-        "Alan Turing",
-        "George Boole",
-        "John von Neumann"
-      ],
-      "question": {
-        "text": "Which English mathematician designed the Analytical Engine, a forerunner of the modern computer?"
-      },
-      "tags": [
-        "category:science",
-        "category:history",
-        "person:inventors",
-        "science:computing",
-        "science:inventions",
-        "science:technology"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He also designed the Difference Engine, an earlier mechanical calculating machine.",
-      "explanation": "Charles Babbage's Analytical Engine was never completed, but its design included features such as a processor and memory. Ada Lovelace wrote notes describing how it could carry out calculations.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/technology/Analytical-Engine#:~:text=Analytical%20Engine%2C%20generally%20considered,in%20the%2019th%20century"
-        ],
-        "checkedAt": "2026-12-01T10:17:53.224Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "622a1c3b7cc59eab6f9516fc",
-      "correctAnswer": "John Lennon",
-      "incorrectAnswers": [
-        "Muhammad Ali",
-        "Josef Stalin",
-        "Geri Halliwell"
-      ],
-      "question": {
-        "text": "Who caused outrage with the quote 'We are more popular than Jesus now'?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:music",
-        "music:the-beatles",
-        "music:musicians",
-        "topic:famous-quotes",
-        "topic:pop-culture"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He was a member of the British band whose hits included “Hey Jude” and “Let It Be.”",
-      "explanation": "John Lennon made the remark in a 1966 interview. It sparked backlash, especially in the United States, where some radio stations boycotted the Beatles and fans burned their records.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=More_popular_than_Jesus&oldid=1386329799"
-        ],
-        "checkedAt": "2026-11-19T00:31:44.650Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "625e9fa8796f721e95543fad",
-      "correctAnswer": "Puerto Rico",
-      "incorrectAnswers": [
-        "Sweden",
-        "Sri Lanka",
-        "Iceland"
-      ],
-      "question": {
-        "text": "Which country's flag fits the description of 'Five equal horizontal bands of red alternating with white. A blue triangle on the left containing a white star.'?"
-      },
-      "tags": [
-        "category:geography",
-        "topic:flags",
-        "topic:national-symbols",
-        "place:caribbean",
-        "place:north-america",
-        "place:americas"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its flag echoes Cuba’s, with the colors of the stripes and triangle reversed.",
-      "explanation": "Puerto Rico’s flag shares its basic design with Cuba’s flag, but the red and blue elements are reversed.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Flag_of_Puerto_Rico&oldid=1383660815"
-        ],
-        "checkedAt": "2026-11-19T13:13:32.142Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "63b058724799123c67712f2f",
-      "correctAnswer": "Kangchenjunga",
-      "incorrectAnswers": [
-        "Nanda Devi",
-        "Kamet",
-        "Mt. Everest"
-      ],
-      "question": {
-        "text": "Which is the highest mountain in India?"
-      },
-      "tags": [
-        "category:geography",
-        "place:india",
-        "place:asia",
-        "place:south-asia",
-        "place:himalayas",
-        "place:mountains",
-        "topic:geographical-records"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It is the world's third-highest peak and stands on the India–Nepal border.",
-      "explanation": "Kangchenjunga is the highest peak in India and the third-highest mountain in the world.",
-      "sources": {
-        "urls": [
-          "https://c2c.wii.gov.in/khangchendzonga-national-park#:~:text=The%20park%20has%20Mt,of%208%2C586%20m%20asl"
-        ],
-        "checkedAt": "2026-11-19T16:24:41.646Z"
-      }
-    },
-    {
-      "category": "general_knowledge",
-      "id": "6463398e01d576cfac3aa38e",
-      "correctAnswer": "Lone Wolf",
-      "incorrectAnswers": [
-        "Black Sheep",
-        "Han Solo",
-        "Alpha Male"
-      ],
-      "question": {
-        "text": "What is the term for a canis lupus that prefers to live independent of others or leaves its pack?"
-      },
-      "tags": [
-        "category:general-knowledge",
-        "category:science",
-        "animal:animals",
-        "animal:mammals",
-        "animal:animal-behaviour",
-        "topic:animal-terminology"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The expression contrasts this species’ social pack behavior with an animal outside the group.",
-      "explanation": "Lone Wolf is a common metaphor for someone who prefers acting alone, though wolves are social animals that usually live in packs.",
-      "sources": {
-        "urls": [
-          "https://www.fws.gov/story/leaving-pack#:~:text=Every%20year%2C%20individual%20wolves,wolf%E2%80%9D%20in%20the%20wild"
-        ],
-        "checkedAt": "2026-11-19T20:35:27.607Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "622a1c387cc59eab6f950ad7",
-      "correctAnswer": "France",
-      "incorrectAnswers": [
-        "Monaco",
-        "Algeria",
-        "Belgium"
-      ],
-      "question": {
-        "text": "Which of these countries borders Spain?"
-      },
-      "tags": [
-        "category:geography",
-        "topic:borders",
-        "place:spain",
-        "place:europe",
-        "place:iberia",
-        "place:southern-europe",
-        "place:france",
-        "place:western-europe"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The Pyrenees form much of this neighboring country's boundary with Spain.",
-      "explanation": "France and Spain meet along the Pyrenees, which stretch from the Bay of Biscay to the Mediterranean.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=France&oldid=1386236169#:~:text=Metropolitan%20France%20shares%20borders,Spain%20to%20the%20south"
-        ],
-        "checkedAt": "2026-11-18T18:08:37.331Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "622a1c3b7cc59eab6f95173f",
-      "correctAnswer": "Mini",
-      "incorrectAnswers": [
-        "Beetle",
-        "Porsche 911",
-        "E-Type"
-      ],
-      "question": {
-        "text": "Which iconic car did Austin And Morris launch in 1959?"
-      },
-      "tags": [
-        "category:general-knowledge",
-        "category:society-and-culture",
-        "topic:cars-and-motoring",
-        "topic:transport",
-        "org:car-manufacturers",
-        "org:brands",
-        "era:1950s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its wheels were mounted near the corners, a layout that maximized room inside.",
-      "explanation": "The original model was sold as the Austin Seven and the Morris Mini-Minor, reflecting the two marques named in the question.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/technology/Mini#:~:text=It%20was%20the%20British,it%20is%20now%20known"
-        ],
-        "checkedAt": "2026-11-19T00:31:52.353Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "64dfa27da6681754ea052bb4",
-      "correctAnswer": "John Grisham",
-      "incorrectAnswers": [
-        "Stephen King",
-        "J.K. Rowling",
-        "Dan Brown"
-      ],
-      "question": {
-        "text": "Which author had a No. 1 bestseller in 2015 with his latest legal thriller 'Rogue Lawyer'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "person:authors",
-        "topic:literature",
-        "topic:american-literature",
-        "topic:modern-fiction",
         "era:2010s",
         "era:21st-century"
       ],
@@ -746,238 +498,460 @@
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "He also wrote The Firm, a legal thriller adapted into a film.",
-      "explanation": "John Grisham practiced law before becoming a full-time novelist, drawing on that background for many of his legal thrillers.",
+      "hint": "Her hits include “Super Bass” and “Starships.”",
+      "explanation": "Nicki Minaj also joined Madonna and M.I.A. on the 2012 single “Give Me All Your Luvin’.”",
       "sources": {
         "urls": [
-          "https://jgrisham.com/rogue-lawyer#:~:text=%231%20NEW%20YORK%20TIMES,at%20his%20very%20best"
+          "https://en.wikipedia.org/w/index.php?title=Bitch_I%27m_Madonna&oldid=1387275065#:~:text=%22Bitch%20I'm%20Madonna%22%20is,Trinidadian%20rapper%20Nicki%20Minaj"
         ],
-        "checkedAt": "2026-11-20T14:35:30.221Z"
+        "checkedAt": "2026-11-23T10:15:42.553Z"
       }
     },
     {
-      "category": "film_and_tv",
-      "id": "6abdf8bdd9f0c9095dfbb315",
-      "correctAnswer": "Dick Van Dyke",
+      "category": "history",
+      "id": "622a1c377cc59eab6f95043b",
+      "correctAnswer": "5,000",
       "incorrectAnswers": [
-        "Gene Kelly",
-        "Fred Astaire",
-        "Bing Crosby"
+        "1,000",
+        "2,500",
+        "10,000"
       ],
       "question": {
-        "text": "Which American actor played Bert the chimney sweep in 'Mary Poppins'?"
+        "text": "Roughly how many men were there in a Roman legion?"
       },
       "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:classic-hollywood",
-        "person:actors",
-        "era:1960s",
-        "era:20th-century"
+        "category:history",
+        "topic:military",
+        "era:ancient-rome",
+        "era:ancient-world"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "He later played inventor Caractacus Potts in Chitty Chitty Bang Bang.",
-      "explanation": "Dick Van Dyke also played the elderly bank chairman Mr. Dawes Sr. in Mary Poppins, wearing heavy makeup for the role.",
+      "hint": "A legion was organized into ten cohorts, each typically numbering about 480 soldiers.",
+      "explanation": "The 5,000-man figure is an approximation; a legion's actual strength varied over time and circumstance.",
       "sources": {
         "urls": [
-          "https://d23.com/walt-disney-legend/dick-van-dyke#:~:text=One%20of%20Hollywood%E2%80%99s%20most,Award%C2%AE%2Dwinning%20feature%20Mary%20Poppins"
+          "https://en.wikipedia.org/w/index.php?title=Roman_legion&oldid=1380251864#:~:text=In%20late%20Republican%20times,cohort%20being%20double%20strength"
         ],
-        "checkedAt": "2026-11-24T21:46:46.829Z"
+        "checkedAt": "2026-11-18T16:58:40.802Z"
       }
     },
     {
       "category": "food_and_drink",
-      "id": "6477bad7550bc819ad646b33",
-      "correctAnswer": "Garlic",
+      "id": "64e6fd5e0b79e5bedd55c87e",
+      "correctAnswer": "Menudo",
       "incorrectAnswers": [
-        "Lemon",
-        "Egg",
-        "Chickpea"
+        "Gazpacho",
+        "Pho",
+        "Gumbo"
       ],
       "question": {
-        "text": "What is the main ingredient of aioli sauce?"
+        "text": "Which of these is a Mexican tripe soup?"
       },
       "tags": [
         "category:food-and-drink",
-        "food:sauces-and-condiments"
+        "food:mexican-and-latin-american-cuisine",
+        "food:soups-and-stews",
+        "food:meat",
+        "food:world-cuisine",
+        "place:mexico",
+        "place:north-america",
+        "place:americas",
+        "place:latin-america"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "A pungent bulb gives this Mediterranean sauce its characteristic flavor.",
-      "explanation": "Traditional aioli is an emulsion of crushed garlic and olive oil; many modern recipes add egg yolk for a creamier texture.",
+      "hint": "Its main ingredient is beef stomach, often simmered in a chile-seasoned broth.",
+      "explanation": "Menudo is often served with lime, chopped onion, oregano, and tortillas, though recipes vary by region.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/aioli#:~:text=aioli%2C%20sauce%20consisting%20primarily,garlic%20and%20olive%20oil"
+          "https://en.wikipedia.org/w/index.php?title=Menudo_%28Mexican_soup%29&oldid=1382903146#:~:text=Menudo%2C%20also%20known%20as,red%20chili%20pepper%20base"
         ],
-        "checkedAt": "2026-11-19T20:37:00.197Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "62573f679da29df7b05f739a",
-      "correctAnswer": "City Lights",
-      "incorrectAnswers": [
-        "Pulp Fiction",
-        "The Terminator",
-        "The Truman Show"
-      ],
-      "question": {
-        "text": "Name the movie that matches the following plot summary: 'A tramp who has fallen in love with a blind flower girl saves money to help her medically.'"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:film-plots",
-        "topic:classic-hollywood",
-        "topic:romance",
-        "topic:comedy",
-        "era:1930s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Charlie Chaplin's iconic silent-film character, the Little Tramp, stars in this story.",
-      "explanation": "City Lights was released in 1931, after sound films had become popular, but Chaplin chose to make it as a silent film.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/City-Lights-film"
-        ],
-        "checkedAt": "2026-11-19T13:12:32.538Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c397cc59eab6f950df8",
-      "correctAnswer": "Isaac Newton",
-      "incorrectAnswers": [
-        "Daniel Defoe",
-        "Percy Bysshe Shelley",
-        "Walter Scott"
-      ],
-      "question": {
-        "text": "Which author wrote 'Philosophiae Naturalis Principia Mathematica'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "category:science",
-        "topic:literature",
-        "person:authors",
-        "person:isaac-newton",
-        "science:physics",
-        "topic:non-fiction"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its author also formulated the laws of motion and universal gravitation.",
-      "explanation": "Published in 1687, Isaac Newton's work also set out his theory of universal gravitation.",
-      "sources": {
-        "urls": [
-          "https://britannica.com/print/article/369153#:~:text=Title%20page%20from%20Isaac,Naturalis%20Principia%20Mathematica%20(1687"
-        ],
-        "checkedAt": "2026-11-18T18:10:50.198Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "625e9e96796f721e95543f5f",
-      "correctAnswer": "Nine horizontal stripes of blue and white, with a blue square in the top left containing a white cross.",
-      "incorrectAnswers": [
-        "Red with a white crescent moon and star.",
-        "Three equal horizontal bands of white, blue, and red",
-        "Red with five yellow stars in the top left."
-      ],
-      "question": {
-        "text": "What does the flag of Greece look like?"
-      },
-      "tags": [
-        "category:geography",
-        "topic:flags",
-        "topic:national-symbols",
-        "place:greece",
-        "place:europe",
-        "place:southern-europe"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its pattern is traditionally linked to the Greek War of Independence motto, Freedom or Death.",
-      "explanation": "Greece’s flag has a design often linked to the syllables of the independence slogan “Freedom or Death”; its central emblem reflects the country’s Orthodox Christian heritage.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Flag_of_Greece&oldid=1383973458"
-        ],
-        "checkedAt": "2026-11-19T13:13:20.484Z"
+        "checkedAt": "2026-11-20T14:36:00.796Z"
       }
     },
     {
       "category": "science",
-      "id": "649c8996e3aef0a3c23f63f6",
-      "correctAnswer": "Krypton",
+      "id": "650570447a97013de78b556d",
+      "correctAnswer": "Seismometer",
       "incorrectAnswers": [
-        "Argon",
-        "Helium",
-        "Xenon"
+        "Ceilometer",
+        "Graphometer",
+        "Spectrometer"
       ],
       "question": {
-        "text": "In 1898, which noble gas was discovered and named after the Greek word for 'hidden'?"
+        "text": "Which device measures the strength of an earthquake?"
       },
       "tags": [
         "category:science",
-        "category:history",
-        "science:chemistry",
-        "science:chemical-elements",
-        "era:19th-century"
+        "science:earth-science",
+        "science:scientific-instruments",
+        "science:volcanoes-and-earthquakes"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "It was found in the tiny residue left after liquid air was boiled away.",
-      "explanation": "Krypton makes up only a tiny fraction of Earth's atmosphere, so it had to be isolated from liquefied air.",
+      "hint": "It detects vibrations traveling through the ground during seismic events.",
+      "explanation": "A seismometer detects ground motion, and the recorded trace is called a seismogram.",
       "sources": {
         "urls": [],
-        "checkedAt": "2026-11-20T10:30:03.962Z"
+        "checkedAt": "2026-11-20T16:28:38.098Z"
       }
     },
     {
-      "category": "arts_and_literature",
-      "id": "622a1c3a7cc59eab6f9512f0",
-      "correctAnswer": "Macbeth",
+      "category": "food_and_drink",
+      "id": "622a1c3b7cc59eab6f951602",
+      "correctAnswer": "Vitamin A",
       "incorrectAnswers": [
-        "Richard III",
-        "Hamlet",
-        "Romeo & Juliet"
+        "Vitamin B12",
+        "Vitamin C",
+        "Vitamin D"
       ],
       "question": {
-        "text": "Name the Shakespeare play from this plot summary: \"Urged on by his wife, a man murders his king in order to take his place\"."
+        "text": "Carrots are especially rich in beta-carotene, which the body converts into which vitamin?"
       },
       "tags": [
-        "category:arts-and-literature",
-        "person:william-shakespeare",
-        "work:macbeth",
-        "topic:literature"
+        "category:food-and-drink",
+        "category:science",
+        "food:vegetables",
+        "science:nutrition"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Three witches prophesy that its central figure will become king of Scotland.",
-      "explanation": "Macbeth is a tragedy in which the title character's encounter with three witches helps set his ambition in motion.",
+      "hint": "This fat-soluble nutrient supports vision and helps maintain healthy skin.",
+      "explanation": "The body converts beta-carotene into vitamin A, which is important for vision, immune function, and cell growth.",
       "sources": {
         "urls": [
-          "https://www.bbc.co.uk/bitesize/articles/zrd7xbk"
+          "https://mayoclinic.org/drugs-supplements/beta-carotene-oral-route/description/drg-20066795#:~:text=Beta%2Dcarotene%20is%20converted%20in,healthy%20eyes%20and%20skin"
         ],
-        "checkedAt": "2026-11-18T22:29:19.105Z"
+        "checkedAt": "2026-11-19T00:31:35.171Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "65056ec27a97013de78b5355",
+      "correctAnswer": "Helium",
+      "incorrectAnswers": [
+        "Hydrogen",
+        "Radium",
+        "Carbon"
+      ],
+      "question": {
+        "text": "What is the second lightest chemical element?"
+      },
+      "tags": [
+        "category:science",
+        "science:chemistry",
+        "science:chemical-elements"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It makes balloons float and helps cool superconducting MRI magnets.",
+      "explanation": "Helium is the lightest noble gas and is chemically very unreactive, which is why it is useful in applications requiring a stable gas.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Helium&oldid=1385904773#:~:text=It%20is%20the%20second%2Dlightest,observable%20universe%2C%20after%20hydrogen"
+        ],
+        "checkedAt": "2026-11-20T16:26:06.897Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "65056f107a97013de78b53c2",
+      "correctAnswer": "Bogotá",
+      "incorrectAnswers": [
+        "San Jose",
+        "Quito",
+        "Caracas"
+      ],
+      "question": {
+        "text": "What is the capital of Colombia?"
+      },
+      "tags": [
+        "category:geography",
+        "place:capital-cities",
+        "place:colombia",
+        "place:south-america",
+        "place:americas",
+        "place:latin-america",
+        "place:andes"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "This high-altitude city lies on a plateau in the Colombian Andes.",
+      "explanation": "Bogotá sits about 2,640 meters above sea level, making it one of the world's highest capital cities.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Bogota#:~:text=Bogot%C3%A1%2C%20capital%20of%20Colombia"
+        ],
+        "checkedAt": "2026-11-20T16:26:35.205Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "6a9a5f30e0b97b1653496bcd",
+      "correctAnswer": "The Price Is Right",
+      "incorrectAnswers": [
+        "Family Feud",
+        "Wheel of Fortune",
+        "Jeopardy!"
+      ],
+      "question": {
+        "text": "On which American game show did Drew Carey succeed Bob Barker as host in 2007?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:game-shows",
+        "topic:television",
+        "topic:american-tv"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Contestants are asked to 'come on down'.",
+      "explanation": "Drew Carey took over The Price Is Right from Bob Barker, who retired after 35 years as host, in October 2007.",
+      "sources": {
+        "urls": [
+          "https://www.cbs.com/shows/the_price_is_right/cast/612#:~:text=In%20July%202007%2C%20Carey,longtime%20host%20Bob%20Barker"
+        ],
+        "checkedAt": "2026-11-24T19:12:31.969Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "64720c933bbb58c31f411c8c",
+      "correctAnswer": "Carnitas",
+      "incorrectAnswers": [
+        "Tacos",
+        "Burritos",
+        "Enchiladas"
+      ],
+      "question": {
+        "text": "What Mexican dish that means \"little meats\" is made with shredded pork?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "food:mexican-and-latin-american-cuisine",
+        "food:world-cuisine",
+        "food:meat",
+        "place:mexico",
+        "place:north-america",
+        "place:americas",
+        "place:latin-america"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The pork is typically cooked until tender, then browned or crisped at the edges.",
+      "explanation": "Carnitas is closely associated with Michoacán, where pork is often cooked in lard and browned until its edges are crisp.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T20:36:00.606Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "622a1c357cc59eab6f94fcdb",
+      "correctAnswer": "Indo-European",
+      "incorrectAnswers": [
+        "Koreanic",
+        "Afroasiatic",
+        "Sino-Tibetan"
+      ],
+      "question": {
+        "text": "The language 'Italian' belongs to which language family?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "topic:language",
+        "topic:languages-of-the-world"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Italian is a Romance language, in the same branch as French and Spanish.",
+      "explanation": "Indo-European includes the Romance branch, which developed from Latin, as well as Germanic and Slavic branches.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Italian-language#:~:text=Italian%20language%2C%20Romance%20language,whom%20live%20in%20Italy",
+          "https://www.britannica.com/topic/Romance-languages"
+        ],
+        "checkedAt": "2026-11-18T13:26:27.206Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "63b058784799123c67712f39",
+      "correctAnswer": "Moscow Exchange",
+      "incorrectAnswers": [
+        "Wall Street",
+        "Stalinobmen",
+        "Vladivostock"
+      ],
+      "question": {
+        "text": "What is the name of Russia's main stock market?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "topic:business",
+        "topic:economics",
+        "topic:money-and-finance",
+        "place:russia",
+        "place:europe",
+        "place:eastern-europe"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The country's capital city lends its name to this major securities marketplace.",
+      "explanation": "Moscow Exchange was formed through the merger of two Russian trading venues, MICEX and RTS.",
+      "sources": {
+        "urls": [
+          "https://moex.com/s348#:~:text=Today%2C%20Moscow%20Exchange%20is,centre%20for%20Russian%20instruments"
+        ],
+        "checkedAt": "2026-11-19T16:24:44.071Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "623385ea62eaad73716a8c9f",
+      "correctAnswer": "North Africa",
+      "incorrectAnswers": [
+        "Central Asia",
+        "South America",
+        "Northern Europe"
+      ],
+      "question": {
+        "text": "In which part of the world are the Atlas Mountains?"
+      },
+      "tags": [
+        "category:geography",
+        "place:mountains",
+        "place:africa",
+        "place:northern-africa"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "They run through Morocco, Algeria, and Tunisia, near the Mediterranean coast.",
+      "explanation": "The Atlas Mountains are in North Africa and stretch across Morocco, Algeria, and Tunisia. Mount Toubkal in Morocco is their highest peak.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Atlas-Mountains#:~:text=Atlas%20Mountains%2C%20series%20of,countries%20of%20the%20Maghrib"
+        ],
+        "checkedAt": "2026-11-19T08:46:06.841Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "622a1c3a7cc59eab6f951026",
+      "correctAnswer": "Entomology",
+      "incorrectAnswers": [
+        "Botany",
+        "Ornithology",
+        "Herpetology"
+      ],
+      "question": {
+        "text": "What is the scientific study of insects called?"
+      },
+      "tags": [
+        "category:science",
+        "science:biology",
+        "animal:animals",
+        "animal:insects",
+        "topic:ologies-and-phobias"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its Greek-derived name is built from the word for insect.",
+      "explanation": "Insects are the most species-rich animal group, so entomologists study an enormous range of species, from flies to beetles.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/science/entomology#:~:text=entomology%2C%20branch%20of%20zoology,scientific%20study%20of%20insects"
+        ],
+        "checkedAt": "2026-11-18T22:28:26.121Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "6b1259d4ea2a98719673de88",
+      "correctAnswer": "Baltic Sea",
+      "incorrectAnswers": [
+        "Red Sea",
+        "Mediterranean Sea",
+        "Arabian Sea"
+      ],
+      "question": {
+        "text": "Which sea is brackish, with far lower salinity than most seas, because many rivers flow into it and little water enters from the ocean?"
+      },
+      "tags": [
+        "category:geography",
+        "category:science",
+        "place:oceans-and-seas",
+        "science:earth-science"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It lies between Scandinavia and countries such as Poland, Germany, and Finland.",
+      "explanation": "The Baltic Sea connects to the North Sea through the narrow Danish straits.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Baltic-Sea"
+        ],
+        "checkedAt": "2026-12-04T10:09:12.820Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "63a03992c7d86251f9b65c82",
+      "correctAnswer": "Kaa",
+      "incorrectAnswers": [
+        "Baloo",
+        "Shere Khan",
+        "King Louie"
+      ],
+      "question": {
+        "text": "What is the name of the snake in the Disney film The Jungle Book?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "category:society-and-culture",
+        "topic:film",
+        "topic:animated-films",
+        "topic:fictional-characters",
+        "org:disney"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The python uses hypnotic eyes and sings “Trust in Me” to Mowgli.",
+      "explanation": "Kaa is a python who uses the song “Trust in Me” to hypnotize Mowgli.",
+      "sources": {
+        "urls": [
+          "https://waltdisney.org/blog/unusual-suspects-kaa#:~:text=Those%20who%20know%20Kaa,in%20Walt%20Disney%E2%80%99s%20animated"
+        ],
+        "checkedAt": "2026-11-19T16:24:05.085Z"
       }
     }
   ]

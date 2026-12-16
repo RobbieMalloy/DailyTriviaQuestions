@@ -1,95 +1,257 @@
 {
-  "gameDate": "2026-12-15",
+  "gameDate": "2026-12-16",
   "difficulty": "hard",
   "results": [
     {
-      "category": "food_and_drink",
-      "id": "6271641d1ba117625baac948",
-      "correctAnswer": "Soju",
+      "category": "music",
+      "id": "622a1c357cc59eab6f94ff63",
+      "correctAnswer": "The Cardigans",
       "incorrectAnswers": [
-        "Canelazo",
-        "Rakı",
-        "Tuba"
+        "Ace of Base",
+        "Roxette",
+        "The Cranberries"
       ],
       "question": {
-        "text": "Which of these is a popular drink in Korea?"
+        "text": "Which Swedish band released the 1996 album 'First Band on the Moon'?"
       },
       "tags": [
-        "category:food-and-drink",
-        "food:drinks",
-        "food:alcoholic-drinks",
-        "food:spirits",
-        "food:world-cuisine",
-        "food:southeast-asian-cuisine",
-        "place:south-korea",
-        "place:asia",
-        "place:east-asia"
+        "category:music",
+        "music:albums",
+        "music:musicians",
+        "music:indie-and-alternative",
+        "music:pop",
+        "era:1990s",
+        "era:20th-century"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "It is commonly served in small green bottles at Korean meals.",
-      "explanation": "Soju is one of South Korea’s best-known alcoholic drinks, and its alcohol content varies by style and brand.",
+      "hint": "The album includes the band's international hit “Lovefool.”",
+      "explanation": "The Cardigans' “Lovefool” also appeared in the 1996 film Romeo + Juliet.",
       "sources": {
         "urls": [
-          "https://www.cambridge.org/core/books/abs/soju/introduction/B790012B45F757641748C3849B10BEFD#:~:text=Soju%2C%20the%20%E2%80%9Cnational%E2%80%9D%20distilled,world%E2%80%99s%20most%20popular%20drinks"
+          "https://en.wikipedia.org/w/index.php?title=First_Band_on_the_Moon&oldid=1374583351"
         ],
-        "checkedAt": "2026-11-19T14:24:46.161Z"
+        "checkedAt": "2026-11-23T10:15:44.089Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "622a1c357cc59eab6f94fd3b",
+      "correctAnswer": "Socrates",
+      "incorrectAnswers": [
+        "Spinoza",
+        "Ludwig Wittgenstein",
+        "Karl Marx"
+      ],
+      "question": {
+        "text": "Which philosopher famously said 'The unexamined life is not worth living'?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "category:history",
+        "topic:philosophy",
+        "topic:famous-quotes",
+        "person:philosophers"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Plato records this saying in a defense speech delivered at a trial in Athens.",
+      "explanation": "Plato's Apology recounts Socrates making this remark while defending his way of life before an Athenian jury.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/What-did-Socrates-mean-by-saying-that-the-unexamined-life-is-not-worth-living#:~:text=Socrates%20famously%20declared%20that,recorded%20in%20Plato's%20Apology"
+        ],
+        "checkedAt": "2026-11-18T13:26:56.306Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "622a1c367cc59eab6f950366",
+      "correctAnswer": "Charles Guiteau",
+      "incorrectAnswers": [
+        "Charlotte Corday",
+        "John Wilkes Booth",
+        "Gavrilo Princip"
+      ],
+      "question": {
+        "text": "Who shot President James Garfield?"
+      },
+      "tags": [
+        "category:history",
+        "category:society-and-culture",
+        "category:general-knowledge",
+        "person:criminals-and-outlaws",
+        "event:assassinations",
+        "topic:law-and-crime",
+        "topic:american-history",
+        "topic:us-politics",
+        "place:united-states",
+        "place:north-america",
+        "place:americas",
+        "era:19th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The assassin was a disappointed office seeker who believed he deserved a diplomatic post.",
+      "explanation": "Charles Guiteau shot Garfield in 1881. Garfield survived for weeks before dying from infections related to his wounds and treatment.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/Charles-J-Guiteau#:~:text=On%20July%202%2C%201881%2C,died%20on%20September%2019"
+        ],
+        "checkedAt": "2026-11-18T15:45:57.682Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "622a1c3a7cc59eab6f951046",
+      "correctAnswer": "81",
+      "incorrectAnswers": [
+        "14",
+        "12",
+        "26"
+      ],
+      "question": {
+        "text": "What is the atomic number of thallium?"
+      },
+      "tags": [
+        "category:science",
+        "science:chemical-elements",
+        "science:chemistry"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "On the periodic table, it sits between mercury and lead.",
+      "explanation": "Thallium is element 81, symbol Tl, a soft metal in group 13.",
+      "sources": {
+        "urls": [
+          "https://pubchem.ncbi.nlm.nih.gov/element/Thallium#:~:text=Thallium%20is%20a%20chemical,and%20atomic%20number%2081"
+        ],
+        "checkedAt": "2026-11-18T22:28:33.691Z"
       }
     },
     {
       "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94fa67",
-      "correctAnswer": "Christian Bale",
+      "id": "625fd707dc0dd3b72da64d1d",
+      "correctAnswer": "1999",
       "incorrectAnswers": [
-        "John Hawkes",
-        "Jeremy Renner",
-        "Mark Ruffalo"
+        "1996",
+        "2002",
+        "2005"
       ],
       "question": {
-        "text": "Who won the Academy Award for Best Supporting Actor for playing Dicky Eklund in The Fighter?"
+        "text": "The Sixth Sense was released in which year?"
       },
       "tags": [
         "category:film-and-tv",
-        "category:society-and-culture",
-        "event:academy-awards",
-        "topic:awards-and-honours",
         "topic:film",
-        "person:actors"
+        "topic:horror",
+        "era:1990s",
+        "era:20th-century"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The actor who played Batman in Christopher Nolan’s trilogy took this role.",
-      "explanation": "Christian Bale won the Academy Award for Best Supporting Actor for playing Dicky Eklund in The Fighter, at the 83rd Academy Awards held in 2011.",
+      "hint": "It shared its release year with The Matrix and Toy Story 2.",
+      "explanation": "The Sixth Sense opened in 1999 and became famous for its twist ending and the line “I see dead people,” spoken by Haley Joel Osment’s character.",
       "sources": {
         "urls": [
-          "https://web.archive.org/web/20200807020324/https:/www.reuters.com/article/us-oscars-supportactor-idUSTRE71R0OX20110228#:~:text=Welsh%2Dborn%20actor%20Christian%20Bale,champ%20in%20%E2%80%9CThe%20Fighter%E2%80%9D"
+          "https://www.britannica.com/topic/The-Sixth-Sense#:~:text=*The%20Sixth%20Sense*%20is,film%20directed%20by%20M"
         ],
-        "checkedAt": "2026-11-18T09:21:42.375Z"
+        "checkedAt": "2026-11-19T13:13:54.460Z"
       }
     },
     {
-      "category": "food_and_drink",
-      "id": "627164a11ba117625baac96a",
-      "correctAnswer": "Guaro",
+      "category": "geography",
+      "id": "622a1c357cc59eab6f94ff9d",
+      "correctAnswer": "Ottawa",
       "incorrectAnswers": [
-        "Unicum",
-        "Sang Som Rum",
-        "Sangria"
+        "Toronto",
+        "Montreal",
+        "Vancouver"
       ],
       "question": {
-        "text": "Which of these is a popular drink in Costa Rica?"
+        "text": "Which Canadian city takes its name from an Algonquin word meaning \"to trade\"?"
       },
       "tags": [
-        "category:food-and-drink",
         "category:geography",
-        "food:drinks",
-        "food:alcoholic-drinks",
-        "food:spirits",
-        "food:world-cuisine",
+        "category:society-and-culture",
+        "place:cities",
+        "place:capital-cities",
+        "place:canada",
+        "place:north-america",
+        "place:americas",
+        "place:central-canada",
+        "topic:language",
+        "topic:etymology"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Canada's capital stands on the river that shares its name.",
+      "explanation": "Ottawa was named after the Ottawa River; its name comes from an Algonquin word associated with trading.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Ottawa&oldid=1383790914#:~:text=The%20city%20name%20%22Ottawa%22,adawe%2C%20meaning%20%22to%20trade%22"
+        ],
+        "checkedAt": "2026-11-18T14:42:05.394Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "64976c110752843c0d8aadb5",
+      "correctAnswer": "Pelvis",
+      "incorrectAnswers": [
+        "Spine",
+        "Skull",
+        "Rib cage"
+      ],
+      "question": {
+        "text": "What part of your body is the ischium a part of?"
+      },
+      "tags": [
+        "category:science",
+        "science:biology",
+        "science:human-body",
+        "science:skeleton-and-muscles"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It forms the lower, rear part of the hip bone and bears weight when you sit.",
+      "explanation": "The ischium forms the lower, rear portion of each hip bone, and its prominent sitting surface is often called a sit bone.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/science/pelvis#:~:text=Each%20hipbone%20is%20made,the%20pubis%2C%20in%20front"
+        ],
+        "checkedAt": "2026-11-19T22:22:17.084Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "62374015cb85f7ce9e949cda",
+      "correctAnswer": "San Jose",
+      "incorrectAnswers": [
+        "Andorra la Vella",
+        "Port of Spain",
+        "Majuro"
+      ],
+      "question": {
+        "text": "What is the capital city of Costa Rica?"
+      },
+      "tags": [
+        "category:geography",
+        "place:capital-cities",
         "place:costa-rica",
         "place:north-america",
         "place:americas",
@@ -100,58 +262,228 @@
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "This clear sugarcane-based liquor is especially associated with Costa Rica.",
-      "explanation": "Guaro is a sugarcane-based liquor popular in Costa Rica. Unicum is Hungarian, Sang Som is Thai rum, and sangria is a wine punch associated with Spain.",
+      "hint": "Costa Rica's capital is in the Central Valley, a highland basin surrounded by volcanic mountains.",
+      "explanation": "San José is also Costa Rica's largest city and its main political and economic center.",
       "sources": {
         "urls": [
-          "https://ticotimes.net/2021/07/11/giving-guaro-a-second-sip-2#:~:text=People%20have%20been%20making,Costa%20Rica%20in%201850"
+          "https://www.britannica.com/place/San-Jose-Costa-Rica#:~:text=San%20Jos%C3%A9%2C%20capital%20and,city%20of%20Costa%20Rica"
         ],
-        "checkedAt": "2026-11-19T14:24:58.137Z"
+        "checkedAt": "2026-11-19T09:16:39.418Z"
       }
     },
     {
-      "category": "science",
-      "id": "645bc4634638d58091b1b9ce",
-      "correctAnswer": "National Aeronautics and Space Administration",
+      "category": "sport_and_leisure",
+      "id": "622a1c367cc59eab6f950041",
+      "correctAnswer": "Oliver McCall",
       "incorrectAnswers": [
-        "National Astronaut and Shuttle Association",
-        "National Aerospace and Shuttle Administration",
-        "National Aerospace and Space Association"
+        "Mike Tyson",
+        "Frank Bruno",
+        "Alex Brush"
       ],
       "question": {
-        "text": "What does the acronym NASA stand for?"
+        "text": "Who was the first boxer to defeat Lennox Lewis in a professional bout?"
       },
       "tags": [
-        "category:science",
-        "category:general-knowledge",
-        "science:space-exploration",
-        "org:nasa",
-        "topic:abbreviations-and-acronyms"
+        "category:sport-and-leisure",
+        "category:history",
+        "sport:boxing",
+        "sport:combat-sports",
+        "sport:sports",
+        "person:sportspeople",
+        "topic:famous-firsts"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The U.S. agency behind the Apollo moon landings and Mars rover missions.",
-      "explanation": "NASA stands for National Aeronautics and Space Administration. It was established in 1958, succeeding the National Advisory Committee for Aeronautics.",
+      "hint": "His nickname was the Atomic Bull, and he stopped Lewis in the second round.",
+      "explanation": "McCall stopped Lewis in the second round in 1994, winning the WBC heavyweight title.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-18T14:42:34.907Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "64746ac15a4c31088dd9cfdb",
+      "correctAnswer": "Antarctica",
+      "incorrectAnswers": [
+        "Europe",
+        "Asia",
+        "South America"
+      ],
+      "question": {
+        "text": "What continent is the Bellingshausen Sea next to?"
+      },
+      "tags": [
+        "category:geography",
+        "place:antarctica",
+        "place:oceans-and-seas",
+        "place:polar-regions"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "explanation": "Antarctica borders the Bellingshausen Sea, which lies in the Southern Ocean west of the Antarctic Peninsula.",
       "sources": {
         "urls": [
-          "https://nasa.gov/learning-resources/for-kids-and-students/what-is-nasa#:~:text=NASA%20stands%20for%20National%20Aeronautics%20and%20Space%20Administration"
+          "https://science.nasa.gov/earth/earth-observatory/pervasive-ice-retreat-in-west-antarctica-88241#:~:text=Along%20the%20Bellingshausen%20Sea,lost%20to%20the%20sea"
         ],
-        "checkedAt": "2026-11-19T18:23:31.712Z"
+        "checkedAt": "2026-11-19T20:36:15.698Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "622a1c397cc59eab6f950f6c",
+      "correctAnswer": "Arthur Conan Doyle",
+      "incorrectAnswers": [
+        "Agatha Christie",
+        "Oscar Wilde",
+        "George Orwell"
+      ],
+      "question": {
+        "text": "Which author wrote 'A Study in Scarlet'?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "topic:literature",
+        "topic:crime-fiction",
+        "topic:classic-literature",
+        "person:authors",
+        "person:agatha-christie",
+        "work:sherlock-holmes"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The novel introduces Sherlock Holmes, the consulting detective who became one of literature’s most famous characters.",
+      "explanation": "Arthur Conan Doyle introduced Dr. Watson alongside Holmes in this first Sherlock Holmes novel.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/Arthur-Conan-Doyle#:~:text=Arthur%20Conan%20Doyle%2C%20a,in%20Scarlet%20in%201887"
+        ],
+        "checkedAt": "2026-11-18T22:27:40.329Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "62ab32c45202de619af28125",
+      "correctAnswer": "Jaguar",
+      "incorrectAnswers": [
+        "Chevrolet",
+        "Aston Martin",
+        "Ferrari"
+      ],
+      "question": {
+        "text": "The XK120 was a model of car made by which manufacturer?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "category:general-knowledge",
+        "topic:cars-and-motoring",
+        "topic:transport",
+        "topic:business",
+        "org:car-manufacturers",
+        "org:companies",
+        "org:brands"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The British marque is known for its leaping-cat emblem.",
+      "explanation": "Jaguar named the XK120 for its advertised top speed of 120 mph; the car helped establish the company as a maker of high-performance sports cars.",
+      "sources": {
+        "urls": [
+          "https://www.jaguar.com/en-au/jdx/news/2024/march/jaguar-the-beginning/part-2.html#:~:text=The%20XK120%20would%20become,with%20the%20incredible%20F%2DTYPE"
+        ],
+        "checkedAt": "2026-11-19T14:25:28.723Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "625006790d86c8f685d80eea",
+      "correctAnswer": "homemade",
+      "incorrectAnswers": [
+        "Butterflies",
+        "Small thimbles",
+        "Twins"
+      ],
+      "question": {
+        "text": "The pasta casarecce has what meaning in Italian?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "category:society-and-culture",
+        "food:pasta",
+        "topic:italian-language",
+        "topic:language"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its name shares a root with the Italian word for “house.”",
+      "explanation": "Casarecce comes from casereccio, meaning homemade. The short, twisted pasta has a groove that helps catch sauce.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Casarecce&oldid=1312453629#:~:text=Casarecce%20(from%20Italian%20casereccio%2C,themselves%20like%20a%20scroll"
+        ],
+        "checkedAt": "2026-11-19T11:51:29.584Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "622a1c367cc59eab6f9503d2",
+      "correctAnswer": "Danegeld",
+      "incorrectAnswers": [
+        "Scutage",
+        "Tithe",
+        "Poll tax"
+      ],
+      "question": {
+        "text": "What was the tax raised to pay off Viking raiders in Anglo-Saxon England called?"
+      },
+      "tags": [
+        "category:history",
+        "category:society-and-culture",
+        "place:england",
+        "place:united-kingdom",
+        "place:europe",
+        "place:british-isles",
+        "era:anglo-saxon-england",
+        "era:middle-ages",
+        "era:viking-age",
+        "topic:british-history",
+        "topic:military",
+        "topic:economics"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Anglo-Saxon king Æthelred the Unready is closely associated with paying this tribute.",
+      "explanation": "Danegeld was tribute paid to Viking raiders; its name combines an Old English word for payment with a term for the Danes.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Danegeld#:~:text=Danegeld%2C%20a%20tax%20levied,of%20Ethelred%20II%20(978%E2%80%931016)"
+        ],
+        "checkedAt": "2026-11-18T16:58:16.348Z"
       }
     },
     {
       "category": "film_and_tv",
-      "id": "622a1c377cc59eab6f950694",
-      "correctAnswer": "Keira Knightley",
+      "id": "622a1c377cc59eab6f9506c5",
+      "correctAnswer": "Reese Witherspoon",
       "incorrectAnswers": [
-        "Laura Linney",
-        "Sarah Paulson",
-        "Melissa Leo"
+        "Kristin Scott Thomas",
+        "Naomi Watts",
+        "Penélope Cruz"
       ],
       "question": {
-        "text": "Which actress has starred in films including Atonement and Love Actually?"
+        "text": "Which actress has appeared in both Little Nicky and Walk the Line?"
       },
       "tags": [
         "category:film-and-tv",
@@ -162,261 +494,60 @@
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "She played Elizabeth Bennet in the 2005 film adaptation of Pride and Prejudice.",
-      "explanation": "Keira Knightley also portrayed Elizabeth Swann in the Pirates of the Caribbean film series.",
+      "hint": "She won an Oscar for playing country singer June Carter Cash.",
+      "explanation": "Reese Witherspoon won the Academy Award for Best Actress for portraying June Carter Cash in Walk the Line.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Reese_Witherspoon&oldid=1385298150"
+        ],
+        "checkedAt": "2026-11-18T17:00:09.657Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "6462628cab138b829b81ea36",
+      "correctAnswer": "A loss leader",
+      "incorrectAnswers": [
+        "A bait",
+        "A customer trap",
+        "A clearance item"
+      ],
+      "question": {
+        "text": "What term is used to describe an item that's sold at retail for less than it cost wholesale as a way to lure customers?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "topic:business",
+        "topic:economics",
+        "topic:words"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Retailers may price a staple unusually low, hoping shoppers also buy higher-margin goods.",
+      "explanation": "A loss leader is priced below the retailer’s cost to attract customers, who may then purchase other, more profitable items.",
       "sources": {
         "urls": [],
-        "checkedAt": "2026-11-18T17:00:05.146Z"
+        "checkedAt": "2026-11-19T20:34:49.788Z"
       }
     },
     {
-      "category": "music",
-      "id": "622a1c357cc59eab6f94fe64",
-      "correctAnswer": "Britney Spears",
+      "category": "geography",
+      "id": "622a1c387cc59eab6f950916",
+      "correctAnswer": "Botswana",
       "incorrectAnswers": [
-        "Christina Aguilera",
-        "Jessica Simpson",
-        "Mandy Moore"
+        "Malawi",
+        "Eswatini",
+        "Lesotho"
       ],
       "question": {
-        "text": "Which American singer, songwriter, dancer and actress released the studio album 'Femme Fatale'?"
+        "text": "Which of these countries borders Zimbabwe?"
       },
       "tags": [
-        "category:music",
-        "music:albums",
-        "music:pop",
-        "music:musicians"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Her debut single began with the phrase “...Baby One More Time.”",
-      "explanation": "Britney Spears released Femme Fatale in 2011, her seventh studio album.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Femme_Fatale_%28Britney_Spears_album%29&oldid=1386409085#:~:text=Femme%20Fatale%20is%20the,American%20singer%20Britney%20Spears"
-        ],
-        "checkedAt": "2026-11-18T14:41:12.810Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "639c9dbc929b90846f2fc9ab",
-      "correctAnswer": "Medina",
-      "incorrectAnswers": [
-        "Mecca",
-        "Jerusalem",
-        "Baghdad"
-      ],
-      "question": {
-        "text": "What is the name of the Islamic holy city where the prophet Muhammad was buried?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "topic:islam",
-        "topic:religion",
-        "place:cities",
-        "place:saudi-arabia",
-        "place:asia",
-        "place:middle-east",
-        "place:gulf-states"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Before becoming known by its present name, the city was called Yathrib.",
-      "explanation": "Medina is also known as the Prophet’s City. The Hijra from Mecca to Medina marks the starting point of the Islamic calendar.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Medina-Saudi-Arabia#:~:text=Medina%20is%20celebrated%20as,his%20body%20is%20entombed"
-        ],
-        "checkedAt": "2026-11-19T16:23:46.644Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c3b7cc59eab6f9513c2",
-      "correctAnswer": "The Neverending Story",
-      "incorrectAnswers": [
-        "Mio, My Son",
-        "The Adventures of Tom Sawyer",
-        "The Alchemist"
-      ],
-      "question": {
-        "text": "In which book does the character 'Bastian Balthazar Bux' appear?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:literature",
-        "topic:modern-fiction",
-        "topic:childrens-books",
-        "topic:fantasy",
-        "topic:fictional-characters"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Michael Ende wrote this fantasy novel about a boy drawn into a magical book.",
-      "explanation": "The Neverending Story draws Bastian into the world of the book he is reading.",
-      "sources": {
-        "urls": [
-          "https://encyclopedia.com/children/academic-and-educational-journals/neverending-story#:~:text=A%20fairy%20tale%20in,create%20a%20secure%20self%2Didentity"
-        ],
-        "checkedAt": "2026-11-19T00:31:16.979Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c367cc59eab6f9503b3",
-      "correctAnswer": "John Reginald Christie",
-      "incorrectAnswers": [
-        "John Wayne Gacy",
-        "Ted Bundy",
-        "Ed Gein"
-      ],
-      "question": {
-        "text": "Which notorious murderer, hanged in July 1953, had his story told in the film \"Ten Rillington Place\"?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "category:history",
-        "category:society-and-culture",
-        "topic:film",
-        "topic:law-and-crime",
-        "person:criminals-and-outlaws",
-        "era:1950s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Richard Attenborough portrayed the killer in the film adaptation.",
-      "explanation": "John Reginald Christie was a British serial killer whose crimes at 10 Rillington Place led to the wrongful execution of Timothy Evans.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=10_Rillington_Place&oldid=1380103791#:~:text=The%20film%20dramatises%20the,his%20neighbour%20Timothy%20Evans"
-        ],
-        "checkedAt": "2026-11-18T15:46:15.219Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "63b0587a4799123c67712f3c",
-      "correctAnswer": "Golden Eagle",
-      "incorrectAnswers": [
-        "Red-tailed Hawk",
-        "Barn Owl",
-        "Horned Owl"
-      ],
-      "question": {
-        "text": "What is the national bird of Mexico?"
-      },
-      "tags": [
-        "category:society-and-culture",
         "category:geography",
-        "category:science",
-        "topic:national-symbols",
-        "place:mexico",
-        "place:north-america",
-        "place:americas",
-        "place:latin-america",
-        "animal:animals",
-        "animal:birds",
-        "animal:birds-of-prey"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Mexico's flag shows the bird perched on a cactus with a snake in its beak.",
-      "explanation": "The Golden Eagle appears on Mexico's coat of arms, inspired by the legend that guided the Mexica to found Tenochtitlan.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Coat_of_arms_of_Mexico&oldid=1363496173#:~:text=The%20golden%20eagle%20is,official%20bird%20of%20Mexico"
-        ],
-        "checkedAt": "2026-11-19T16:24:45.113Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "6477bb12550bc819ad646b65",
-      "correctAnswer": "Antimatter",
-      "incorrectAnswers": [
-        "Dark matter",
-        "Fluid matter",
-        "Matter waves"
-      ],
-      "question": {
-        "text": "What type of matter is a positron?"
-      },
-      "tags": [
-        "category:science",
-        "science:physics",
-        "science:atoms-and-particles"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It is the electron’s counterpart, with the same mass but the opposite electric charge.",
-      "explanation": "Antimatter consists of antiparticles, and a positron is the electron’s antiparticle; when they meet, they can annihilate and produce photons.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/science/antimatter#:~:text=Examples%20of%20antimatter%20particles,positrons%2C%20antiprotons%2C%20and%20antineutrons"
-        ],
-        "checkedAt": "2026-11-19T20:37:09.764Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c3a7cc59eab6f951375",
-      "correctAnswer": "Jerusalem Delivered",
-      "incorrectAnswers": [
-        "Inferno",
-        "Metamorphoses",
-        "Pan Tadeusz"
-      ],
-      "question": {
-        "text": "In which book does 'Godfrey of Bouillon' appear?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:literature",
-        "topic:poetry"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Torquato Tasso’s epic poem follows Christian knights during the First Crusade.",
-      "explanation": "Godfrey of Bouillon was the historical leader of the First Crusade, and Tasso portrays him leading the Christian army in the poem.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Jerusalem_Delivered&oldid=1383797691#:~:text=is%20an%20epic%20poem,order%20to%20take%20Jerusalem"
-        ],
-        "checkedAt": "2026-11-19T00:31:06.449Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "6357fd0f68bd5000211e7178",
-      "correctAnswer": "Portuguese",
-      "incorrectAnswers": [
-        "Swahili",
-        "Cantonese",
-        "Telugu"
-      ],
-      "question": {
-        "text": "Which of these languages would you find spoken in Mozambique?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:geography",
-        "topic:languages-of-the-world",
+        "topic:borders",
+        "place:zimbabwe",
         "place:africa",
         "place:southern-africa",
         "place:sub-saharan-africa"
@@ -425,422 +556,321 @@
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Mozambique's colonial history links its official language to the Iberian nation west of Spain.",
-      "explanation": "Portuguese is Mozambique’s official language, though many local languages are also spoken there.",
+      "hint": "Zimbabwe's western neighbor has Gaborone as its capital.",
+      "explanation": "Botswana is home to much of the Okavango Delta, a vast inland wetland known for its wildlife.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/place/Mozambique#:~:text=In%20Mozambique%2C%20Portuguese%20is,as%20their%20primary%20language"
+          "https://www.britannica.com/place/Zimbabwe"
         ],
-        "checkedAt": "2026-11-19T14:25:50.571Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "6233863f62eaad73716a8cc0",
-      "correctAnswer": "Antarctica",
-      "incorrectAnswers": [
-        "The United Kingdom",
-        "The United States of America",
-        "Australia"
-      ],
-      "question": {
-        "text": "Where is Queen Maud Land located?"
-      },
-      "tags": [
-        "category:geography",
-        "place:antarctica",
-        "place:polar-regions"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It is part of the continent centered on the South Pole.",
-      "explanation": "Queen Maud Land is named for Norway's Queen Maud, and Norway maintains a territorial claim to this region of Antarctica.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Queen-Maud-Land#:~:text=Queen%20Maud%20Land%20%2C,to%20Enderby%20Land%20(east)"
-        ],
-        "checkedAt": "2026-11-19T08:46:11.867Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "622a1c357cc59eab6f94ffbb",
-      "correctAnswer": "Warsaw",
-      "incorrectAnswers": [
-        "Krakow",
-        "Poznan",
-        "Lodz"
-      ],
-      "question": {
-        "text": "What is the capital of Poland?"
-      },
-      "tags": [
-        "category:geography",
-        "place:capital-cities",
-        "place:poland",
-        "place:europe",
-        "place:central-europe"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The Vistula River flows through Poland's capital.",
-      "explanation": "Warsaw’s historic center was largely rebuilt after its destruction during World War II and is now a UNESCO World Heritage Site.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Warsaw&oldid=1386394836#:~:text=Warsaw%2C%20officially%20the%20Capital,populous%20city%20of%20Poland"
-        ],
-        "checkedAt": "2026-11-18T14:42:08.452Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "6aaa31ef91be767fb7e94282",
-      "correctAnswer": "The Great Sphinx",
-      "incorrectAnswers": [
-        "Colossus of Rhodes",
-        "Statue of Zeus at Olympia",
-        "Colossi of Memnon"
-      ],
-      "question": {
-        "text": "Which colossal statue is believed to depict the pharaoh Khafre?"
-      },
-      "tags": [
-        "category:history",
-        "category:science",
-        "place:ancient-sites",
-        "place:landmarks",
-        "science:archaeology",
-        "era:ancient-egypt",
-        "era:ancient-world"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its lion's body and human head stand near the pyramids at Giza.",
-      "explanation": "The Great Sphinx was carved from the limestone bedrock at Giza, though the identity of its face remains debated.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Great-Sphinx#:~:text=Great%20Sphinx%20of%20Giza%2C,and%20depicts%20his%20face"
-        ],
-        "checkedAt": "2026-11-24T19:13:03.203Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "622a1c3f7cc59eab6f952381",
-      "correctAnswer": "Aspirin",
-      "incorrectAnswers": [
-        "Lemon Juice",
-        "Stomach Bile",
-        "Wine"
-      ],
-      "question": {
-        "text": "Acetylsalicylic acid is more commonly known as what?"
-      },
-      "tags": [
-        "category:science",
-        "science:drugs-and-medicines",
-        "science:medicine"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This widely used medicine can ease pain, lower fever, and reduce inflammation.",
-      "explanation": "Aspirin can reduce pain, fever, and inflammation; in low doses, it also inhibits platelets from clumping together.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/science/aspirin#:~:text=Aspirin%20is%20also%20known%20as%20acetylsalicylic%20acid"
-        ],
-        "checkedAt": "2026-11-19T08:10:59.150Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "6abca98eb2c606ec4b447a15",
-      "correctAnswer": "World Meteorological Organization",
-      "incorrectAnswers": [
-        "World Health Organization",
-        "International Maritime Organization",
-        "UN Environment Programme"
-      ],
-      "question": {
-        "text": "Which organization maintains the rotating lists of names given to hurricanes?"
-      },
-      "tags": [
-        "category:general-knowledge",
-        "category:science",
-        "org:international-organisations",
-        "science:weather-and-climate"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This UN body coordinates national weather services and climate observations.",
-      "explanation": "The World Meteorological Organization coordinates regional committees that maintain tropical-cyclone name lists; names of especially destructive storms can be retired.",
-      "sources": {
-        "urls": [
-          "https://community.wmo.int/site/knowledge-hub/programmes-and-initiatives/tropical-cyclone-programme-tcp/tropical-cyclone-naming#:~:text=WMO%20maintains%20rotating%20lists,each%20Tropical%20Cyclone%20basin"
-        ],
-        "checkedAt": "2026-11-24T21:46:45.415Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "645cb162602ff42ca52fb43a",
-      "correctAnswer": "Ghost in the Machine",
-      "incorrectAnswers": [
-        "Synchronicity",
-        "Reggatta de Blanc",
-        "Outlandos d'Amour"
-      ],
-      "question": {
-        "text": "What is the name of the 1981 album by The Police that was named after a 1967 book by Arthur Koestler?"
-      },
-      "tags": [
-        "category:music",
-        "music:albums",
-        "music:musicians",
-        "music:rock",
-        "music:punk-and-new-wave",
-        "era:1980s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The book's title evokes a mind-body puzzle often linked to Descartes.",
-      "explanation": "Ghost in the Machine takes its title from Arthur Koestler’s book, which in turn echoes philosopher Gilbert Ryle’s critique of mind-body dualism.",
-      "sources": {
-        "urls": [
-          "https://rollingstone.com/music/features/the-police-are-back-19811126#:~:text=Ghost%20in%20the%20Machine,book%20by%20Arthur%20Koestler"
-        ],
-        "checkedAt": "2026-11-19T18:24:38.316Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94f91b",
-      "correctAnswer": "Bringing Up Baby",
-      "incorrectAnswers": [
-        "The Crying Game",
-        "To Kill a Mockingbird",
-        "The Night of the Hunter"
-      ],
-      "question": {
-        "text": "Which film contains the character 'Susan Vance'?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:fictional-characters",
-        "topic:comedy"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This screwball comedy stars Katharine Hepburn and Cary Grant, and features a tame leopard.",
-      "explanation": "Bringing Up Baby is a 1938 screwball comedy in which Susan Vance draws paleontologist David Huxley into a series of chaotic mishaps.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Bringing_Up_Baby&oldid=1378976266#:~:text=The%20day%20before%20his,on%20a%20golf%20course"
-        ],
-        "checkedAt": "2026-11-18T08:39:48.426Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "65056f497a97013de78b5412",
-      "correctAnswer": "Dwight D. Eisenhower",
-      "incorrectAnswers": [
-        "Bernard Montgomery",
-        "Erwin Rommel",
-        "Arthur Tedder"
-      ],
-      "question": {
-        "text": "Who was appointed Supreme Allied Commander during the invasion of the Normandy in 1944?"
-      },
-      "tags": [
-        "category:history",
-        "event:world-war-ii",
-        "event:battles",
-        "topic:military",
-        "era:1940s",
-        "era:20th-century",
-        "place:france",
-        "place:europe",
-        "place:western-europe"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He later became the 34th president of the United States.",
-      "explanation": "Dwight D. Eisenhower coordinated Allied forces from several nations; after the war, he was elected U.S. president.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/event/Normandy-Invasion"
-        ],
-        "checkedAt": "2026-11-20T16:27:00.525Z"
+        "checkedAt": "2026-11-18T17:00:56.044Z"
       }
     },
     {
       "category": "arts_and_literature",
-      "id": "64720648222d3df382f0c86b",
-      "correctAnswer": "War and Peace",
+      "id": "622a1c347cc59eab6f94fa3e",
+      "correctAnswer": "post-impressionism",
       "incorrectAnswers": [
-        "Anna Karenina",
-        "The Brothers Karamazov",
-        "Crime and Punishment"
+        "Mannerism",
+        "Italian Renaissance",
+        "Dutch Golden Age"
       ],
       "question": {
-        "text": "Which novel by Leo Tolstoy was published in separate parts from 1865 to 1869?"
+        "text": "The painting \"Portrait de L’artiste Sans Barbe\" by Vincent van Gogh is a part of which art movement?"
       },
       "tags": [
         "category:arts-and-literature",
-        "person:authors",
-        "person:leo-tolstoy",
-        "era:19th-century",
-        "topic:literature",
-        "topic:classic-literature",
-        "topic:russian-literature"
+        "topic:art",
+        "topic:painting",
+        "topic:art-movements",
+        "topic:impressionism",
+        "topic:modern-art",
+        "person:vincent-van-gogh"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Tolstoy's sprawling historical epic follows Russian families during Napoleon's invasion of Russia.",
-      "explanation": "War and Peace blends fictional characters with historical figures, including Napoleon and Tsar Alexander I, amid the campaigns against France.",
+      "hint": "Van Gogh, Gauguin, and Cézanne are all closely associated with this late-19th-century movement.",
+      "explanation": "Post-Impressionism covers varied approaches that moved beyond the effects of light and color emphasized by Impressionist painters. Van Gogh is one of its best-known artists.",
       "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/War-and-Peace#:~:text=War%20and%20Peace%2C%20historical,i%20mir%20in%201865%E2%80%9369"
-        ],
-        "checkedAt": "2026-11-19T20:35:54.994Z"
+        "urls": [],
+        "checkedAt": "2026-11-18T09:21:31.658Z"
       }
     },
     {
-      "category": "science",
-      "id": "622a1c3a7cc59eab6f9510ab",
-      "correctAnswer": "Eyes",
+      "category": "film_and_tv",
+      "id": "622a1c347cc59eab6f94fac6",
+      "correctAnswer": "Daniel Day-Lewis",
       "incorrectAnswers": [
-        "Lips",
-        "Heart",
-        "Brain"
+        "Bradley Cooper",
+        "Hugh Jackman",
+        "Joaquin Phoenix"
       ],
       "question": {
-        "text": "On what part of the body is an 'LTK procedure' performed?"
+        "text": "Who won the 2012 Academy Award for Best Leading Actor for playing the role of Abraham Lincoln in Lincoln?"
       },
       "tags": [
-        "category:science",
-        "science:medicine",
-        "science:human-body",
-        "science:senses"
+        "category:film-and-tv",
+        "event:academy-awards",
+        "topic:awards-and-honours",
+        "topic:film",
+        "person:actors",
+        "era:2010s",
+        "era:21st-century"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The procedure uses laser-generated heat to reshape the cornea.",
-      "explanation": "Eyes are treated with laser thermokeratoplasty, which uses heat to alter the cornea's shape and correct certain vision problems.",
+      "hint": "He became the first man to win three Academy Awards for Best Actor.",
+      "explanation": "Daniel Day-Lewis's earlier Best Actor wins were for My Left Foot and There Will Be Blood.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T22:28:58.103Z"
+        "urls": [
+          "https://www.oscars.org/oscars/ceremonies/2013#:~:text=Actor%20in%20a%20Leading,Winner%20Daniel%20Day%2DLewis%20Lincoln"
+        ],
+        "checkedAt": "2026-11-18T10:16:24.590Z"
       }
     },
     {
       "category": "music",
-      "id": "622a1c387cc59eab6f950bcd",
-      "correctAnswer": "R.E.M.",
+      "id": "64a728e5a94f308c21c3c54d",
+      "correctAnswer": "Led Zeppelin",
       "incorrectAnswers": [
-        "Counting Crows",
-        "Gin Blossoms",
-        "Hootie & the Blowfish"
+        "The Beatles",
+        "The Rolling Stones",
+        "Pink Floyd"
       ],
       "question": {
-        "text": "Which American alternative rock band released the studio album 'New Adventures in Hi-Fi'?"
+        "text": "Which rock band's fourth album had no title or name on the cover, but sold millions of copies?"
       },
       "tags": [
         "category:music",
-        "music:musicians",
-        "music:indie-and-alternative",
+        "music:led-zeppelin",
+        "music:rock",
         "music:albums"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The Georgia band behind “Losing My Religion” also released this album.",
-      "explanation": "R.E.M. recorded much of the album on the road during its 1995 Monster tour, giving it a travelogue-like feel.",
+      "hint": "Its singer was Robert Plant, and its guitarist was Jimmy Page.",
+      "explanation": "The untitled album is commonly called Led Zeppelin IV and includes “Stairway to Heaven.”",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=New_Adventures_in_Hi-Fi&oldid=1378551976#:~:text=New%20Adventures%20in%20Hi%2DFi,alternative%20rock%20band%20R.E.M"
+          "https://www.britannica.com/biography/Robert-Plant"
         ],
-        "checkedAt": "2026-11-18T18:09:12.706Z"
+        "checkedAt": "2026-11-20T14:35:02.348Z"
       }
     },
     {
-      "category": "history",
-      "id": "64974e400752843c0d8aada7",
-      "correctAnswer": "Bonn",
+      "category": "society_and_culture",
+      "id": "622a1c357cc59eab6f94fd08",
+      "correctAnswer": "Søren Kierkegaard",
       "incorrectAnswers": [
-        "Munich",
-        "Berlin",
-        "Frankfurt"
+        "Ludwig Wittgenstein",
+        "Epictetus",
+        "Bertrand Russell"
       ],
       "question": {
-        "text": "Which German city served as the capital of West Germany from 1949 until reunification in 1990?"
+        "text": "Which philosopher famously said 'The function of prayer is not to influence God, but rather to change the nature of the one who prays'?"
       },
       "tags": [
+        "category:society-and-culture",
         "category:history",
-        "category:geography",
-        "place:cities",
-        "place:capital-cities",
-        "place:germany",
-        "place:europe",
-        "place:central-europe",
-        "place:western-europe",
-        "era:20th-century",
-        "event:cold-war",
-        "topic:politics"
+        "topic:philosophy",
+        "person:philosophers",
+        "topic:famous-quotes",
+        "topic:religion",
+        "era:19th-century"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The Rhine-side city was also the birthplace of Ludwig van Beethoven.",
-      "explanation": "Bonn was chosen as West Germany’s provisional capital. After reunification, parliament voted to move the seat of government to Berlin, a transfer completed in 1999.",
+      "hint": "This Danish thinker is often regarded as a forerunner of existentialism.",
+      "explanation": "Søren Kierkegaard’s writings explored faith and inwardness, themes reflected in the idea that prayer transforms the person who prays.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-18T13:26:39.536Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "622a1c397cc59eab6f950df2",
+      "correctAnswer": "Gaston Leroux",
+      "incorrectAnswers": [
+        "Victor Hugo",
+        "Alphonse Daudet",
+        "François-René de Chateaubriand"
+      ],
+      "question": {
+        "text": "Which author wrote 'The Phantom of the Opera'?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "person:authors",
+        "topic:literature",
+        "topic:classic-literature",
+        "topic:french-literature",
+        "topic:crime-fiction",
+        "topic:horror"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The French journalist behind this novel also wrote The Mystery of the Yellow Room.",
+      "explanation": "Gaston Leroux was a French journalist as well as a novelist. He first published The Phantom of the Opera as a newspaper serial.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/place/Bonn#:~:text=From%201949%20to%201990%2C,capital%20of%20West%20Germany"
+          "https://www.britannica.com/biography/Gaston-Leroux#:~:text=Gaston%20Leroux%20(born%20May,film%20and%20stage%20renditions"
         ],
-        "checkedAt": "2026-11-19T22:22:15.820Z"
+        "checkedAt": "2026-11-18T18:10:48.143Z"
       }
     },
     {
       "category": "music",
-      "id": "62506407e12f6dec240bdf94",
-      "correctAnswer": "Buster Poindexter",
+      "id": "622a1c397cc59eab6f950cb8",
+      "correctAnswer": "Pink Floyd",
       "incorrectAnswers": [
-        "Bow Wow Wow",
-        "Crash Test Dummies",
-        "Andrea True Connection"
+        "Wings",
+        "Rudimental",
+        "The Alan Parsons Project"
       ],
       "question": {
-        "text": "'Hot, Hot, Hot' was a one hit wonder in 1987 by which artist?"
+        "text": "Which English rock band released the album 'The Piper at the Gates of Dawn'?"
       },
       "tags": [
         "category:music",
-        "music:charts",
-        "music:one-hit-wonders",
+        "music:pink-floyd",
+        "music:rock",
+        "music:albums"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its early lineup included guitarist and singer Syd Barrett.",
+      "explanation": "Pink Floyd took the album title from a chapter in Kenneth Grahame's The Wind in the Willows.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=The_Piper_at_the_Gates_of_Dawn&oldid=1384882080#:~:text=The%20Piper%20at%20the,rock%20band%20Pink%20Floyd"
+        ],
+        "checkedAt": "2026-11-18T18:10:04.438Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c377cc59eab6f950787",
+      "correctAnswer": "Alec Baldwin",
+      "incorrectAnswers": [
+        "Donald Sutherland",
+        "Gary Oldman",
+        "Sean Connery"
+      ],
+      "question": {
+        "text": "Which actor has featured in roles including 30 Rock and The Departed?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "category:society-and-culture",
+        "person:actors",
+        "topic:film",
+        "topic:television",
+        "topic:sitcoms"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "On 30 Rock, he played the network executive Jack Donaghy.",
+      "explanation": "Alec Baldwin played network executive Jack Donaghy on 30 Rock and Captain Ellerby in The Departed.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Alec_Baldwin&oldid=1384229614"
+        ],
+        "checkedAt": "2026-11-18T17:00:26.524Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c397cc59eab6f950c2e",
+      "correctAnswer": "ABBA",
+      "incorrectAnswers": [
+        "In Flames",
+        "HammerFall",
+        "Katatonia"
+      ],
+      "question": {
+        "text": "Which Swedish pop group released the album 'Ring Ring'?"
+      },
+      "tags": [
+        "category:music",
+        "music:abba",
         "music:pop",
+        "music:albums"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The group later won Eurovision with the song “Waterloo.”",
+      "explanation": "ABBA released Ring Ring in 1973, the year before its Eurovision win with “Waterloo.”",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Ring_Ring_%28album%29&oldid=1379606248#:~:text=Ring%20Ring%20is%20the,Benny%2C%20Agnetha%20%26%20Frida"
+        ],
+        "checkedAt": "2026-11-18T18:09:35.852Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "623384a862eaad73716a8c21",
+      "correctAnswer": "Spain",
+      "incorrectAnswers": [
+        "Italy",
+        "Greece",
+        "Slovenia"
+      ],
+      "question": {
+        "text": "In which country is the Southernmost point of continental Europe?"
+      },
+      "tags": [
+        "category:geography",
+        "place:spain",
+        "place:europe",
+        "place:iberia",
+        "place:southern-europe"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It sits on the Iberian Peninsula, close to the Strait of Gibraltar.",
+      "explanation": "The point is Punta de Tarifa in Andalusia, on the Strait of Gibraltar.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Punta_de_Tarifa&oldid=1378715704"
+        ],
+        "checkedAt": "2026-11-19T08:11:12.352Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "625fd6a8dc0dd3b72da64d01",
+      "correctAnswer": "1981",
+      "incorrectAnswers": [
+        "1976",
+        "1986",
+        "1991"
+      ],
+      "question": {
+        "text": "In which year was Raiders of the Lost Ark released?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "work:indiana-jones",
         "era:1980s",
         "era:20th-century"
       ],
@@ -848,145 +878,110 @@
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The performer was an alter ego of New York Dolls frontman David Johansen.",
-      "explanation": "Buster Poindexter's hit was a cover of “Hot Hot Hot,” a soca song originally recorded by Arrow.",
+      "hint": "The film arrived the same year MTV began broadcasting.",
+      "explanation": "Raiders of the Lost Ark was released in 1981 and launched the adventure-film series starring Harrison Ford as Indiana Jones.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Hot_Hot_Hot&oldid=1373616382"
+          "https://britannica.com/topic/Raiders-of-the-Lost-Ark#:~:text=Raiders%20of%20the%20Lost,the%20Indiana%20Jones%20series"
         ],
-        "checkedAt": "2026-11-19T11:51:48.129Z"
+        "checkedAt": "2026-11-19T13:13:46.136Z"
       }
     },
     {
-      "category": "sport_and_leisure",
-      "id": "6b0fb741ea2a98719673dd66",
-      "correctAnswer": "Sergey Bubka",
+      "category": "arts_and_literature",
+      "id": "622a1c397cc59eab6f950f03",
+      "correctAnswer": "Émile Zola",
       "incorrectAnswers": [
-        "Renaud Lavillenie",
-        "Yelena Isinbayeva",
-        "Armand Duplantis"
+        "Alphonse Daudet",
+        "Anatole France",
+        "Charles Dickens"
       ],
       "question": {
-        "text": "Which Ukrainian pole vaulter was the first to clear six meters?"
+        "text": "Which author wrote 'J’accuse…!'?"
       },
       "tags": [
-        "category:sport-and-leisure",
-        "sport:athletics",
-        "sport:sports",
-        "sport:sports-trophies-and-records",
-        "person:sportspeople",
-        "topic:famous-firsts"
+        "category:arts-and-literature",
+        "topic:literature",
+        "person:authors",
+        "topic:french-literature"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "He was often called the “Tsar of the Pole” during his dominant career.",
-      "explanation": "Bubka broke the men's pole vault world record 35 times across indoor and outdoor competition.",
+      "hint": "The same French novelist wrote Germinal, a novel about coal miners.",
+      "explanation": "Émile Zola published the open letter in the newspaper L’Aurore in 1898, challenging the conviction of Jewish army officer Alfred Dreyfus.",
       "sources": {
         "urls": [
-          "https://worldathletics.org/news/feature/sergey-bubka-first-six-metre-pole-vault"
+          "https://jean-max-guieu.facultysite.georgetown.edu/other-interests/english-translation-of-emile-zolas-jaccuse"
         ],
-        "checkedAt": "2026-12-02T10:09:46.946Z"
+        "checkedAt": "2026-11-18T22:27:14.199Z"
       }
     },
     {
       "category": "music",
-      "id": "622a1c397cc59eab6f950c55",
-      "correctAnswer": "Iron Maiden",
+      "id": "622a1c3c7cc59eab6f9517d5",
+      "correctAnswer": "Thomas Dolby",
       "incorrectAnswers": [
-        "Judas Priest",
-        "Motörhead",
-        "Saxon"
+        "Solomon Sony",
+        "Edward Bose",
+        "Paul Imax"
       ],
       "question": {
-        "text": "Which English heavy metal band released the song 'Hallowed Be Thy Name'?"
+        "text": "Which eighties musician was sued by a music related company for using their name as part of his pseudonym?"
       },
       "tags": [
         "category:music",
+        "category:society-and-culture",
+        "era:1980s",
+        "era:20th-century",
         "music:musicians",
-        "music:heavy-metal"
+        "music:punk-and-new-wave",
+        "topic:pseudonyms",
+        "topic:law-and-crime",
+        "topic:business"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The song closes the band's landmark album The Number of the Beast.",
-      "explanation": "Iron Maiden's song closes its 1982 album The Number of the Beast and became a longtime concert favorite.",
+      "hint": "His best-known hit features the refrain “She Blinded Me with Science.”",
+      "explanation": "Thomas Dolby took his stage surname from Dolby Laboratories’ noise-reduction technology. The company objected to the name, leading to a legal dispute.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Hallowed_Be_Thy_Name_%28song%29&oldid=1371155624#:~:text=%22Hallowed%20Be%20Thy%20Name%22,Number%20of%20the%20Beast"
+          "https://law.justia.com/cases/federal/district-courts/FSupp/654/815/1689901/"
         ],
-        "checkedAt": "2026-11-18T18:09:45.495Z"
+        "checkedAt": "2026-11-19T00:32:10.196Z"
       }
     },
     {
-      "category": "history",
-      "id": "639ae2c6929b90846f2fc8b4",
-      "correctAnswer": "L'Anse aux Meadows",
+      "category": "arts_and_literature",
+      "id": "622a1c397cc59eab6f950e0d",
+      "correctAnswer": "Yanka Kupala",
       "incorrectAnswers": [
-        "Quebec",
-        "Hedgesville",
-        "Iceland"
+        "Nikolai Gogol",
+        "Vladimir Nabokov",
+        "Henryk Sienkiewicz"
       ],
       "question": {
-        "text": "What was the name of the Viking settlement that was established in Newfoundland, Canada?"
+        "text": "Which author wrote 'Heritage'?"
       },
       "tags": [
-        "category:history",
-        "category:geography",
-        "science:archaeology",
-        "place:ancient-sites",
-        "place:canada",
-        "place:atlantic-canada",
-        "place:north-america",
-        "place:americas",
-        "era:viking-age"
+        "category:arts-and-literature",
+        "person:authors",
+        "person:poets",
+        "topic:literature",
+        "topic:poetry"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "It is a UNESCO World Heritage site where archaeologists found remains of Norse turf buildings.",
-      "explanation": "L'Anse aux Meadows contains remains of Norse-style buildings, evidence of a European presence in North America centuries before Columbus.",
+      "hint": "He is regarded as one of the founders of modern Belarusian literature.",
+      "explanation": "Yanka Kupala was the pen name of Belarusian poet and playwright Ivan Lutsevich.",
       "sources": {
-        "urls": [
-          "https://thecanadianencyclopedia.ca/en/article/lanse-aux-meadows#:~:text=L%E2%80%99Anse%20aux%20Meadows%20is,Newfoundland%E2%80%99s%20Great%20Northern%20Peninsula"
-        ],
-        "checkedAt": "2026-11-19T16:23:18.443Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "622a1c387cc59eab6f9508ae",
-      "correctAnswer": "South Africa",
-      "incorrectAnswers": [
-        "Lesotho",
-        "Eswatini",
-        "Angola"
-      ],
-      "question": {
-        "text": "Which of these countries borders Botswana?"
-      },
-      "tags": [
-        "category:geography",
-        "topic:borders",
-        "place:africa",
-        "place:southern-africa",
-        "place:sub-saharan-africa",
-        "place:south-africa"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The nation containing Johannesburg and Cape Town shares a border with Botswana.",
-      "explanation": "South Africa shares Botswana's southern border. Botswana also borders Namibia, Zimbabwe, and Zambia.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Botswana#:~:text=Botswana%20is%20bounded%20by,the%20southeast%20and%20south"
-        ],
-        "checkedAt": "2026-11-18T17:00:51.601Z"
+        "urls": [],
+        "checkedAt": "2026-11-18T18:10:56.377Z"
       }
     }
   ]
