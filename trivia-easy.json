@@ -1,396 +1,627 @@
 {
-  "gameDate": "2026-12-17",
+  "gameDate": "2026-12-18",
   "difficulty": "easy",
   "results": [
     {
       "category": "geography",
-      "id": "622a1c357cc59eab6f94fe55",
-      "correctAnswer": "South America",
+      "id": "623741f7cb85f7ce9e949d9c",
+      "correctAnswer": "Lisbon",
       "incorrectAnswers": [
-        "Africa",
-        "Europe",
-        "Asia"
+        "Santo Domingo",
+        "Suva",
+        "Oslo"
       ],
       "question": {
-        "text": "In which continent would you find the Amazon River?"
+        "text": "What is the capital city of Portugal?"
       },
       "tags": [
         "category:geography",
-        "place:amazon",
-        "place:south-america"
+        "place:capital-cities",
+        "place:portugal",
+        "place:europe",
+        "place:iberia",
+        "place:southern-europe"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "The river flows through Brazil and drains into the Atlantic Ocean.",
-      "explanation": "South America contains most of the Amazon basin, which spans several countries, including Brazil and Peru.",
+      "hint": "Portugal’s largest city sits near the mouth of the Tagus River on the Atlantic coast.",
+      "explanation": "Lisbon stands on the Tagus estuary and is the westernmost capital city on mainland Europe.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T14:41:10.435Z"
+        "urls": [
+          "https://www.britannica.com/place/Lisbon#:~:text=Lisbon%2C%20the%20capital%20of,estuary%20in%20western%20Portugal"
+        ],
+        "checkedAt": "2026-11-19T09:17:07.317Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "645c9ff442ea81e2554c5f99",
+      "correctAnswer": "Vikings",
+      "incorrectAnswers": [
+        "Celts",
+        "Mongols",
+        "Saxons"
+      ],
+      "question": {
+        "text": "Which of these groups were known as fierce, medieval Scandinavian explorers?"
+      },
+      "tags": [
+        "category:history",
+        "era:viking-age",
+        "era:middle-ages",
+        "topic:exploration",
+        "place:nordic-countries"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Their longships carried Scandinavian raiders and traders across the North Atlantic and into Europe.",
+      "explanation": "Vikings were also traders and settlers, reaching Iceland, Greenland, and parts of North America.",
+      "sources": {
+        "urls": [
+          "https://www.bbc.co.uk/bitesize/articles/zw3qmp3"
+        ],
+        "checkedAt": "2026-11-19T18:24:12.845Z"
       }
     },
     {
       "category": "general_knowledge",
-      "id": "64e6fca90b79e5bedd55c7f7",
-      "correctAnswer": "Infinity",
+      "id": "65056f607a97013de78b5432",
+      "correctAnswer": "Duck",
       "incorrectAnswers": [
-        "Equals sign",
-        "Plus sign",
-        "Minus sign"
+        "Goose",
+        "Swan",
+        "Heron"
       ],
       "question": {
-        "text": "What is the mathematical symbol that looks like an 8 on its side?"
+        "text": "What is a mallard?"
       },
       "tags": [
         "category:general-knowledge",
-        "category:science",
-        "science:mathematics",
-        "topic:symbols-and-signs"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It represents a quantity with no upper or lower bound.",
-      "explanation": "John Wallis introduced the ∞ symbol in a mathematical work published in 1655.",
-      "sources": {
-        "urls": [
-          "https://www.dictionary.com/culture/pop-culture/infinity-symbol#:~:text=The%20infinity%20symbol%2C%20a,with%20respect%20to%20love"
-        ],
-        "checkedAt": "2026-11-27T10:14:20.543Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94f914",
-      "correctAnswer": "The Silence of the Lambs",
-      "incorrectAnswers": [
-        "Casablanca",
-        "A Nightmare on Elm Street",
-        "Taxi Driver"
-      ],
-      "question": {
-        "text": "Which film contains the character 'Hannibal Lecter'?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:fictional-characters",
-        "topic:crime-fiction"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "An FBI trainee consults this imprisoned psychiatrist while hunting a serial killer.",
-      "explanation": "Anthony Hopkins won the Academy Award for Best Actor for playing Hannibal Lecter, despite appearing on screen for only about 16 minutes.",
-      "sources": {
-        "urls": [
-          "https://britannica.com/topic/The-Silence-of-the-Lambs#:~:text=In%20*The%20Silence%20of,insight%20on%20current%20cases"
-        ],
-        "checkedAt": "2026-11-18T08:39:46.075Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "65056eb17a97013de78b533d",
-      "correctAnswer": "Through the Looking Glass",
-      "incorrectAnswers": [
-        "Sylvie and Bruno",
-        "The Hunting of the Snark",
-        "A Tangled Tale"
-      ],
-      "question": {
-        "text": "Which Lewis Carroll book is a sequel to \"Alice's Adventures in Wonderland\"?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:literature",
-        "topic:childrens-books",
-        "topic:classic-literature",
-        "work:alices-adventures-in-wonderland"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Alice's journey in this follow-up is framed as a chess game, with characters moving like pieces.",
-      "explanation": "Through the Looking Glass introduces characters such as Tweedledum and Tweedledee, as well as the poem “Jabberwocky.”",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Through-the-Looking-Glass#:~:text=Written%20as%20a%20sequel,world%20of%20illogical%20behaviour"
-        ],
-        "checkedAt": "2026-11-20T14:37:50.525Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c367cc59eab6f9501f0",
-      "correctAnswer": "Christopher Nolan",
-      "incorrectAnswers": [
-        "Steven Spielberg",
-        "Woody Allen",
-        "Martin Scorsese"
-      ],
-      "question": {
-        "text": "Which director directed Interstellar?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "person:christopher-nolan",
-        "topic:science-fiction",
-        "era:2010s",
-        "era:21st-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The filmmaker behind Inception and the Dark Knight trilogy also made this space epic.",
-      "explanation": "Christopher Nolan co-wrote Interstellar with his brother Jonathan Nolan, and Hans Zimmer composed its score.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Interstellar_%28film%29&oldid=1386204990#:~:text=Interstellar%20is%20a%202014,his%20brother%2C%20Jonathan%20Nolan"
-        ],
-        "checkedAt": "2026-11-18T15:44:30.358Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "626288354b176d54800e3d90",
-      "correctAnswer": "Have it your way",
-      "incorrectAnswers": [
-        "A glass and a half in every half pound",
-        "Finger lickin' good",
-        "Snap! Crackle! Pop!"
-      ],
-      "question": {
-        "text": "What is the marketing slogan of Burger King?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:general-knowledge",
-        "category:food-and-drink",
-        "topic:advertising-and-slogans",
-        "food:fast-food"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Burger King's famous tagline highlights customizing each order to suit personal preferences.",
-      "explanation": "Burger King’s Have It Your Way campaign emphasized customized orders and was introduced in 1974.",
-      "sources": {
-        "urls": [
-          "https://www.cnbc.com/2014/05/19/burger-king-scrapping-have-it-your-way-slogan.html#:~:text=Burger%20King%20is%20scrapping,personal%20%22Be%20Your%20Way.%22"
-        ],
-        "checkedAt": "2026-11-19T14:24:07.134Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "622a1c3a7cc59eab6f951073",
-      "correctAnswer": "Black",
-      "incorrectAnswers": [
-        "White",
-        "Red",
-        "Brown"
-      ],
-      "question": {
-        "text": "What color spots has the common ladybird?"
-      },
-      "tags": [
         "category:science",
         "animal:animals",
-        "animal:insects",
-        "science:biology",
-        "topic:colours"
+        "animal:birds"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "Its spots are the same color as the dots on a standard domino.",
-      "explanation": "The common ladybird's red-and-black coloring warns predators that it may taste unpleasant.",
+      "hint": "The male has a glossy green head and a distinctive white neck ring.",
+      "explanation": "Mallards are among the most widespread wild waterfowl and are the ancestors of most domestic ducks.",
       "sources": {
         "urls": [
-          "https://wildlifetrusts.org/wildlife-explorer/invertebrates/beetles/7-spot-ladybird#:~:text=The%207%2Dspot%20ladybird%20is,a%20familiar%20black%2Dand%2Dwhite%2Dpatterned%20thorax"
+          "https://www.britannica.com/animal/mallard#:~:text=mallard%2C%20(Anas%20platyrhynchos)%2C%20abundant,of%20most%20domestic%20ducks"
         ],
-        "checkedAt": "2026-11-18T22:28:42.983Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "65056fda7a97013de78b54d9",
-      "correctAnswer": "Tsunami",
-      "incorrectAnswers": [
-        "Solar wind",
-        "Hurricane",
-        "Comet"
-      ],
-      "question": {
-        "text": "Which phenomenon is usually caused by an earthquake?"
-      },
-      "tags": [
-        "category:science",
-        "science:earth-science",
-        "science:volcanoes-and-earthquakes"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "A quake beneath the ocean can suddenly displace water and send powerful surges toward shore.",
-      "explanation": "Tsunamis are often triggered by undersea earthquakes that displace the seafloor; they can travel across entire ocean basins.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/science/tsunami#:~:text=A%20tsunami%20is%20a,by%20a%20submarine%20earthquake"
-        ],
-        "checkedAt": "2026-11-20T16:28:00.260Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "6462624aab138b829b81e9d8",
-      "correctAnswer": "Morse code",
-      "incorrectAnswers": [
-        "Binary code",
-        "ASCII code",
-        "Unicode"
-      ],
-      "question": {
-        "text": "What is the name of the communication method represented by a series of dots and dashes?"
-      },
-      "tags": [
-        "category:science",
-        "category:general-knowledge",
-        "science:telecommunications",
-        "topic:alphabets-and-codes"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its signals can be sent as short and long sounds, flashes, or taps.",
-      "explanation": "Morse code was designed for telegraphy, with each letter represented by a distinct pattern of short and long signals.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/technology/Morse-Code#:~:text=Morse%20Code%2C%20either%20of,dots%2C%20dashes%2C%20and%20spaces"
-        ],
-        "checkedAt": "2026-11-19T20:34:33.725Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "622a1c3e7cc59eab6f952331",
-      "correctAnswer": "Weathering",
-      "incorrectAnswers": [
-        "Deposition",
-        "Condensation",
-        "Sublimation"
-      ],
-      "question": {
-        "text": "Which process breaks down rock in place through exposure to wind, rain and temperature changes?"
-      },
-      "tags": [
-        "category:science",
-        "science:earth-science"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Rocks are broken down by the elements.",
-      "explanation": "Weathering breaks rock down where it sits; erosion is the later movement of the fragments.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/science/weathering-geology#:~:text=weathering%2C%20disintegration%20or%20alteration,wind%2C%20water%2C%20and%20climate"
-        ],
-        "checkedAt": "2026-11-19T08:10:54.755Z"
-      }
-    },
-    {
-      "category": "general_knowledge",
-      "id": "622a1c3e7cc59eab6f95224a",
-      "correctAnswer": "Narcissism",
-      "incorrectAnswers": [
-        "Greed",
-        "Ego",
-        "Obsession"
-      ],
-      "question": {
-        "text": "In the field of psychiatry, which term means self-love?"
-      },
-      "tags": [
-        "category:science",
-        "category:society-and-culture",
-        "science:psychology",
-        "science:medical-terminology",
-        "science:medicine",
-        "topic:language"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "In Greek myth, a young man became captivated by his own reflection.",
-      "explanation": "Narcissism takes its name from Narcissus, the figure in Greek myth who fell in love with his reflection.",
-      "sources": {
-        "urls": [
-          "https://encyclopedia.com/medicine/psychology/psychology-and-psychiatry/narcissism#:~:text=The%20term%20narcissism%2C%20in,Narcissus%2C%20refers%20to%20self%2Dlove"
-        ],
-        "checkedAt": "2026-11-19T08:10:34.493Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "65056e077a97013de78b5250",
-      "correctAnswer": "Jules Verne",
-      "incorrectAnswers": [
-        "Edgar Allan Poe",
-        "Harriet Beecher Stowe",
-        "Herman Melville"
-      ],
-      "question": {
-        "text": "Who wrote \"Around the World in 80 Days\"?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "person:jules-verne",
-        "topic:classic-literature",
-        "topic:french-literature",
-        "topic:literature"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The same French novelist imagined Captain Nemo and the Nautilus.",
-      "explanation": "Jules Verne was a French novelist whose other adventure stories include Twenty Thousand Leagues Under the Sea and Journey to the Center of the Earth.",
-      "sources": {
-        "urls": [
-          "https://britannica.com/topic/Around-the-World-in-Eighty-Days-by-Verne#:~:text=Around%20the%20World%20in,known%20for%20science%20fiction"
-        ],
-        "checkedAt": "2026-11-20T14:36:54.915Z"
+        "checkedAt": "2026-11-20T16:27:10.184Z"
       }
     },
     {
       "category": "geography",
-      "id": "623b5834fd6c701a921183a4",
-      "correctAnswer": "Russia",
+      "id": "65056e2e7a97013de78b5286",
+      "correctAnswer": "California",
       "incorrectAnswers": [
-        "Bosnia & Herzegovina",
-        "Greece",
-        "Sweden"
+        "Nevada",
+        "New Jersey",
+        "Connecticut"
       ],
       "question": {
-        "text": "In which country would you find the city of Saint Petersburg?"
+        "text": "In which US state can we find the Golden Gate Bridge?"
       },
       "tags": [
         "category:geography",
-        "place:cities",
+        "place:california",
+        "place:united-states",
+        "place:us-states",
+        "place:north-america",
+        "place:americas",
+        "place:west-coast",
+        "place:landmarks",
+        "place:bridges"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The bridge connects San Francisco with Marin County across the entrance to San Francisco Bay.",
+      "explanation": "California's Golden Gate Bridge is famous for its International Orange color, chosen to stand out in the area's frequent fog.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Golden-Gate-Bridge#:~:text=Golden%20Gate%20Bridge%2C%20suspension,county%20to%20the%20north"
+        ],
+        "checkedAt": "2026-11-20T14:37:07.893Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "623735f1cfe13103f55eb585",
+      "correctAnswer": "Thailand",
+      "incorrectAnswers": [
+        "Lesotho",
+        "Netherlands",
+        "Haiti"
+      ],
+      "question": {
+        "text": "Which region of the world uses '.th' at the end of its web addresses?"
+      },
+      "tags": [
+        "category:geography",
+        "category:general-knowledge",
+        "topic:country-codes",
+        "place:thailand",
+        "place:asia",
+        "place:southeast-asia"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its capital is Bangkok, and its flag has red, white, and blue horizontal stripes.",
+      "explanation": "Thailand’s country-code domain is .th; businesses commonly use the second-level form .co.th.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=.th&oldid=1384315732#:~:text=.th%20is%20the%20Internet,(%20ccTLD)%20for%20Thailand"
+        ],
+        "checkedAt": "2026-11-19T08:46:47.258Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "65056e8d7a97013de78b530b",
+      "correctAnswer": "Bank",
+      "incorrectAnswers": [
+        "Book store",
+        "Joint venture",
+        "Pulp mill"
+      ],
+      "question": {
+        "text": "What do you call a business that lends and borrows money?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "topic:business",
+        "topic:money-and-finance"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Customers can deposit paychecks there and withdraw cash from their accounts.",
+      "explanation": "A bank often earns income by charging borrowers interest and may pay interest on customers’ savings.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/money/bank#:~:text=The%20central%20practice%20of,of%20borrowing%20and%20lending"
+        ],
+        "checkedAt": "2026-11-20T14:37:37.515Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "624c60d550d1a5e051325a76",
+      "correctAnswer": "North Africa",
+      "incorrectAnswers": [
+        "Ghana",
+        "Belgium",
+        "South America"
+      ],
+      "question": {
+        "text": "Tagine is a dish that is most associated with which part of the world?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "category:geography",
+        "food:middle-eastern-cuisine",
+        "food:world-cuisine",
+        "place:africa",
+        "place:northern-africa"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Moroccan cuisine is one of the best-known traditions associated with this dish.",
+      "explanation": "North Africa is right: Morocco is especially associated with tagines, which are often slow-cooked with meat, vegetables, and aromatic spices.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/tagine-cooking-vessel#:~:text=tagine%2C%20North%20African%20cooking,a%20tall%20conical%20lid"
+        ],
+        "checkedAt": "2026-11-19T11:51:04.547Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "622a1c3c7cc59eab6f95196a",
+      "correctAnswer": "Silent Night",
+      "incorrectAnswers": [
+        "The Holly and the Ivy",
+        "Oh, Holy Night",
+        "We Three Kings"
+      ],
+      "question": {
+        "text": "What is the English title of the Christmas carol written by the Austrian Josef Mohr, originally called 'Stille Nacht'?"
+      },
+      "tags": [
+        "category:music",
+        "event:christmas",
+        "topic:christianity",
+        "topic:language",
+        "topic:religion",
+        "topic:translations"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The carol was first performed in Austria with guitar accompaniment.",
+      "explanation": "Silent Night was first performed in 1818; Josef Mohr wrote the lyrics, and Franz Xaver Gruber composed the music.",
+      "sources": {
+        "urls": [
+          "https://kids.britannica.com/students/article/Franz-Xaver-Gruber/325330#:~:text=Austrian%20organist%20and%20composer,(%E2%80%9CSilent%20Night%2C%20Holy%20Night%E2%80%9D)",
+          "https://en.wikipedia.org/w/index.php?title=Silent_Night&oldid=1385916743#:~:text=%22Silent%20Night%22%20(German%3A%20%22Stille,Oberndorf%20bei%20Salzburg%2C%20Austria"
+        ],
+        "checkedAt": "2026-11-19T00:32:52.267Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "64824e707778562fd76a9653",
+      "correctAnswer": "Treble",
+      "incorrectAnswers": [
+        "Soprano",
+        "Tenor",
+        "Alto"
+      ],
+      "question": {
+        "text": "Which word completes the line \"I'm all about that bass, 'bout that bass, no ...\" in Meghan Trainor's \"All About That Bass\"?"
+      },
+      "tags": [
+        "category:music",
+        "music:song-lyrics",
+        "music:pop"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "In audio controls, the counterpart to bass adjusts the high-frequency end.",
+      "explanation": "Treble refers to the high-frequency range, contrasting with bass. The song uses that musical contrast while celebrating fuller body types.",
+      "sources": {
+        "urls": [
+          "https://genius.com/Meghan-trainor-all-about-that-bass-lyrics#:~:text=Because%20you%20know%20I'm,that%20bass%2C%20no%20treble"
+        ],
+        "checkedAt": "2026-11-20T10:30:01.839Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "622a1c3c7cc59eab6f9518aa",
+      "correctAnswer": "Rubik's Cube",
+      "incorrectAnswers": [
+        "Furby",
+        "Playmobil",
+        "Hula Hoop"
+      ],
+      "question": {
+        "text": "Which toy is a multi-colored block you have to reorganize?"
+      },
+      "tags": [
+        "category:sport-and-leisure",
+        "category:general-knowledge",
+        "category:society-and-culture",
+        "topic:games-and-toys",
+        "topic:toys",
+        "topic:puzzles",
+        "topic:fads-and-crazes",
+        "topic:pop-culture"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Twisting its layers rearranges colored squares on six faces, with each face meant to end up one color.",
+      "explanation": "Rubik's Cube was created by Hungarian architect Ernő Rubik and was first called the Magic Cube.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Rubiks-Cube"
+        ],
+        "checkedAt": "2026-11-19T00:32:35.039Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "65056f2e7a97013de78b53ec",
+      "correctAnswer": "Liquid Crystal Display",
+      "incorrectAnswers": [
+        "Light Crystal Display",
+        "Liquid Cathode Display",
+        "Low Current Diode"
+      ],
+      "question": {
+        "text": "What does LCD stand for?"
+      },
+      "tags": [
+        "category:science",
+        "category:general-knowledge",
+        "topic:abbreviations-and-acronyms",
+        "science:consumer-electronics",
+        "science:technology"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "This screen technology became a common alternative to bulky picture-tube televisions.",
+      "explanation": "Liquid Crystal Display screens modulate light rather than producing it at each pixel, so many use a separate backlight.",
+      "sources": {
+        "urls": [
+          "https://www.dictionary.com/browse/lcd#:~:text=LCD%20abbreviation%20liquid%20crystal%20display"
+        ],
+        "checkedAt": "2026-11-20T16:26:48.713Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "65056ff37a97013de78b54fb",
+      "correctAnswer": "12",
+      "incorrectAnswers": [
+        "11",
+        "13",
+        "14"
+      ],
+      "question": {
+        "text": "What is the square root of 144?"
+      },
+      "tags": [
+        "category:science",
+        "science:mathematics",
+        "science:numbers"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The number of months in a year is the side length of a square with this area.",
+      "explanation": "A square root is a number that, multiplied by itself, gives the original value; 12 × 12 = 144.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=144_%28number%29&oldid=1356242194#:~:text=It%20is%20coincidentally%20both,sequence%20that%20is%20square"
+        ],
+        "checkedAt": "2026-11-20T16:28:08.115Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "64e6fce90b79e5bedd55c825",
+      "correctAnswer": "If I Were A Rich Man",
+      "incorrectAnswers": [
+        "Tradition",
+        "Matchmaker, Matchmaker",
+        "Sunrise, Sunset"
+      ],
+      "question": {
+        "text": "What is the name of the catchy 'Fiddler on the Roof' song that goes, 'Daidle, deedle, daidle, digguh, digguh, deedle, daidle, dum'?"
+      },
+      "tags": [
+        "category:music",
+        "category:arts-and-literature",
+        "music:musicals",
+        "topic:theatre"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Tevye's solo imagines a grand home, servants, and a life free from hard work.",
+      "explanation": "If I Were a Rich Man is Tevye's comic daydream about the comforts and respect he believes money would bring.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=If_I_Were_a_Rich_Man_%28song%29&oldid=1366579444#:~:text=%22If%20I%20Were%20a,Harnick%20and%20Jerry%20Bock"
+        ],
+        "checkedAt": "2026-11-20T14:35:43.574Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c387cc59eab6f950b92",
+      "correctAnswer": "The Jackson 5",
+      "incorrectAnswers": [
+        "The Osmonds",
+        "The Partridge Family",
+        "The Sylvers"
+      ],
+      "question": {
+        "text": "Which family group did the 'King of Pop' front as a child star?"
+      },
+      "tags": [
+        "category:music",
+        "category:society-and-culture",
+        "music:michael-jackson",
+        "music:pop",
+        "music:rnb-and-soul"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Their early Motown hit “I Want You Back” helped make the group famous.",
+      "explanation": "The Jackson 5 introduced Michael Jackson to audiences; the group's early hits also included “ABC.”",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-01T00:00:00.000Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "62374083cb85f7ce9e949d06",
+      "correctAnswer": "Berlin",
+      "incorrectAnswers": [
+        "Munich",
+        "Hamburg",
+        "Frankfurt"
+      ],
+      "question": {
+        "text": "What is the capital city of Germany?"
+      },
+      "tags": [
+        "category:geography",
+        "place:capital-cities",
+        "place:berlin",
+        "place:germany",
+        "place:europe",
+        "place:western-europe",
+        "place:central-europe"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "A famous wall once split this city into eastern and western sectors during the Cold War.",
+      "explanation": "Berlin became the capital of reunified Germany, and the federal government moved there from Bonn.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Berlin#:~:text=Berlin%2C%20capital%20and%20chief%20urban%20centre%20of%20Germany"
+        ],
+        "checkedAt": "2026-11-19T09:16:45.620Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "6257413a9da29df7b05f740f",
+      "correctAnswer": "A kindhearted street urchin and a power-hungry Grand Vizier vie for a magic lamp.",
+      "incorrectAnswers": [
+        "Simba and his father are targeted by his uncle, who wants to ascend the throne himself.",
+        "Two soldiers race to deliver a message that will stop 1,600 men from walking into a deadly trap.",
+        "Two grifters team up to pull off the ultimate con."
+      ],
+      "question": {
+        "text": "What is the plot of the movie Aladdin?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "org:disney",
+        "topic:animated-films"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "A wish-granting spirit and a royal disguise shape this tale set in Agrabah.",
+      "explanation": "Aladdin is Disney’s 1992 animated musical, featuring songs such as A Whole New World and Robin Williams as the Genie.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T13:13:11.158Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "648891c34cd3f064f443dc62",
+      "correctAnswer": "How to Train Your Dragon",
+      "incorrectAnswers": [
+        "How to Train Your Basilisk",
+        "How to Train Your Kraken",
+        "How to Train Your Unicorn"
+      ],
+      "question": {
+        "text": "In which 2010 animated film does Hiccup befriend and then teach an injured mythical creature?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "topic:film-plots",
+        "topic:animated-films",
+        "topic:fantasy"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Hiccup's companion is a black Night Fury named Toothless.",
+      "explanation": "How to Train Your Dragon is based on Cressida Cowell’s book series; Hiccup helps Toothless fly again with a specially made tail fin.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T22:21:33.687Z"
+      }
+    },
+    {
+      "category": "sport_and_leisure",
+      "id": "65056f817a97013de78b5460",
+      "correctAnswer": "Golf",
+      "incorrectAnswers": [
+        "Volleyball",
+        "Cricket",
+        "Triathlon"
+      ],
+      "question": {
+        "text": "In which sport do we use the words \"Birdie\", \"Eagle\" and \"Bogey\"?"
+      },
+      "tags": [
+        "category:sport-and-leisure",
+        "sport:golf",
+        "sport:sports"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "These terms describe scores relative to par on a course.",
+      "explanation": "In golf, a birdie is one stroke under par, an eagle is two under, and a bogey is one over.",
+      "sources": {
+        "urls": [
+          "https://vivasport.com/golf/stories/golf-scoring-explained#:~:text=Golf%20scoring%20explained%3A%20Par%2C,a%20hole%20should%20take"
+        ],
+        "checkedAt": "2026-11-20T16:27:23.384Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "65056f8c7a97013de78b546f",
+      "correctAnswer": "Compass",
+      "incorrectAnswers": [
+        "Dynamo",
+        "Geiger counter",
+        "Chronometer"
+      ],
+      "question": {
+        "text": "What instrument is made by rubbing a needle with a lodestone and floating it on a piece of wood in water?"
+      },
+      "tags": [
+        "category:science",
+        "category:general-knowledge",
+        "topic:maps-and-navigation",
+        "science:scientific-instruments",
+        "science:physics"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The magnetized needle aligns with Earth's magnetic field, giving travelers a direction to follow.",
+      "explanation": "A compass works because its magnetized needle aligns roughly north–south with Earth's magnetic field.",
+      "sources": {
+        "urls": [
+          "https://www.merriam-webster.com/dictionary/compass#:~:text=a%20device%20for%20determining,to%20the%20magnetic%20north"
+        ],
+        "checkedAt": "2026-11-20T16:27:27.323Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "62374206cb85f7ce9e949da2",
+      "correctAnswer": "Moscow",
+      "incorrectAnswers": [
+        "St Petersburg",
+        "Kazan",
+        "Vladivostok"
+      ],
+      "question": {
+        "text": "What is the capital city of Russia?"
+      },
+      "tags": [
+        "category:geography",
+        "place:capital-cities",
         "place:russia",
         "place:europe",
         "place:eastern-europe"
@@ -399,547 +630,333 @@
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "The city stands at the eastern end of the Gulf of Finland, beside the Baltic Sea.",
-      "explanation": "Saint Petersburg was founded by Peter the Great and served as Russia's capital before the capital moved back to Moscow.",
+      "hint": "The Kremlin and Red Square are both located in this city.",
+      "explanation": "Moscow became Russia’s capital again in 1918, after the government moved from St. Petersburg.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/place/St-Petersburg-Russia"
+          "https://www.britannica.com/place/Moscow#:~:text=Moscow%2C%20the%20capital%20of,is%20in%20the%20country"
         ],
-        "checkedAt": "2026-11-19T10:32:58.987Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "622a1c367cc59eab6f9502c3",
-      "correctAnswer": "Clove",
-      "incorrectAnswers": [
-        "Husk",
-        "Kernel",
-        "Stem"
-      ],
-      "question": {
-        "text": "What is a segment of garlic called?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "food:herbs-and-spices",
-        "food:vegetables",
-        "topic:words"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Each piece is wrapped in a thin, papery skin and can be crushed for cooking.",
-      "explanation": "A clove is one of the sections in a garlic bulb, and a planted clove can grow into a new garlic plant.",
-      "sources": {
-        "urls": [
-          "https://kids.britannica.com/kids/article/garlic/353166",
-          "https://en.wikipedia.org/w/index.php?title=Garlic&oldid=1383089471#:~:text=The%20bulb%20has%20a,10%20to%2020%20cloves"
-        ],
-        "checkedAt": "2026-11-18T15:45:18.674Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "622a1c367cc59eab6f950248",
-      "correctAnswer": "Apple",
-      "incorrectAnswers": [
-        "Blackberry",
-        "Strawberry",
-        "Banana"
-      ],
-      "question": {
-        "text": "Which fruit is traditionally covered with toffee at a fairground?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "food:fruit",
-        "food:sweets-and-chocolate",
-        "food:snacks"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This crisp orchard fruit is also a classic filling for pies.",
-      "explanation": "The fairground treat is a toffee apple, often served on a stick with a hard, glossy coating.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Candy_apple&oldid=1381458381#:~:text=Candy%20apples%20(in%20American,inserted%20as%20a%20handle"
-        ],
-        "checkedAt": "2026-11-18T15:44:51.120Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "650570427a97013de78b556a",
-      "correctAnswer": "Africa",
-      "incorrectAnswers": [
-        "Australia",
-        "Europe",
-        "South America"
-      ],
-      "question": {
-        "text": "Which continent are zebras native to?"
-      },
-      "tags": [
-        "category:science",
-        "category:geography",
-        "animal:animals",
-        "animal:mammals",
-        "animal:african-wildlife",
-        "place:africa"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Their native habitat includes the Serengeti, known for its vast herds of migrating wildlife.",
-      "explanation": "Africa is home to several zebra species, including plains, mountain, and Grévy's zebras.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/animal/zebra#:~:text=Zebras%20are%20mammals%20of,that%20live%20in%20Africa"
-        ],
-        "checkedAt": "2026-11-20T16:28:37.383Z"
+        "checkedAt": "2026-11-19T09:17:08.354Z"
       }
     },
     {
       "category": "society_and_culture",
-      "id": "63e4c34c106de6ffa7d4a7ca",
-      "correctAnswer": "Rose",
+      "id": "65056f7e7a97013de78b545c",
+      "correctAnswer": "Mayor",
       "incorrectAnswers": [
-        "Lily",
-        "Daisy",
-        "Tulip"
+        "Prime Minister",
+        "Cardinal",
+        "President"
       ],
       "question": {
-        "text": "What flower has cultural significance for being associated with love?"
+        "text": "Who is in charge of the administration of a city?"
       },
       "tags": [
         "category:society-and-culture",
-        "topic:symbols-and-signs"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its red variety is a classic romantic gift on Valentine's Day.",
-      "explanation": "The rose is especially associated with romantic love in Western traditions, and its different colors can carry different meanings.",
-      "sources": {
-        "urls": [
-          "https://history.com/articles/roses-symbolism-rome-christianity-china#:~:text=Roses%20of%20various%20colors,dark%20crimson%20for%20mourning"
-        ],
-        "checkedAt": "2026-11-19T16:25:43.894Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "65056e657a97013de78b52d3",
-      "correctAnswer": "Trinity",
-      "incorrectAnswers": [
-        "Atonement",
-        "Eucharist",
-        "Apocrypha"
-      ],
-      "question": {
-        "text": "What is the Christian term for Father, Son and the Holy Spirit?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "topic:christianity",
-        "topic:religion"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Christian creeds describe three distinct persons sharing one divine nature.",
-      "explanation": "The Trinity is a central Christian doctrine; its three persons are understood as one God, not three separate gods.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Trinity-Christianity#:~:text=Trinity%2C%20in%20Christian%20doctrine%2C,persons%20in%20one%20Godhead"
-        ],
-        "checkedAt": "2026-11-20T14:37:25.554Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "6237353fcfe13103f55eb512",
-      "correctAnswer": "India",
-      "incorrectAnswers": [
-        "United Kingdom",
-        "Indonesia",
-        "Ireland"
-      ],
-      "question": {
-        "text": "Which region of the world uses '.in' at the end of its web addresses?"
-      },
-      "tags": [
-        "category:geography",
         "category:general-knowledge",
-        "topic:country-codes",
-        "place:india",
-        "place:asia",
-        "place:south-asia"
+        "topic:politics"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "The Taj Mahal and Bollywood are both associated with this South Asian country.",
-      "explanation": ".in is the country-code top-level domain for India; Indonesia uses .id, Ireland .ie, and the United Kingdom .uk.",
+      "hint": "This local elected official often works alongside a city council.",
+      "explanation": "A mayor typically leads municipal government, while a prime minister heads a national government.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=.in&oldid=1379204059#:~:text=.in%20is%20the%20country,domain%20(ccTLD)%20for%20India"
+          "https://www.britannica.com/print/article/371056#:~:text=As%20an%20agent%20of,focal%20point%20of%20policy"
         ],
-        "checkedAt": "2026-11-19T08:46:36.566Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "65056f727a97013de78b544c",
-      "correctAnswer": "Genetics",
-      "incorrectAnswers": [
-        "Paleontology",
-        "Macrobiology",
-        "Zoology"
-      ],
-      "question": {
-        "text": "What is the study of heredity?"
-      },
-      "tags": [
-        "category:science",
-        "science:biology",
-        "science:genetics"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It examines how traits pass from parents to offspring.",
-      "explanation": "Genetics studies genes and inheritance; Gregor Mendel's pea-plant experiments helped establish the field.",
-      "sources": {
-        "urls": [
-          "https://www.genome.gov/genetics-glossary/Genetics#:~:text=Genetics%20is%20the%20branch,interactions%20with%20environmental%20factors"
-        ],
-        "checkedAt": "2026-11-20T16:27:18.042Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c397cc59eab6f950eb1",
-      "correctAnswer": "J. K. Rowling",
-      "incorrectAnswers": [
-        "Christopher Tolkien",
-        "Philip Pullman",
-        "C. S. Lewis"
-      ],
-      "question": {
-        "text": "Which author wrote 'Harry Potter and the Chamber of Secrets'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:literature",
-        "topic:childrens-books",
-        "topic:fantasy",
-        "topic:modern-fiction",
-        "topic:british-literature",
-        "work:harry-potter",
-        "person:authors"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The author also wrote the rest of the seven-book series about the young wizard.",
-      "explanation": "J. K. Rowling's second book follows Harry's second year at Hogwarts, where a hidden chamber is reopened and students are mysteriously attacked.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Harry_Potter_and_the_Chamber_of_Secrets&oldid=1384885366"
-        ],
-        "checkedAt": "2026-11-18T22:26:51.840Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "64824ee57778562fd76a96b2",
-      "correctAnswer": "Stovepipe",
-      "incorrectAnswers": [
-        "Tricorne",
-        "Fedora",
-        "Sombrero"
-      ],
-      "question": {
-        "text": "What type of hat did Abraham Lincoln famously wear?"
-      },
-      "tags": [
-        "category:history",
-        "category:society-and-culture",
-        "person:abraham-lincoln",
-        "topic:american-history",
-        "topic:fashion",
-        "era:19th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its tall, straight-sided crown made it resemble a chimney.",
-      "explanation": "Lincoln's stovepipe hat had room inside its crown for letters and papers, which he sometimes carried there.",
-      "sources": {
-        "urls": [
-          "https://si.edu/collections/snapshot/hat-symbolizes-life-and-legacy#:~:text=This%20stovepipe%20top%20hat,on%20a%20fateful%20day"
-        ],
-        "checkedAt": "2026-11-19T22:20:45.481Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c357cc59eab6f94ff37",
-      "correctAnswer": "Michael Jackson",
-      "incorrectAnswers": [
-        "Prince",
-        "Stevie Wonder",
-        "Lionel Richie"
-      ],
-      "question": {
-        "text": "'Billie Jean' is a song by which musician?"
-      },
-      "tags": [
-        "category:music",
-        "music:michael-jackson",
-        "music:pop"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He performed this hit during the Motown 25 special, where his moonwalk became a sensation.",
-      "explanation": "Michael Jackson's album Thriller features the song, whose distinctive bass line became one of his signature sounds.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Billie_Jean&oldid=1385855628#:~:text=%22Billie%20Jean%22%20is%20a,studio%20album%2C%20Thriller%20(1982)"
-        ],
-        "checkedAt": "2026-11-18T14:41:45.730Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "624c60ad50d1a5e051325a6c",
-      "correctAnswer": "Italy",
-      "incorrectAnswers": [
-        "Equatorial Guinea",
-        "Spain",
-        "Austria"
-      ],
-      "question": {
-        "text": "Where in the world would you most expect to be served Lasagna?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "category:geography",
-        "food:italian-cuisine",
-        "food:pasta",
-        "food:world-cuisine",
-        "place:italy",
-        "place:europe",
-        "place:southern-europe"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Bologna is famous for a regional version of this layered pasta dish.",
-      "explanation": "Italy is the traditional home of lasagna, with regional versions such as Bolognese lasagna made with ragù and béchamel.",
-      "sources": {
-        "urls": [
-          "https://britannica.com/topic/lasagna#:~:text=lasagna%2C%20pasta%20dish%20of,tomato%20or%20white%20sauce"
-        ],
-        "checkedAt": "2026-11-19T11:51:01.196Z"
+        "checkedAt": "2026-11-20T16:27:21.957Z"
       }
     },
     {
       "category": "geography",
-      "id": "646339bc01d576cfac3aa3ae",
-      "correctAnswer": "The Spice Islands",
+      "id": "623b5794fd6c701a92118368",
+      "correctAnswer": "Athens",
       "incorrectAnswers": [
-        "The Coral Islands",
-        "The Hidden Islands",
-        "The Sunken Islands"
+        "Jerusalem",
+        "Moscow",
+        "Venice"
       ],
       "question": {
-        "text": "What was the former name of the Moluccas, islands known for cloves, mace, and nutmeg?"
+        "text": "In which city would you find the Acropolis?"
       },
       "tags": [
         "category:geography",
-        "place:indonesia",
-        "place:asia",
-        "place:southeast-asia",
-        "place:islands",
-        "topic:former-place-names"
+        "place:athens",
+        "place:greece",
+        "place:europe",
+        "place:southern-europe",
+        "place:mediterranean",
+        "place:landmarks",
+        "place:ancient-sites"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "European traders prized the islands for aromatic crops that shaped their historic nickname.",
-      "explanation": "The Spice Islands became a focus of European competition, as merchants sought control of the lucrative trade in their aromatic crops.",
+      "hint": "Its Acropolis is crowned by the Parthenon, the famous ancient temple.",
+      "explanation": "Athens' Acropolis is best known for the Parthenon, a temple dedicated to the goddess Athena.",
       "sources": {
         "urls": [
-          "https://kids.britannica.com/students/article/Moluccas/330348"
+          "https://www.britannica.com/place/Athens/The-Acropolis#:~:text=Many%20of%20Athens%E2%80%99s%20bequests,Heritage%20site%20in%201987)"
         ],
-        "checkedAt": "2026-11-19T20:35:34.467Z"
+        "checkedAt": "2026-11-19T09:17:42.555Z"
       }
     },
     {
-      "category": "arts_and_literature",
-      "id": "69a561b52858226c00dd2f81",
-      "correctAnswer": "Her grandmother",
+      "category": "film_and_tv",
+      "id": "6af70756034e45b04e31bc40",
+      "correctAnswer": "Matthew Perry",
       "incorrectAnswers": [
-        "Her teacher",
-        "Her friend",
-        "Her neighbor"
+        "Matt LeBlanc",
+        "David Schwimmer",
+        "Hank Azaria"
       ],
       "question": {
-        "text": "In 'Little Red Riding Hood', who does Red Riding Hood visit?"
+        "text": "Which actor played Chandler Bing in \"Friends\"?"
       },
       "tags": [
-        "category:arts-and-literature",
-        "topic:fairy-tales",
-        "topic:literature",
-        "topic:childrens-books"
+        "category:film-and-tv",
+        "category:society-and-culture",
+        "topic:television",
+        "topic:american-tv",
+        "topic:sitcoms",
+        "topic:fictional-characters",
+        "work:friends",
+        "person:actors"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "The person she visits is sick and lives in a cottage in the woods.",
-      "explanation": "Her grandmother is ill in bed, and the wolf reaches the cottage before Red Riding Hood does.",
+      "hint": "He later played Oscar Madison in a sitcom adaptation of The Odd Couple.",
+      "explanation": "Matthew Perry starred as Oscar Madison opposite Thomas Lennon in the sitcom The Odd Couple.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/Little-Red-Riding-Hood#:~:text=%22Little%20Red%20Riding%20Hood%22,her%20sick%20grandmother's%20house"
+          "https://britannica.com/biography/Matthew-Perry#:~:text=Matthew%20Perry%20(born%20August,popular%20sitcom%20Friends%20(1994%E2%80%932004)"
         ],
-        "checkedAt": "2026-11-24T00:00:04.562Z"
+        "checkedAt": "2026-11-25T13:02:02.432Z"
       }
     },
     {
       "category": "science",
-      "id": "622a1c3a7cc59eab6f95106e",
-      "correctAnswer": "Dermatologist",
+      "id": "65056fca7a97013de78b54c3",
+      "correctAnswer": "Cocoon",
       "incorrectAnswers": [
-        "Permologist",
-        "Skin Clinician",
-        "Visologist"
+        "Chrysalis",
+        "Nest",
+        "Web"
       ],
       "question": {
-        "text": "What is a skin specialist called?"
+        "text": "What silk structure do many insects use as a protective covering of the pupa?"
       },
       "tags": [
         "category:science",
-        "science:medicine",
-        "topic:occupations"
+        "animal:animals",
+        "animal:insects",
+        "animal:invertebrates",
+        "science:biology",
+        "topic:animal-terminology"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "This physician treats rashes, acne, and other conditions affecting the body's outer covering.",
-      "explanation": "Dermatologists also treat disorders of hair and nails, which are closely related to skin.",
+      "hint": "Silkworms spin one around themselves before becoming moths.",
+      "explanation": "A cocoon is a silk casing spun by many larvae; a chrysalis is the pupa itself, not its covering.",
       "sources": {
-        "urls": [
-          "https://www.merriam-webster.com/dictionary/dermatologist#:~:text=a%20physician%20who%20specializes,diseases%20of%20the%20skin"
-        ],
-        "checkedAt": "2026-11-18T22:28:41.952Z"
+        "urls": [],
+        "checkedAt": "2026-11-20T16:27:52.757Z"
       }
     },
     {
-      "category": "society_and_culture",
-      "id": "6262af9a4b176d54800e3dd3",
-      "correctAnswer": "Do It Yourself",
+      "category": "science",
+      "id": "63e13a22106de6ffa7d4a79e",
+      "correctAnswer": "Hexagon",
       "incorrectAnswers": [
-        "Done It Yet",
-        "Do I? Yes.",
-        "Down In Yellow"
+        "Pentagon",
+        "Octagon",
+        "Triangle"
       ],
       "question": {
-        "text": "What do the letters 'DIY' mean?"
+        "text": "What is the name of a shape with six sides?"
       },
       "tags": [
-        "category:society-and-culture",
-        "topic:abbreviations-and-acronyms"
+        "category:science",
+        "science:geometry",
+        "science:mathematics"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "The term is commonly used for home repairs and craft projects handled without professional help.",
-      "explanation": "DIY stands for Do It Yourself and is commonly used for projects such as home repairs, crafts, and furniture building.",
+      "hint": "Honeycomb cells commonly have this shape.",
+      "explanation": "A hexagon is a polygon with six straight sides; a regular one has equal sides and equal angles.",
       "sources": {
         "urls": [
-          "https://www.computerhope.com/jargon/d/diy.htm#:~:text=Shorthand%20for%20Do%20It,and%20other%20text%20communications"
+          "https://en.wikipedia.org/w/index.php?title=Hexagon&oldid=1384455321#:~:text=In%20geometry%2C%20a%20hexagon,is%20a%20six%2Dsided%20polygon"
         ],
-        "checkedAt": "2026-11-19T14:24:26.812Z"
+        "checkedAt": "2026-11-19T16:25:37.977Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "62602d704b176d54800e3c98",
+      "correctAnswer": "China",
+      "incorrectAnswers": [
+        "Sri Lanka",
+        "Malaysia",
+        "Taiwan"
+      ],
+      "question": {
+        "text": "Hong Kong is a city in which country?"
+      },
+      "tags": [
+        "category:geography",
+        "place:cities",
+        "place:china",
+        "place:asia",
+        "place:east-asia"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It became a Special Administrative Region after British rule ended in 1997.",
+      "explanation": "China governs Hong Kong as a special administrative region, which has its own legal and economic systems.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T13:14:06.791Z"
       }
     },
     {
       "category": "general_knowledge",
-      "id": "646140374d46e537ca8cd981",
-      "correctAnswer": "Diapers",
+      "id": "63a03977c7d86251f9b65c63",
+      "correctAnswer": "3",
       "incorrectAnswers": [
-        "Formula Milk",
-        "Medicine",
-        "Food"
+        "1",
+        "2",
+        "4"
       ],
       "question": {
-        "text": "What type of baby product is Huggies?"
+        "text": "In the nursery rhyme Baa Baa Black Sheep, how many bags of wool does the sheep have?"
       },
       "tags": [
         "category:general-knowledge",
-        "org:brands"
+        "category:arts-and-literature",
+        "topic:nursery-rhymes"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "The brand is best known for an absorbent product that keeps infants dry and is changed frequently.",
-      "explanation": "Huggies is a diaper brand owned by Kimberly-Clark, which also makes Kleenex products.",
+      "hint": "The rhyme assigns wool to the master, the dame, and the little boy who lives down the lane.",
+      "explanation": "The familiar verse gives one bag to each of those recipients, making three bags in all.",
       "sources": {
         "urls": [
-          "https://www.huggies.com/en-us/diapers/little-snugglers#:~:text=Huggies%C2%AE%20Little%20Snugglers%C2%AE%20diapers,to%20help%20contain%20mess"
+          "https://www.classicfm.com/discover-music/lyrics/baa-baa-black-sheep-history#:~:text=In%20%E2%80%98Baa%20Baa%20Black,lives%20down%20the%20lane"
         ],
-        "checkedAt": "2026-11-19T18:25:32.928Z"
+        "checkedAt": "2026-11-19T16:24:00.898Z"
       }
     },
     {
-      "category": "music",
-      "id": "622a1c357cc59eab6f94feb1",
-      "correctAnswer": "Beyoncé",
+      "category": "sport_and_leisure",
+      "id": "622a1c347cc59eab6f94f8ca",
+      "correctAnswer": "Athletics",
       "incorrectAnswers": [
-        "Rihanna",
-        "Alicia Keys",
-        "Ciara"
+        "Snooker",
+        "Motor racing",
+        "Ice Hockey"
       ],
       "question": {
-        "text": "Who released the song 'Run the World'?"
+        "text": "With which sport is Usain Bolt associated?"
       },
       "tags": [
-        "category:music",
-        "music:beyonce",
-        "music:pop",
-        "music:rnb-and-soul"
+        "category:sport-and-leisure",
+        "person:usain-bolt",
+        "person:sportspeople",
+        "sport:sports",
+        "sport:athletics"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "The singer first rose to fame as a member of Destiny’s Child.",
-      "explanation": "Beyoncé released “Run the World (Girls)” as the lead single from her album 4.",
+      "hint": "He became famous for sprinting in the 100- and 200-meter races.",
+      "explanation": "Athletics includes track-and-field events; Bolt became famous as a sprinter and set the men's 100-meter and 200-meter world records in 2009.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Run_the_World_%28Girls%29&oldid=1382501972#:~:text=%22Run%20the%20World%20(Girls)%22,on%20April%2021%2C%202011"
+          "https://www.britannica.com/biography/Usain-Bolt#:~:text=Usain%20Bolt%20first%20gained,2002%20world%20junior%20championships",
+          "https://www.olympedia.org/athletes/105512#:~:text=Bolt%2C%20having%20become%20the,World%20Championships%20in%20Berlin"
         ],
-        "checkedAt": "2026-11-18T14:41:27.749Z"
+        "checkedAt": "2026-11-18T08:01:00.897Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "6b18f1ab7ab02adb8366b163",
+      "correctAnswer": "Ethiopia",
+      "incorrectAnswers": [
+        "Kenya",
+        "Egypt",
+        "Nigeria"
+      ],
+      "question": {
+        "text": "In which African country was coffee first cultivated?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "category:geography",
+        "category:history",
+        "food:coffee",
+        "food:drinks",
+        "place:ethiopia",
+        "place:africa",
+        "place:eastern-africa",
+        "place:horn-of-africa",
+        "place:sub-saharan-africa"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-12-09T10:08:49.627Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "6242cafdd543524f1b19c901",
+      "correctAnswer": "A flock",
+      "incorrectAnswers": [
+        "A fall",
+        "A gang",
+        "A yoke"
+      ],
+      "question": {
+        "text": "What is the word for a group of birds?"
+      },
+      "tags": [
+        "category:science",
+        "category:society-and-culture",
+        "topic:animal-terminology",
+        "topic:language",
+        "animal:animals",
+        "animal:birds"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The same collective noun is commonly used for sheep grazing together.",
+      "explanation": "A flock is also a common term for a group of sheep.",
+      "sources": {
+        "urls": [
+          "https://www.almanac.com/animal-group-names#:~:text=Bird%20%7C%20A%20flock%2C,or%20volery%20of%20birds"
+        ],
+        "checkedAt": "2026-11-19T11:49:35.855Z"
       }
     }
   ]
