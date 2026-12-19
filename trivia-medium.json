@@ -1,53 +1,928 @@
 {
-  "gameDate": "2026-12-18",
+  "gameDate": "2026-12-19",
   "difficulty": "medium",
   "results": [
     {
       "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94f90b",
-      "correctAnswer": "Citizen Kane",
+      "id": "622a1c367cc59eab6f9501f1",
+      "correctAnswer": "Christopher Nolan",
       "incorrectAnswers": [
-        "National Lampoon's Animal House",
-        "It's A Wonderful Life",
-        "Ghost"
+        "Steven Spielberg",
+        "Woody Allen",
+        "Martin Scorsese"
       ],
       "question": {
-        "text": "Which film contains the character 'Charles Foster Kane'?"
+        "text": "Which director directed Batman Begins?"
       },
       "tags": [
         "category:film-and-tv",
+        "person:film-directors",
+        "person:christopher-nolan",
         "topic:film",
-        "topic:fictional-characters",
-        "topic:classic-hollywood"
+        "topic:superheroes",
+        "topic:adaptations",
+        "work:batman",
+        "work:dc-comics"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "A reporter investigates the meaning of the newspaper tycoon's final word, “Rosebud.”",
-      "explanation": "Citizen Kane was Orson Welles’s feature-film directing debut; he also co-wrote and starred in it.",
+      "hint": "He later directed Inception and continued this Batman story with two sequels.",
+      "explanation": "Christopher Nolan's film began a trilogy starring Christian Bale as Batman, followed by The Dark Knight and The Dark Knight Rises.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/Citizen-Kane#:~:text=The%20plot%20of%20_Citizen,magnate%20Charles%20Foster%20Kane"
+          "https://en.wikipedia.org/w/index.php?title=Batman_Begins&oldid=1385269981"
         ],
-        "checkedAt": "2026-11-18T08:39:44.735Z"
+        "checkedAt": "2026-11-18T15:44:30.692Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "622a1c347cc59eab6f94f9f3",
+      "correctAnswer": "Johannes Vermeer",
+      "incorrectAnswers": [
+        "Georges Seurat",
+        "Pablo Picasso",
+        "Jackson Pollock"
+      ],
+      "question": {
+        "text": "Which artist painted \"Girl with a Pearl Earring\"?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "person:artists",
+        "topic:art",
+        "topic:painting"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Another of his best-known works shows a maid pouring milk in a sunlit room.",
+      "explanation": "Johannes Vermeer is also known for The Milkmaid, a quiet domestic scene admired for its careful use of light.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Girl-with-a-Pearl-Earring-by-Vermeer#:~:text=_Girl%20with%20a%20Pearl,and%20a%20pearl%20earring"
+        ],
+        "checkedAt": "2026-11-18T09:21:13.569Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "622a1c3c7cc59eab6f951811",
+      "correctAnswer": "The Reichstag",
+      "incorrectAnswers": [
+        "The Brandenburg Gate",
+        "Charlottenburg Palace",
+        "The Berlin Wall"
+      ],
+      "question": {
+        "text": "Which building in Berlin was burned down In 1933?"
+      },
+      "tags": [
+        "category:history",
+        "category:society-and-culture",
+        "era:1930s",
+        "era:20th-century",
+        "event:disasters",
+        "place:berlin",
+        "place:germany",
+        "place:europe",
+        "place:western-europe",
+        "place:central-europe",
+        "place:landmarks",
+        "topic:politics"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It housed Germany’s parliament, and its fire became a pretext for Nazi repression.",
+      "explanation": "The Reichstag fire of 27 February 1933 was used by the Nazis to suspend civil liberties.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/event/Reichstag-fire#:~:text=Reichstag%20fire%2C%20burning%20of,of%20February%2027%2C%201933"
+        ],
+        "checkedAt": "2026-11-19T00:32:18.239Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "622a1c3b7cc59eab6f9515a7",
+      "correctAnswer": "Two",
+      "incorrectAnswers": [
+        "Five",
+        "Four",
+        "Three"
+      ],
+      "question": {
+        "text": "How many standard bottles of champagne are in a magnum?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "food:drinks",
+        "food:alcoholic-drinks",
+        "food:wine"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "A standard bottle holds 750 mL, while a magnum holds 1.5 liters.",
+      "explanation": "A magnum contains 1.5 liters of champagne, compared with 750 mL in a standard bottle.",
+      "sources": {
+        "urls": [
+          "https://www.decanter.com/learn/wine-bottle-sizes-methuselah-vs-balthazar-440193/#:~:text=In%20wine%20bottle%20sizes%2C,bottle%E2%80%99%2C%20holding%201.5%20litres"
+        ],
+        "checkedAt": "2026-11-19T00:31:22.592Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "6477ba5c550bc819ad646a8a",
+      "correctAnswer": "David Bowie",
+      "incorrectAnswers": [
+        "Elton John",
+        "Freddie Mercury",
+        "Jim Morrison"
+      ],
+      "question": {
+        "text": "Which musician wrote the lyrics 'Am I sitting in a tin can? Far above the world, planet Earth is blue and there's nothing I can do'?"
+      },
+      "tags": [
+        "category:music",
+        "music:david-bowie",
+        "music:song-lyrics",
+        "music:rock"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The lyric comes from a space-themed song about an astronaut called Major Tom.",
+      "explanation": "David Bowie introduced Major Tom in “Space Oddity”; the character returned in his later song “Ashes to Ashes.”",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T20:36:46.389Z"
       }
     },
     {
       "category": "science",
-      "id": "622a1c3e7cc59eab6f95227a",
-      "correctAnswer": "64",
+      "id": "622a1c3a7cc59eab6f951033",
+      "correctAnswer": "Emperor",
       "incorrectAnswers": [
-        "100",
-        "8",
-        "50"
+        "King",
+        "Gentoo",
+        "Adélie"
       ],
       "question": {
-        "text": "What number is the binary 1000000 equal to?"
+        "text": "What is the largest species of penguin?"
       },
       "tags": [
         "category:science",
-        "science:computing",
+        "animal:animals",
+        "animal:birds",
+        "animal:polar-animals",
+        "animal:animal-records"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It breeds on Antarctic sea ice and keeps its egg balanced on its feet through the harsh winter.",
+      "explanation": "The emperor penguin is the largest living penguin and breeds during the Antarctic winter.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/animal/emperor-penguin#:~:text=Emperor%20penguin%2C%20(Aptenodytes%20forsteri)%2C,the%20penguin%20order%20(Sphenisciformes)"
+        ],
+        "checkedAt": "2026-11-18T22:28:28.877Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "64e6533a0b79e5bedd549506",
+      "correctAnswer": "Honolulu",
+      "incorrectAnswers": [
+        "Sacramento",
+        "Annapolis",
+        "Juneau"
+      ],
+      "question": {
+        "text": "Which state capital contains the National Memorial Cemetery of the Pacific, where WWII, Korean War, and Vietnam War dead are buried?"
+      },
+      "tags": [
+        "category:geography",
+        "place:hawaii",
+        "place:united-states",
+        "place:us-states",
+        "place:north-america",
+        "place:americas",
+        "place:oceania",
+        "place:polynesia",
+        "place:pacific-islands",
+        "place:landmarks"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The cemetery sits in Punchbowl Crater on the island of Oahu.",
+      "explanation": "Honolulu is home to the cemetery, also called Punchbowl Cemetery because it sits in the Punchbowl Crater.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-26T10:10:56.042Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "624334cfcfaae40c12961469",
+      "correctAnswer": "A Foal",
+      "incorrectAnswers": [
+        "A Cria",
+        "A Bunny",
+        "A Lamb"
+      ],
+      "question": {
+        "text": "What is the word for a young mule?"
+      },
+      "tags": [
+        "category:science",
+        "animal:animals",
+        "animal:horses",
+        "animal:mammals",
+        "topic:animal-terminology"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The same term is used for a young horse or donkey.",
+      "explanation": "A foal is the young of a horse or donkey. A mule is the hybrid offspring of a male donkey and a female horse.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T11:50:18.365Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "622a1c3c7cc59eab6f951b47",
+      "correctAnswer": "1947",
+      "incorrectAnswers": [
+        "1942",
+        "1950",
+        "1953"
+      ],
+      "question": {
+        "text": "In which year did India gain independence from Britain?"
+      },
+      "tags": [
+        "category:history",
+        "event:decolonisation",
+        "era:1940s",
+        "era:20th-century",
+        "place:india",
+        "place:asia",
+        "place:south-asia",
+        "place:british-empire"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The transfer of power coincided with the partition of British India into India and Pakistan.",
+      "explanation": "India gained independence in 1947 and became a republic in 1950.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/event/British-raj#:~:text=British%20raj%2C%20period%20of,and%20Pakistan%20in%201947"
+        ],
+        "checkedAt": "2026-11-19T00:33:33.834Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "6af74a89034e45b04e31bc79",
+      "correctAnswer": "Water of life",
+      "incorrectAnswers": [
+        "Barley brew",
+        "Golden water",
+        "Fire spirit"
+      ],
+      "question": {
+        "text": "The word \"whisky\" comes from the Gaelic \"uisce beatha\". What does that phrase mean?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "category:society-and-culture",
+        "food:drinks",
+        "food:alcoholic-drinks",
+        "food:spirits",
+        "topic:language",
+        "topic:etymology",
+        "topic:translations"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The phrase is a literal two-word name, not a description of whisky’s color or ingredients.",
+      "explanation": "Uisce beatha was anglicized as “usquebaugh,” which helped give whisky its name. The Gaelic phrase literally translates as “water of life.”",
+      "sources": {
+        "urls": [
+          "https://kids.britannica.com/kids/article/whiskey/76785#:~:text=The%20name%2C%20spelled%20without,meaning%20%E2%80%9Cwater%20of%20life%E2%80%9D)"
+        ],
+        "checkedAt": "2026-11-25T13:02:05.941Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "645cb0ee602ff42ca52fb41a",
+      "correctAnswer": "A glider",
+      "incorrectAnswers": [
+        "A leaper",
+        "A flyer",
+        "A hanger"
+      ],
+      "question": {
+        "text": "What name is often used to refer to a type of flying possum?"
+      },
+      "tags": [
+        "category:science",
+        "animal:animals",
+        "animal:mammals",
+        "animal:australian-wildlife"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "A skin membrane stretching between its limbs lets it cross gaps between trees without wingbeats.",
+      "explanation": "A glider has a membrane of skin between its limbs that lets it travel between trees without powered flight.",
+      "sources": {
+        "urls": [
+          "https://environment.nsw.gov.au/topics/animals-and-plants/native-animals/native-animal-facts/gliding-possums#:~:text=Gliding%20possums%20are%20marsupials,or%20simply%20as%20gliders"
+        ],
+        "checkedAt": "2026-11-19T18:24:22.038Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "622a1c3a7cc59eab6f95104d",
+      "correctAnswer": "Carbon dioxide",
+      "incorrectAnswers": [
+        "Nitrogen",
+        "Oxygen",
+        "Methane"
+      ],
+      "question": {
+        "text": "What is dry ice made of?"
+      },
+      "tags": [
+        "category:science",
+        "science:chemical-compounds",
+        "science:chemistry"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Plants absorb this gas from the air during photosynthesis.",
+      "explanation": "Carbon dioxide is called dry ice because it changes directly from a solid to a gas at ordinary pressure, without melting into a liquid.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/science/dry-ice"
+        ],
+        "checkedAt": "2026-11-18T22:28:34.726Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "6498a5e40752843c0d8aae09",
+      "correctAnswer": "Democratic Republic of the Congo",
+      "incorrectAnswers": [
+        "Nigeria",
+        "Ethiopia",
+        "Egypt"
+      ],
+      "question": {
+        "text": "What is the name of the second-largest country in Africa by area?"
+      },
+      "tags": [
+        "category:geography",
+        "place:africa",
+        "place:central-africa",
+        "place:sub-saharan-africa",
+        "topic:geographical-records"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The equator crosses this vast country, much of which lies within central Africa’s great rainforest basin.",
+      "explanation": "The Democratic Republic of the Congo contains much of the Congo Basin, home to the world's second-largest tropical rainforest.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Democratic-Republic-of-the-Congo"
+        ],
+        "checkedAt": "2026-11-19T22:22:26.914Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "647f9de83a4302a719271649",
+      "correctAnswer": "The Jackson 5",
+      "incorrectAnswers": [
+        "The Osmonds",
+        "The Temptations",
+        "The Supremes"
+      ],
+      "question": {
+        "text": "Which family group had four No. 1 hits in 1970, including 'ABC'?"
+      },
+      "tags": [
+        "category:music",
+        "music:charts",
+        "music:musicians",
+        "music:pop",
+        "music:michael-jackson",
+        "era:1970s",
+        "era:20th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "A Motown brother group was fronted by a young singer who later became the King of Pop.",
+      "explanation": "The Jackson 5’s four 1970 No. 1 hits were “I Want You Back,” “ABC,” “The Love You Save,” and “I’ll Be There.”",
+      "sources": {
+        "urls": [
+          "https://britannica.com/topic/Jackson-Five#:~:text=They%20scored%20four%20consecutive,Be%20There%E2%80%9D%20in%201970"
+        ],
+        "checkedAt": "2026-11-19T22:20:13.371Z"
+      }
+    },
+    {
+      "category": "sport_and_leisure",
+      "id": "694074b01f8f53a6d4021a22",
+      "correctAnswer": "Kubb",
+      "incorrectAnswers": [
+        "Mölkky",
+        "Cornhole",
+        "Boules"
+      ],
+      "question": {
+        "text": "Which traditional Swedish lawn game involves knocking over wooden blocks by throwing wooden batons and is sometimes called 'Viking chess'?"
+      },
+      "tags": [
+        "category:sport-and-leisure",
+        "topic:games-and-toys"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its origins are in Sweden.",
+      "explanation": "Kubb is a Swedish lawn game, nicknamed Viking chess, where teams topple wooden blocks with thrown batons.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-20T20:05:03.178Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "6ac490eca19933666c44d9a3",
+      "correctAnswer": "Lech Walesa",
+      "incorrectAnswers": [
+        "Mikhail Gorbachev",
+        "Nelson Mandela",
+        "Andrei Sakharov"
+      ],
+      "question": {
+        "text": "Which Polish trade union leader won the Nobel Peace Prize?"
+      },
+      "tags": [
+        "category:history",
+        "category:society-and-culture",
+        "person:activists",
+        "event:nobel-prize",
+        "topic:awards-and-honours",
+        "topic:politics"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He became the public face of the Solidarity movement, which began with strikes at the Gdańsk Shipyard.",
+      "explanation": "Lech Walesa helped found Solidarity, Poland’s first independent trade union under communist rule, and received the Nobel Peace Prize in 1983.",
+      "sources": {
+        "urls": [
+          "https://www.nobelprize.org/prizes/peace/1983/summary/#:~:text=The%20Nobel%20Peace%20Prize,human%20rights%20in%20Poland%22"
+        ],
+        "checkedAt": "2026-11-24T21:47:11.445Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "622a1c347cc59eab6f94f97e",
+      "correctAnswer": "The Wind in the Willows",
+      "incorrectAnswers": [
+        "Tinker, Tailor, Soldier, Spy",
+        "The Sun Also Rises",
+        "The Big Sleep"
+      ],
+      "question": {
+        "text": "Which book contains the character 'Toad'?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "topic:literature",
+        "topic:childrens-books",
+        "topic:classic-literature",
+        "topic:british-literature",
+        "topic:fictional-characters"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Kenneth Grahame's classic follows animal friends beside an English river.",
+      "explanation": "The Wind in the Willows is Kenneth Grahame's tale of Mole, Rat, Badger, and the impulsive Toad, whose motorcar craze drives much of the plot.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Mr._Toad&oldid=1365932783#:~:text=Toad%2C%20of%20Toad%20Hall%2C,Willows%20by%20Kenneth%20Grahame"
+        ],
+        "checkedAt": "2026-11-18T08:59:20.967Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "6498aef29acaa77d9ad7c50c",
+      "correctAnswer": "Xenophobia",
+      "incorrectAnswers": [
+        "Acrophobia",
+        "Claustrophobia",
+        "Arachnophobia"
+      ],
+      "question": {
+        "text": "What word refers to the fear of people from other cultures?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "topic:language",
+        "topic:words",
+        "topic:ologies-and-phobias"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its Greek root also appears in words for strangers and foreign things.",
+      "explanation": "Xenophobia combines Greek roots meaning “stranger” and “fear.”",
+      "sources": {
+        "urls": [
+          "https://www.merriam-webster.com/dictionary/xenophobia"
+        ],
+        "checkedAt": "2026-11-19T22:22:30.245Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "625007210d86c8f685d80f16",
+      "correctAnswer": "Strand pasta",
+      "incorrectAnswers": [
+        "Shaped pasta",
+        "Tubular pasta",
+        "Stuffed pasta"
+      ],
+      "question": {
+        "text": "What type of pasta is vermicelli?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "food:pasta"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Like spaghetti, it is long and thin rather than hollow or filled.",
+      "explanation": "Vermicelli is classified as strand pasta because it is formed in long, thin lengths. Its name comes from the Italian word for little worms.",
+      "sources": {
+        "urls": [
+          "https://www.merriam-webster.com/dictionary/vermicelli#:~:text=pasta%20made%20in%20long,in%20diameter%20than%20spaghetti"
+        ],
+        "checkedAt": "2026-11-19T11:51:38.700Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "622a1c3c7cc59eab6f951874",
+      "correctAnswer": "800BC",
+      "incorrectAnswers": [
+        "2000BC",
+        "50BC",
+        "200AD"
+      ],
+      "question": {
+        "text": "When was the Greek alphabet first used?"
+      },
+      "tags": [
+        "category:history",
+        "category:society-and-culture",
+        "topic:alphabets-and-codes",
+        "topic:language",
+        "era:ancient-greece",
+        "era:ancient-world"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It emerged as Greece was coming out of its so-called Dark Age.",
+      "explanation": "Around 800 BC, Greeks adapted the Phoenician script and added signs for vowel sounds, a major feature of their alphabet.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T00:32:27.005Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "622bd109a132132f3511d066",
+      "correctAnswer": "William",
+      "incorrectAnswers": [
+        "Robert",
+        "Harold",
+        "Alfred"
+      ],
+      "question": {
+        "text": "Who was the first Norman King of England?"
+      },
+      "tags": [
+        "category:history",
+        "person:william-the-conqueror",
+        "person:monarchs",
+        "event:norman-conquest",
+        "era:middle-ages",
+        "era:11th-century",
+        "topic:british-history",
+        "place:england",
+        "place:united-kingdom",
+        "place:europe",
+        "place:british-isles"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He was Duke of Normandy before crossing the Channel to claim the English crown.",
+      "explanation": "William the Conqueror was crowned after his victory at Hastings in 1066, beginning Norman rule in England.",
+      "sources": {
+        "urls": [
+          "https://www.historyextra.com/period/norman/duke-william-of-normandy-william-the-conqueror-life-reign-death#:~:text=William%20the%20Conqueror%20was,and%20relationship%20with%20Europe"
+        ],
+        "checkedAt": "2026-11-19T08:11:05.915Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "622a1c377cc59eab6f9504ce",
+      "correctAnswer": "prehistoric people and human origins",
+      "incorrectAnswers": [
+        "ancient languages",
+        "trash and refuse",
+        "crime scenes"
+      ],
+      "question": {
+        "text": "What is Paleoanthropology the study of?"
+      },
+      "tags": [
+        "category:science",
+        "science:biology",
+        "science:evolution",
+        "science:palaeontology",
+        "topic:ologies-and-phobias",
+        "era:prehistory"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Fossil skulls and other ancient remains are key evidence in this field.",
+      "explanation": "Paleoanthropology uses fossils and archaeological evidence to investigate the evolutionary past of our species.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/science/paleoanthropology#:~:text=paleoanthropology%2C%20interdisciplinary%20branch%20of,development%20of%20early%20humans"
+        ],
+        "checkedAt": "2026-11-18T16:59:04.865Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "622a1c377cc59eab6f950529",
+      "correctAnswer": "old age",
+      "incorrectAnswers": [
+        "life",
+        "the nature of values and value judgements",
+        "ticks and mites"
+      ],
+      "question": {
+        "text": "What is Gerontology the study of?"
+      },
+      "tags": [
+        "category:science",
+        "science:biology",
+        "science:medicine",
+        "topic:ologies-and-phobias"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The term shares its root with geriatric, a branch of medicine.",
+      "explanation": "Gerontology draws on biology, psychology, and sociology to understand the changes and needs associated with later life.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Gerontology&oldid=1380216417#:~:text=Gerontology%20is%20the%20science,and%20the%20aging%20process"
+        ],
+        "checkedAt": "2026-11-18T16:59:22.047Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "63bc3fa70e893d6e5a6a0fd3",
+      "correctAnswer": "Canelé",
+      "incorrectAnswers": [
+        "Strudel",
+        "Kringle",
+        "Cannoli"
+      ],
+      "question": {
+        "text": "Which of these is a small French pastry flavored with rum and vanilla with a soft and tender custard center and a dark, thick caramelized crust?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "food:baking",
+        "food:desserts",
+        "food:french-cuisine",
+        "food:world-cuisine",
+        "place:france",
+        "place:europe",
+        "place:western-europe"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It is traditionally baked in small fluted molds, giving its dark crust a ridged shape.",
+      "explanation": "Canelé is closely associated with Bordeaux; its name refers to its fluted shape.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T16:25:06.635Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "64e6fd230b79e5bedd55c86a",
+      "correctAnswer": "The Good Earth",
+      "incorrectAnswers": [
+        "The Joy Luck Club",
+        "Wild Swans",
+        "Gone with the Wind"
+      ],
+      "question": {
+        "text": "Which Pearl S. Buck novel was the best-selling novel in the United States in 1932?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "category:general-knowledge",
+        "person:authors",
+        "topic:literature",
+        "topic:american-literature",
+        "era:1930s",
+        "era:20th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its story follows Wang Lung, a Chinese farmer, and his family through hardship and changing fortunes.",
+      "explanation": "The Good Earth also won the Pulitzer Prize for the Novel in 1932.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-20T14:35:57.286Z"
+      }
+    },
+    {
+      "category": "sport_and_leisure",
+      "id": "622a1c367cc59eab6f9500b2",
+      "correctAnswer": "100 meters",
+      "incorrectAnswers": [
+        "Long jump",
+        "Shot put",
+        "400 meters"
+      ],
+      "question": {
+        "text": "Which event comes first in the decathlon?"
+      },
+      "tags": [
+        "category:sport-and-leisure",
+        "sport:athletics",
+        "sport:sports",
+        "sport:sports-rules-and-terms"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The decathlon opens with a straight sprint before athletes move on to field events.",
+      "explanation": "The 100 meters starts the decathlon. The long jump and shot put come later, while the 400 meters closes the first day.",
+      "sources": {
+        "urls": [
+          "https://worldathletics.org/disciplines/combined-event/decathlon#:~:text=The%20decathlon%20begins%20with%20a%20100%20metres%20sprint"
+        ],
+        "checkedAt": "2026-11-18T14:43:07.513Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "639898405c9a75021f31046c",
+      "correctAnswer": "Fermentation",
+      "incorrectAnswers": [
+        "Distillation",
+        "Oxidation",
+        "Clarification"
+      ],
+      "question": {
+        "text": "What is the process used to convert grape juice into wine called?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "category:science",
+        "food:wine",
+        "food:alcoholic-drinks",
+        "food:drinks",
+        "science:biology",
+        "science:chemistry",
+        "science:microbiology"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Yeast consumes the grape sugars and produces alcohol and carbon dioxide.",
+      "explanation": "Fermentation is the action of yeast turning grape sugars into alcohol, with carbon dioxide released as a byproduct.",
+      "sources": {
+        "urls": [
+          "https://www.merriam-webster.com/dictionary/fermentation#:~:text=Pasteur%20proved%20that%20microorganisms,grape%20juice%20into%20wine"
+        ],
+        "checkedAt": "2026-11-19T16:23:10.454Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "622a1c367cc59eab6f950257",
+      "correctAnswer": "Tonic Water",
+      "incorrectAnswers": [
+        "Lemonade",
+        "Rum",
+        "Cream Soda"
+      ],
+      "question": {
+        "text": "Which drink was created when Indian army officers added quinine to soda water to help fight malaria?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "food:drinks",
+        "food:soft-drinks"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its bitter taste made it a popular mixer for gin.",
+      "explanation": "Tonic water gets its distinctive bitterness from quinine, but modern servings contain much less quinine than medicinal doses.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Tonic_water&oldid=1385912871#:~:text=In%20early%2019th%20century,taste%2C%20creating%20tonic%20water"
+        ],
+        "checkedAt": "2026-11-18T15:44:54.795Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "646089e1de964ebc39016c91",
+      "correctAnswer": "4",
+      "incorrectAnswers": [
+        "3",
+        "5",
+        "1"
+      ],
+      "question": {
+        "text": "Which of these numbers is not a factor of 15?"
+      },
+      "tags": [
+        "category:science",
+        "category:general-knowledge",
         "science:mathematics",
         "science:numbers"
       ],
@@ -55,911 +930,39 @@
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Binary place values double as you move left, starting with 1 at the far right.",
-      "explanation": "64 is 2⁶, so its binary form has a 1 in the 2⁶ place and zeros in every lower place.",
+      "hint": "Since 15 is odd, an even number greater than 2 cannot divide it evenly.",
+      "explanation": "Four does not divide 15 evenly; the quotient is 3 with a remainder of 3.",
       "sources": {
         "urls": [],
-        "checkedAt": "2026-11-19T08:10:38.852Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "625740db9da29df7b05f73fd",
-      "correctAnswer": "Monsters, Inc.",
-      "incorrectAnswers": [
-        "Metropolis",
-        "Into the Wild",
-        "The Green Mile"
-      ],
-      "question": {
-        "text": "Name the movie that matches the following plot summary: 'In order to power the city, beasts have to scare children so that they scream.'"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:film-plots",
-        "topic:animated-films",
-        "topic:comedy",
-        "org:disney",
-        "org:pixar"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Sulley, a towering blue creature, is the company’s top scarer.",
-      "explanation": "Monsters, Inc. is a Pixar animated film in which Mike and Sulley form a bond with a human child named Boo.",
-      "sources": {
-        "urls": [
-          "https://www.wired.com/2001/11/monsters-inc-used-monster-tools/"
-        ],
-        "checkedAt": "2026-11-19T13:13:03.160Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c397cc59eab6f950ce4",
-      "correctAnswer": "Queen",
-      "incorrectAnswers": [
-        "Led Zeppelin",
-        "The Who",
-        "Pink Floyd"
-      ],
-      "question": {
-        "text": "Which British rock band released the song 'Under Pressure'?"
-      },
-      "tags": [
-        "category:music",
-        "music:queen",
-        "music:rock",
-        "music:duets-and-collaborations"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "David Bowie joined the band on this hit, whose bass line became instantly recognizable.",
-      "explanation": "Queen and David Bowie collaborated on the 1981 single; its distinctive bass line later featured in Vanilla Ice’s “Ice Ice Baby.”",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T18:10:08.234Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c357cc59eab6f94fe98",
-      "correctAnswer": "Rihanna",
-      "incorrectAnswers": [
-        "Beyoncé",
-        "Alicia Keys",
-        "Ciara"
-      ],
-      "question": {
-        "text": "Which singer released the song 'SOS'?"
-      },
-      "tags": [
-        "category:music",
-        "music:rihanna",
-        "music:pop"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The Barbadian singer also had hits with “Umbrella” and “Diamonds.”",
-      "explanation": "Rihanna’s “SOS” samples the 1981 Soft Cell hit “Tainted Love.”",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=SOS_%28Rihanna_song%29&oldid=1384418613#:~:text=%22SOS%22%20is%20a%20song,Girl%20Like%20Me%20(2006)"
-        ],
-        "checkedAt": "2026-11-18T14:41:22.327Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "64fb5b33717513cb7919040b",
-      "correctAnswer": "Alabama Shakes",
-      "incorrectAnswers": [
-        "The Black Keys",
-        "Gary Clark Jr.",
-        "Tedeschi Trucks Band"
-      ],
-      "question": {
-        "text": "Which blues-rock band, fronted by Brittany Howard, released the 2012 album \"Boys & Girls\"?"
-      },
-      "tags": [
-        "category:music",
-        "era:2010s",
-        "era:21st-century",
-        "music:albums",
-        "music:blues",
-        "music:rock",
-        "music:musicians"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Their breakout hit was the Grammy-nominated song “Hold On.”",
-      "explanation": "Alabama Shakes received a Best New Artist nomination at the 2013 Grammy Awards.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Alabama-Shakes#:~:text=The%20band%20released%20two,on%20a%20solo%20career"
-        ],
-        "checkedAt": "2026-11-20T14:36:41.903Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "625fd752dc0dd3b72da64d33",
-      "correctAnswer": "1992",
-      "incorrectAnswers": [
-        "1988",
-        "1996",
-        "2000"
-      ],
-      "question": {
-        "text": "Aladdin was released in which year?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:animated-films",
-        "topic:fantasy",
-        "org:disney",
-        "era:1990s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The film came during Disney's early-1990s animation renaissance.",
-      "explanation": "Aladdin was released in 1992 and features Robin Williams as the Genie; Williams improvised many of the character’s lines.",
-      "sources": {
-        "urls": [
-          "https://www.loc.gov/exhibits/music-and-animation/aladdin-1992.html#:~:text=Aladdin%20was%20the%20most,and%20%24504%20million%20worldwide"
-        ],
-        "checkedAt": "2026-11-19T13:14:01.448Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "622a1c3c7cc59eab6f951ab5",
-      "correctAnswer": "Boston Tea Party",
-      "incorrectAnswers": [
-        "Philadelphia Tea Mutiny",
-        "New York Tea Rebellion",
-        "Virginia Tea Decision"
-      ],
-      "question": {
-        "text": "Leading to the American War of Independence, what was the incident in which tea was dumped into a harbor?"
-      },
-      "tags": [
-        "category:history",
-        "event:american-revolution",
-        "event:revolutions",
-        "event:battles",
-        "topic:american-history",
-        "topic:military",
-        "topic:politics",
-        "era:18th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The protest took place in the harbor of Massachusetts’ capital.",
-      "explanation": "The Boston Tea Party was a protest against British taxation, with colonists boarding ships and throwing tea into the harbor.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/event/Boston-Tea-Party#:~:text=Boston%20Tea%20Party%2C%20(December,disguised%20as%20Mohawk%20Indians"
-        ],
-        "checkedAt": "2026-11-19T00:33:20.466Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "625740249da29df7b05f73c7",
-      "correctAnswer": "After two male musicians witness a murder, they flee in an all-female band disguised as women.",
-      "incorrectAnswers": [
-        "A high school student is sent thirty years into the past in a time-traveling car.",
-        "A freed slave sets out to rescue his wife from a brutal plantation-owner.",
-        "A girl with her own sense of justice decides to help those around her and discovers love."
-      ],
-      "question": {
-        "text": "What is the plot of the movie Some Like It Hot?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:classic-hollywood",
-        "topic:comedy"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Marilyn Monroe stars alongside Tony Curtis and Jack Lemmon in this classic comedy.",
-      "explanation": "Some Like It Hot follows two male musicians who witness a murder and escape by disguising themselves as women to join an all-female band. Marilyn Monroe plays the band’s singer, Sugar Kane.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Some-Like-It-Hot"
-        ],
-        "checkedAt": "2026-11-19T13:12:47.514Z"
+        "checkedAt": "2026-11-19T18:25:26.180Z"
       }
     },
     {
       "category": "science",
-      "id": "645b9ebcf09106226db23570",
-      "correctAnswer": "Centigrade",
+      "id": "64e6fd970b79e5bedd55c8b0",
+      "correctAnswer": "comets",
       "incorrectAnswers": [
-        "Fahrenheit",
-        "Kelvin",
-        "Rankine"
+        "asteroids",
+        "meteors",
+        "satellites"
       ],
       "question": {
-        "text": "What is the other name for the Celsius temperature scale, meaning \"divided into one hundred parts\"?"
+        "text": "What are Kohoutek and Shoemaker-Levy 9 examples of?"
       },
       "tags": [
         "category:science",
-        "science:physics",
-        "science:units-of-measurement"
+        "science:astronomy",
+        "science:solar-system"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Its name comes from Latin roots meaning “hundred” and “steps.”",
-      "explanation": "Centigrade refers to the 100-degree interval between water’s freezing and boiling points at standard atmospheric pressure.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/technology/Celsius-temperature-scale#:~:text=Invented%20in%201742%20by,between%20the%20defined%20points"
-        ],
-        "checkedAt": "2026-11-19T18:23:22.826Z"
-      }
-    },
-    {
-      "category": "general_knowledge",
-      "id": "622a1c3d7cc59eab6f951c67",
-      "correctAnswer": "12",
-      "incorrectAnswers": [
-        "11",
-        "10",
-        "9"
-      ],
-      "question": {
-        "text": "In the Christmas song 'The Twelve Days of Christmas', how many drummers are drumming?"
-      },
-      "tags": [
-        "category:music",
-        "category:society-and-culture",
-        "event:christmas",
-        "event:holidays-and-festivals",
-        "topic:customs-and-traditions"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The cumulative gift list ends with them, after the pipers and lords.",
-      "explanation": "There are 12 drummers drumming. The song’s gifts accumulate over the twelve days, with each day adding a new gift to the list.",
-      "sources": {
-        "urls": [
-          "https://genius.com/Relient-k-12-days-of-christmas-lyrics"
-        ],
-        "checkedAt": "2026-11-19T08:10:18.765Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "6498a3c00752843c0d8aadfc",
-      "correctAnswer": "Rotten Tomatoes",
-      "incorrectAnswers": [
-        "IMDb",
-        "Metacritic",
-        "Fandango"
-      ],
-      "question": {
-        "text": "What movie and TV rating site uses a green splat icon to denote a bad review?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:film-and-tv",
-        "category:general-knowledge",
-        "topic:film",
-        "topic:television",
-        "topic:symbols-and-signs"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its review symbols use produce imagery, with a splat marking unfavorable scores.",
-      "explanation": "Rotten Tomatoes' Tomatometer shows the share of professional reviews that are positive rather than averaging their star ratings.",
+      "hint": "One became famous when its fragments struck Jupiter in 1994.",
+      "explanation": "Shoemaker-Levy 9 broke into pieces that collided with Jupiter in 1994, while Kohoutek was another comet observed from Earth.",
       "sources": {
         "urls": [],
-        "checkedAt": "2026-11-19T22:22:25.368Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "636a5257990390307063f38e",
-      "correctAnswer": "Because the Night",
-      "incorrectAnswers": [
-        "Let's Spend the Night Together",
-        "Borderline",
-        "Nobody's Fault But Mine"
-      ],
-      "question": {
-        "text": "Which song, originally recorded by Patti Smith, was later covered by Bruce Springsteen?"
-      },
-      "tags": [
-        "category:music",
-        "music:cover-versions",
-        "music:musicians",
-        "music:rock"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Smith's version appeared on her album Easter; Springsteen co-wrote it.",
-      "explanation": "Because the Night began as music Springsteen had written; Patti Smith added lyrics, and her recording became a hit before Springsteen released his own version.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T14:26:02.252Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c387cc59eab6f950bbc",
-      "correctAnswer": "Aerosmith",
-      "incorrectAnswers": [
-        "Poison",
-        "Mötley Crüe",
-        "Def Leppard"
-      ],
-      "question": {
-        "text": "Which American rock band released the song 'I Don't Want to Miss a Thing'?"
-      },
-      "tags": [
-        "category:music",
-        "music:musicians",
-        "music:rock",
-        "music:heavy-metal"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its lead singer's daughter starred in Armageddon, the film for which this power ballad was recorded.",
-      "explanation": "Aerosmith recorded the song for Armageddon, and it became the band's first number-one single in the United States.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T18:09:08.923Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c387cc59eab6f950bb0",
-      "correctAnswer": "Simon & Garfunkel",
-      "incorrectAnswers": [
-        "The Everly Brothers",
-        "The Righteous Brothers",
-        "Hall & Oates"
-      ],
-      "question": {
-        "text": "Which American music duo released the song 'The Sound of Silence'?"
-      },
-      "tags": [
-        "category:music",
-        "music:folk",
-        "music:musicians"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The folk-rock pair behind Mrs. Robinson also recorded Bridge over Troubled Water.",
-      "explanation": "Simon & Garfunkel first released the song as an acoustic recording; a later version with electric instrumentation became a hit.",
-      "sources": {
-        "urls": [
-          "https://www.smithsonianmag.com/arts-culture/sound-silence-surprise-hit-180957672"
-        ],
-        "checkedAt": "2026-11-18T18:09:06.855Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "6293ec027f41d6338b96eed0",
-      "correctAnswer": "George Washington",
-      "incorrectAnswers": [
-        "Abraham Lincoln",
-        "Gerald Ford",
-        "John Tyler"
-      ],
-      "question": {
-        "text": "Which influential US president was a leader of the forces during American Revolution?"
-      },
-      "tags": [
-        "category:history",
-        "category:society-and-culture",
-        "topic:american-history",
-        "topic:politics",
-        "event:american-revolution",
-        "person:george-washington",
-        "person:us-presidents",
-        "person:military-leaders",
-        "place:united-states",
-        "place:north-america",
-        "place:americas",
-        "era:18th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "His portrait appears on the one-dollar bill and the quarter.",
-      "explanation": "George Washington's surprise attack at Trenton after crossing the Delaware helped revive the Continental Army's fortunes.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/George-Washington"
-        ],
-        "checkedAt": "2026-11-19T14:25:09.045Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "64746af65a4c31088dd9cff6",
-      "correctAnswer": "The Miata",
-      "incorrectAnswers": [
-        "The Mustang",
-        "The Camaro",
-        "The Corvette"
-      ],
-      "question": {
-        "text": "What is the name of the sports car introduced by Mazda in 1989?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:general-knowledge",
-        "topic:cars-and-motoring",
-        "topic:transport",
-        "org:car-manufacturers",
-        "org:companies",
-        "org:brands",
-        "era:1980s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It is a lightweight two-seat roadster inspired by classic British sports cars.",
-      "explanation": "The Miata was designed to offer the nimble, simple driving feel associated with classic British roadsters.",
-      "sources": {
-        "urls": [
-          "https://latimes.com/archives/la-xpm-1989-02-09-fi-3340-story.html#:~:text=Mazda%20Motor%20Corp.%20today,other%20Japanese%20car%20makers"
-        ],
-        "checkedAt": "2026-11-19T20:36:19.025Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "6488def050a27f7378a91df5",
-      "correctAnswer": "Governor",
-      "incorrectAnswers": [
-        "President",
-        "Mayor",
-        "Senator"
-      ],
-      "question": {
-        "text": "What is the title of the chief executive of a US state?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "topic:politics",
-        "topic:us-politics",
-        "topic:occupations"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This elected leader heads the executive branch within one state, not the nation.",
-      "explanation": "Governors lead their states' executive branches and can often veto bills passed by state legislatures.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T22:21:40.247Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "646089a2de964ebc39016c58",
-      "correctAnswer": "Diamonds",
-      "incorrectAnswers": [
-        "Gold",
-        "Coal",
-        "Iron"
-      ],
-      "question": {
-        "text": "What did the De Beers Mining Company, established in 1880, mine?"
-      },
-      "tags": [
-        "category:general-knowledge",
-        "category:society-and-culture",
-        "category:science",
-        "org:companies",
-        "topic:business",
-        "science:minerals-and-gemstones"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its sparkling gemstones are commonly set in engagement rings.",
-      "explanation": "De Beers became a major force in the global diamond trade and popularized the slogan “A Diamond Is Forever.”",
-      "sources": {
-        "urls": [
-          "https://www.cambridge.org/core/journals/business-history-review/article/abs/technology-capital-and-consolidation-the-performance-of-de-beers-mining-company-limited-18801889/CCEE792757A32B41427C1F41E2C674BC#:~:text=drawing%20on%20primary%20records,company%20in%20the%201880s"
-        ],
-        "checkedAt": "2026-11-19T18:25:17.308Z"
-      }
-    },
-    {
-      "category": "general_knowledge",
-      "id": "645b69d8f09106226db23569",
-      "correctAnswer": "Library of Congress",
-      "incorrectAnswers": [
-        "The British Library",
-        "The New York Public Library",
-        "The Vatican Library"
-      ],
-      "question": {
-        "text": "What is the world's largest library, with over 115 million volumes on 532 miles of bookshelves?"
-      },
-      "tags": [
-        "category:general-knowledge",
-        "category:arts-and-literature",
-        "place:landmarks",
-        "place:washington-dc",
-        "place:united-states",
-        "place:north-america",
-        "place:americas",
-        "place:mid-atlantic"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It was established to support the research needs of the U.S. legislature.",
-      "explanation": "The Library of Congress serves lawmakers and the public, with collections that include maps, manuscripts, photographs, and recordings as well as books.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T18:23:21.413Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "625698eb9da29df7b05f72a6",
-      "correctAnswer": "Brie Larson",
-      "incorrectAnswers": [
-        "Zoe Saldana",
-        "Karen Gillan",
-        "Hayley Atwell"
-      ],
-      "question": {
-        "text": "The role of Captain Marvel in the Marvel Cinematic Universe is played by which actor?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "category:society-and-culture",
-        "person:actors",
-        "topic:film",
-        "topic:fictional-characters",
-        "topic:superheroes",
-        "work:marvel",
-        "work:marvel-cinematic-universe"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "She won an Academy Award for playing a captive mother in Room.",
-      "explanation": "Brie Larson won the Academy Award for Best Actress for Room.",
-      "sources": {
-        "urls": [
-          "https://britannica.com/question/What-character-did-Brie-Larson-play-in-the-Marvel-Cinematic-Universe"
-        ],
-        "checkedAt": "2026-11-19T13:12:15.550Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c347cc59eab6f94fb8d",
-      "correctAnswer": "\"Fergalicious\" by Fergie and will.i.am.",
-      "incorrectAnswers": [
-        "\"Let's Go Crazy\" by Prince and The Revolution",
-        "\"Old Man\" by Neil Young",
-        "\"All Star\" by Smash Mouth"
-      ],
-      "question": {
-        "text": "Which song begins with the lyrics: \"Listen up, y'all, 'cause this is it, the beat that I'm bangin' is de-li-cious.\"?"
-      },
-      "tags": [
-        "category:music",
-        "music:song-lyrics",
-        "music:pop",
-        "music:musicians",
-        "music:duets-and-collaborations"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The lead singer also performed with the group behind “Where Is the Love?”",
-      "explanation": "Fergalicious was released as a single from Fergie’s debut solo album, The Dutchess, and features will.i.am.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-21T15:03:53.358Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "65056e5b7a97013de78b52c5",
-      "correctAnswer": "Manhattan Project",
-      "incorrectAnswers": [
-        "Operation Overlord",
-        "Operation Paperclip",
-        "Operation Downfall"
-      ],
-      "question": {
-        "text": "Which project developed the first atomic bombs during World War II?"
-      },
-      "tags": [
-        "category:history",
-        "category:science",
-        "event:world-war-ii",
-        "era:1940s",
-        "era:20th-century",
-        "topic:military",
-        "topic:american-history",
-        "science:atoms-and-particles"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Los Alamos, Oak Ridge, and Hanford were among its major research and production sites.",
-      "explanation": "The Manhattan Project brought together scientists and engineers to develop the weapons used against Hiroshima and Nagasaki in 1945.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Manhattan_Project&oldid=1384063802#:~:text=The%20Manhattan%20Project%20was,the%20first%20nuclear%20weapons",
-          "https://www.energy.gov/lm/manhattan-project-background-information-and-preservation-work#:~:text=Department%20of%20Energy%20(DOE),the%20first%20atomic%20bomb"
-        ],
-        "checkedAt": "2026-11-20T14:37:24.037Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "6b1ce493aa9b7457dfa0aa39",
-      "correctAnswer": "Seychelles",
-      "incorrectAnswers": [
-        "Mauritius",
-        "Comoros",
-        "Cape Verde"
-      ],
-      "question": {
-        "text": "Which island nation is the smallest country in Africa by land area?"
-      },
-      "tags": [
-        "category:geography",
-        "category:general-knowledge",
-        "topic:geographical-records",
-        "place:africa",
-        "place:eastern-africa",
-        "place:sub-saharan-africa",
-        "place:indian-ocean-islands"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This archipelago lies in the Indian Ocean, northeast of Madagascar.",
-      "explanation": "Seychelles is an archipelago of 115 islands, and its capital, Victoria, is on the largest island, Mahé.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-12-12T09:01:52.954Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "6aa248adee4e8e02638ed332",
-      "correctAnswer": "Oliver Hazard Perry",
-      "incorrectAnswers": [
-        "John Paul Jones",
-        "Horatio Nelson",
-        "Stephen Decatur"
-      ],
-      "question": {
-        "text": "Which US naval commander reported 'We have met the enemy and they are ours' after defeating a British fleet on Lake Erie in 1813?"
-      },
-      "tags": [
-        "category:history",
-        "era:19th-century",
-        "event:battles",
-        "person:military-leaders",
-        "topic:american-history",
-        "topic:military"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He transferred from the battered USS Lawrence to the USS Niagara during the battle.",
-      "explanation": "Oliver Hazard Perry rowed from the disabled USS Lawrence to the USS Niagara under fire and continued the fight.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/Oliver-Hazard-Perry#:~:text=Oliver%20Hazard%20Perry%20(born,the%20War%20of%201812"
-        ],
-        "checkedAt": "2026-11-24T19:12:42.428Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "63a039c5c7d86251f9b65cb2",
-      "correctAnswer": "American Revolutionary War",
-      "incorrectAnswers": [
-        "American Civil War",
-        "World War I",
-        "World War II"
-      ],
-      "question": {
-        "text": "Which of these wars was fought to gain independence from Great Britain?"
-      },
-      "tags": [
-        "category:history",
-        "category:society-and-culture",
-        "event:american-revolution",
-        "event:revolutions",
-        "topic:american-history",
-        "topic:military",
-        "topic:politics",
-        "place:united-states",
-        "place:north-america",
-        "place:americas",
-        "era:18th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The conflict followed colonial protests over taxation and ended with the colonies forming a new nation.",
-      "explanation": "The American Revolutionary War ended with Britain recognizing the independence of the thirteen colonies in the Treaty of Paris.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T16:24:14.835Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94fac4",
-      "correctAnswer": "Leonardo DiCaprio",
-      "incorrectAnswers": [
-        "Bryan Cranston",
-        "Matt Damon",
-        "Michael Fassbender"
-      ],
-      "question": {
-        "text": "Who won the 2015 Academy Award for Best Leading Actor for playing the role of Hugh Glass in The Revenant?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "event:academy-awards",
-        "topic:awards-and-honours",
-        "topic:film",
-        "person:leonardo-dicaprio",
-        "era:2010s",
-        "era:21st-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This performance finally earned him his first competitive Oscar after several acting nominations.",
-      "explanation": "Leonardo DiCaprio's win was his first competitive Academy Award; he had previously received several acting nominations.",
-      "sources": {
-        "urls": [
-          "https://theguardian.com/film/2016/feb/29/leonardo-dicaprio-wins-best-actor-oscar-for-the-revenant#:~:text=Leonardo%20DiCaprio%20finally%20wins,for%20I%C3%B1%C3%A1rritu%E2%80%99s%20The%20Revenant"
-        ],
-        "checkedAt": "2026-11-18T10:16:23.913Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "645cb162602ff42ca52fb436",
-      "correctAnswer": "Set them free",
-      "incorrectAnswers": [
-        "Put a ring on them",
-        "Hold them tight",
-        "Never let them go"
-      ],
-      "question": {
-        "text": "What does the singer Sting suggest you should do if you love somebody?"
-      },
-      "tags": [
-        "category:music",
-        "music:musicians",
-        "music:song-lyrics",
-        "music:pop"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The song presents love as the opposite of possessiveness.",
-      "explanation": "“Set Them Free” was the lead single from Sting's debut solo album, The Dream of the Blue Turtles.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T18:24:36.894Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "639898435c9a75021f31046e",
-      "correctAnswer": "Sparkling wine contains carbon dioxide",
-      "incorrectAnswers": [
-        "Sparkling wine contains more alcohol",
-        "Sparkling wine contains more oxygen",
-        "Sparkling wine contains grape skins"
-      ],
-      "question": {
-        "text": "What is the main difference between sparkling and still wine?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "food:wine",
-        "food:drinks"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The dissolved gas that makes soda fizzy creates bubbles in the wine.",
-      "explanation": "Sparkling wine contains carbon dioxide, which forms bubbles as it escapes from the wine.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/wine/Aging-and-bottling#:~:text=Wines%20containing%20excess%20carbon,are%20called%20sparkling%20wines"
-        ],
-        "checkedAt": "2026-11-19T16:23:11.146Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "645ab47d158db1bd1779f1bd",
-      "correctAnswer": "Safety",
-      "incorrectAnswers": [
-        "Sharp",
-        "Smooth",
-        "Bright"
-      ],
-      "question": {
-        "text": "What adjective is attached to both Gustave Pasch's match and Walter Hunt's pin?"
-      },
-      "tags": [
-        "category:general-knowledge",
-        "topic:words"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The match uses a specially prepared striking surface, and the pin secures fabric with a clasp.",
-      "explanation": "Safety matches keep key chemicals apart until striking, while a safety pin's clasp covers its sharp point.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T18:23:12.573Z"
+        "checkedAt": "2026-11-20T14:36:10.626Z"
       }
     }
   ]
