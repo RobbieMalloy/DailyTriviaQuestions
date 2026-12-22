@@ -1,24 +1,421 @@
 {
-  "gameDate": "2026-12-21",
+  "gameDate": "2026-12-22",
   "difficulty": "hard",
   "results": [
     {
-      "category": "sport_and_leisure",
-      "id": "622a1c377cc59eab6f95045b",
-      "correctAnswer": "Pong",
+      "category": "film_and_tv",
+      "id": "625fd736dc0dd3b72da64d2b",
+      "correctAnswer": "2001",
       "incorrectAnswers": [
-        "Space Invaders",
-        "Pacman",
-        "Tetris"
+        "1992",
+        "1995",
+        "1998"
       ],
       "question": {
-        "text": "What arcade game became a hit in 1973?"
+        "text": "In which year was Monsters, Inc. first released in the cinema?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "topic:animated-films",
+        "org:disney",
+        "org:pixar",
+        "era:2000s",
+        "era:21st-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Pixar released it after Toy Story 2 and before Finding Nemo.",
+      "explanation": "Monsters, Inc. was Pixar’s fourth feature-length film and introduced the monster duo Sulley and Mike Wazowski.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Monsters-Inc#:~:text=Monsters%2C%20Inc.%20is%20a,by%20Pixar%20Animation%20Studios"
+        ],
+        "checkedAt": "2026-11-19T13:13:59.120Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "622a1c367cc59eab6f950403",
+      "correctAnswer": "The Crimean War",
+      "incorrectAnswers": [
+        "World War I",
+        "World War II",
+        "Russian Civil War"
+      ],
+      "question": {
+        "text": "The Charge of the Light Brigade took place during which war?"
+      },
+      "tags": [
+        "category:history",
+        "event:crimean-war",
+        "event:battles",
+        "topic:military",
+        "era:19th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The 1854 cavalry charge occurred in a conflict fought around the Black Sea against Russia.",
+      "explanation": "The Crimean War’s Charge of the Light Brigade took place at the Battle of Balaclava; a mistaken order sent British cavalry into a heavily defended position.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-01T00:00:00.000Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "625fd755dc0dd3b72da64d34",
+      "correctAnswer": "1991",
+      "incorrectAnswers": [
+        "1983",
+        "1987",
+        "1995"
+      ],
+      "question": {
+        "text": "In which year was Beauty and the Beast released?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "org:disney",
+        "topic:film",
+        "topic:animated-films",
+        "era:1990s",
+        "era:20th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It arrived near the start of Disney's celebrated run of animated hits in the early 1990s.",
+      "explanation": "Beauty and the Beast was released in 1991 and became the first animated feature nominated for the Academy Award for Best Picture.",
+      "sources": {
+        "urls": [
+          "https://www.ebsco.com/research-starters/film/beauty-and-beast-film#:~:text=%22Beauty%20and%20the%20Beast%22,first%20released%20in%201991"
+        ],
+        "checkedAt": "2026-11-19T13:14:01.781Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "622a1c387cc59eab6f9508ce",
+      "correctAnswer": "Laos",
+      "incorrectAnswers": [
+        "Malaysia",
+        "Singapore",
+        "Brunei"
+      ],
+      "question": {
+        "text": "Which of these countries borders Cambodia?"
+      },
+      "tags": [
+        "category:geography",
+        "topic:borders",
+        "place:asia",
+        "place:southeast-asia"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The landlocked country directly north of Cambodia has Vientiane as its capital.",
+      "explanation": "Laos is landlocked and shares its southern border with Cambodia along the Mekong River.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Cambodia#:~:text=Cambodia%2C%20about%20one%2Dthird%20the,the%20Gulf%20of%20Thailand"
+        ],
+        "checkedAt": "2026-11-18T17:00:53.310Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "6233857b62eaad73716a8c73",
+      "correctAnswer": "Hartford",
+      "incorrectAnswers": [
+        "Belford",
+        "Scranton",
+        "Bellaclaire"
+      ],
+      "question": {
+        "text": "What U.S city is known as Insurance City?"
+      },
+      "tags": [
+        "category:geography",
+        "topic:nicknames",
+        "place:cities",
+        "place:united-states",
+        "place:north-america",
+        "place:americas",
+        "place:new-england"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Connecticut's capital has long been a major center for the insurance industry.",
+      "explanation": "Hartford is also commonly called the Insurance Capital of the World, reflecting its concentration of insurers.",
+      "sources": {
+        "urls": [
+          "https://kids.britannica.com/students/article/Hartford/274785#:~:text=Many%20insurance%20firms%20have,often%20called%20Insurance%20City"
+        ],
+        "checkedAt": "2026-11-19T08:46:03.492Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "622a1c3e7cc59eab6f9522eb",
+      "correctAnswer": "Butterflies and moths",
+      "incorrectAnswers": [
+        "Beetles",
+        "Dragonflies",
+        "Bees and wasps"
+      ],
+      "question": {
+        "text": "Which order of insects is called Lepidoptera?"
+      },
+      "tags": [
+        "category:science",
+        "animal:animals",
+        "animal:insects",
+        "animal:invertebrates",
+        "animal:taxonomy",
+        "science:biology"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Their wings are covered with tiny overlapping scales.",
+      "explanation": "Butterflies and moths make up the order Lepidoptera, a name derived from Greek words for “scale” and “wing,” referring to the scales on their wings.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/animal/lepidopteran#:~:text=Lepidoptera%2C%20(order%20Lepidoptera)%2C%20insect,butterflies%2C%20moths%2C%20and%20skippers"
+        ],
+        "checkedAt": "2026-11-19T08:10:49.678Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "625e9ecd796f721e95543f6d",
+      "correctAnswer": "Iran",
+      "incorrectAnswers": [
+        "Costa Rica",
+        "Brazil",
+        "Azerbaijan"
+      ],
+      "question": {
+        "text": "Which country's flag fits the description of 'Three equal horizontal bands of green white and red.'?"
+      },
+      "tags": [
+        "category:geography",
+        "category:general-knowledge",
+        "topic:flags",
+        "topic:national-symbols",
+        "place:iran",
+        "place:asia",
+        "place:middle-east"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "A red emblem sits in the center of its white band.",
+      "explanation": "Iran's flag features a central national emblem and repeated Kufic script along the borders between its bands.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T13:13:23.495Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "64b9a297fa11352f5124c35b",
+      "correctAnswer": "Tallahassee",
+      "incorrectAnswers": [
+        "Miami",
+        "Orlando",
+        "Jacksonville"
+      ],
+      "question": {
+        "text": "Which city of Florida got its name from Creek words meaning 'old town'?"
+      },
+      "tags": [
+        "category:geography",
+        "category:society-and-culture",
+        "place:cities",
+        "place:florida",
+        "place:united-states",
+        "place:north-america",
+        "place:americas",
+        "place:us-south",
+        "topic:etymology",
+        "topic:language"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It is Florida's capital, located in the Panhandle.",
+      "explanation": "Tallahassee is Florida's capital, near the Georgia border in the state's Panhandle.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Tallahassee#:~:text=As%20a%20central%20location,the%20capital%20in%201824"
+        ],
+        "checkedAt": "2026-11-20T14:35:11.603Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "622a1c387cc59eab6f950867",
+      "correctAnswer": "Liberia",
+      "incorrectAnswers": [
+        "Guinea-Bissau",
+        "Ivory Coast",
+        "The Gambia"
+      ],
+      "question": {
+        "text": "Which of these countries borders Sierra Leone?"
+      },
+      "tags": [
+        "category:geography",
+        "topic:borders",
+        "place:africa",
+        "place:western-africa",
+        "place:sub-saharan-africa"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its capital, Monrovia, lies southeast of Sierra Leone.",
+      "explanation": "Liberia’s capital, Monrovia, was named for U.S. President James Monroe.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Sierra-Leone#:~:text=Sierra%20Leone%20is%20bordered,by%20the%20Atlantic%20Ocean"
+        ],
+        "checkedAt": "2026-11-18T17:00:51.261Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "625699239da29df7b05f72b4",
+      "correctAnswer": "Quentin Beck",
+      "incorrectAnswers": [
+        "Obadiah Stane",
+        "James \"Rhodey\" Rhodes",
+        "Dr. Hank Pym"
+      ],
+      "question": {
+        "text": "Jake Gyllenhaal plays the role of which character in the Marvel Cinematic Universe?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "category:society-and-culture",
+        "person:actors",
+        "topic:fictional-characters",
+        "topic:pop-culture",
+        "topic:superheroes",
+        "work:marvel",
+        "work:marvel-cinematic-universe"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He befriends Peter Parker in Spider-Man: Far From Home while presenting himself as a hero from another dimension.",
+      "explanation": "Quentin Beck is revealed as Mysterio, using projection technology to stage attacks and manipulate public perception.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Spider-Man%3A_Far_From_Home&oldid=1385704621#:~:text=Jake%20Gyllenhaal%20as%20Quentin,Earth%2D833%20in%20the%20multiverse"
+        ],
+        "checkedAt": "2026-11-19T13:12:20.210Z"
+      }
+    },
+    {
+      "category": "sport_and_leisure",
+      "id": "622a1c367cc59eab6f950028",
+      "correctAnswer": "Tennis",
+      "incorrectAnswers": [
+        "Rugby",
+        "Baseball",
+        "Golf"
+      ],
+      "question": {
+        "text": "With which sport do you associate `Flushing Meadows`?"
       },
       "tags": [
         "category:sport-and-leisure",
-        "category:general-knowledge",
-        "topic:games-and-toys",
-        "topic:video-games",
+        "sport:tennis",
+        "sport:racket-sports",
+        "sport:sports",
+        "sport:sports-venues",
+        "place:new-york-city",
+        "place:new-york-state",
+        "place:united-states",
+        "place:north-america",
+        "place:americas",
+        "place:mid-atlantic"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "New York’s U.S. Open championship is held at this park.",
+      "explanation": "Tennis's U.S. Open is one of the sport's four Grand Slam tournaments.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=USTA_Billie_Jean_King_National_Tennis_Center&oldid=1373441939"
+        ],
+        "checkedAt": "2026-11-18T14:42:26.764Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c367cc59eab6f950207",
+      "correctAnswer": "Ron Howard",
+      "incorrectAnswers": [
+        "Steven Spielberg",
+        "Woody Allen",
+        "Martin Scorsese"
+      ],
+      "question": {
+        "text": "Which director directed Apollo 13?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Before directing, he played Richie Cunningham on Happy Days.",
+      "explanation": "Ron Howard was also widely known as Richie Cunningham on Happy Days before becoming a film director.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Apollo_13_%28film%29&oldid=1386342762#:~:text=Apollo%2013%20is%20a,Harris%20and%20Kathleen%20Quinlan"
+        ],
+        "checkedAt": "2026-11-18T15:44:35.372Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c357cc59eab6f94feed",
+      "correctAnswer": "David Bowie",
+      "incorrectAnswers": [
+        "Elton John",
+        "Rod Stewart",
+        "Sting"
+      ],
+      "question": {
+        "text": "Which musician released the 1977 album 'Low'?"
+      },
+      "tags": [
+        "category:music",
+        "music:david-bowie",
+        "music:albums",
         "era:1970s",
         "era:20th-century"
       ],
@@ -26,95 +423,348 @@
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Its simple gameplay has two paddles batting a ball back and forth like table tennis.",
-      "explanation": "Pong was Atari’s first major arcade hit and helped establish video games as a commercial arcade attraction.",
+      "hint": "This album began a trilogy that continued with Heroes and Lodger.",
+      "explanation": "Low was the first album in David Bowie's Berlin trilogy, followed by Heroes and Lodger.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-01T00:00:00.000Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "6357fd1d68bd5000211e717e",
+      "correctAnswer": "Sri Lanka",
+      "incorrectAnswers": [
+        "Uganda",
+        "Taiwan",
+        "Algeria"
+      ],
+      "question": {
+        "text": "Tamil is a language spoken in which of these countries?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "category:geography",
+        "topic:languages-of-the-world",
+        "place:sri-lanka",
+        "place:asia",
+        "place:south-asia"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "A large Tamil-speaking community lives on the island nation just southeast of India.",
+      "explanation": "Sri Lanka recognizes Tamil as an official language alongside Sinhala, reflecting its Tamil-speaking community.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/Pong#:~:text=Pong%20became%20the%20first,to%20a%20mass%20audience"
+          "https://en.wikipedia.org/w/index.php?title=Tamil_language&oldid=1386071279#:~:text=Tamil%20(%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D%2C%20Tami%E1%B8%BB%2C%20pronounced,Provinces%20in%20Sri%20Lanka"
         ],
-        "checkedAt": "2026-11-18T16:58:48.373Z"
+        "checkedAt": "2026-11-19T14:25:51.625Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c367cc59eab6f950203",
+      "correctAnswer": "Robert Wise",
+      "incorrectAnswers": [
+        "Steven Spielberg",
+        "Woody Allen",
+        "Martin Scorsese"
+      ],
+      "question": {
+        "text": "Which director directed The Sound of Music?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "work:the-sound-of-music",
+        "era:1960s",
+        "era:20th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The same filmmaker also directed the 1961 film version of West Side Story.",
+      "explanation": "Robert Wise won the Academy Award for Best Director for both The Sound of Music and West Side Story.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=The_Sound_of_Music_%28film%29&oldid=1382971457#:~:text=The%20Sound%20of%20Music,written%20by%20Ernest%20Lehman"
+        ],
+        "checkedAt": "2026-11-18T15:44:34.369Z"
       }
     },
     {
       "category": "history",
-      "id": "622a1c3d7cc59eab6f951c1a",
-      "correctAnswer": "Denmark",
+      "id": "622a1c367cc59eab6f9503ac",
+      "correctAnswer": "Germany",
       "incorrectAnswers": [
-        "Norway",
-        "Sweden",
-        "Finland"
+        "Switzerland",
+        "Denmark",
+        "France"
       ],
       "question": {
-        "text": "From what country did the U.S. buy the Virgin Islands?"
+        "text": "Which country was first to operate an old age pension scheme?"
       },
       "tags": [
         "category:history",
         "category:geography",
-        "place:denmark",
+        "category:society-and-culture",
+        "place:germany",
         "place:europe",
-        "place:nordic-countries",
-        "place:caribbean",
-        "place:north-america",
-        "place:americas"
+        "place:central-europe",
+        "place:western-europe",
+        "topic:politics",
+        "topic:economics",
+        "era:19th-century"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The seller was the Scandinavian kingdom whose capital is Copenhagen.",
-      "explanation": "The United States purchased the islands from Denmark in 1917; before the sale, they were known as the Danish West Indies.",
+      "hint": "The scheme was part of social reforms introduced under Chancellor Otto von Bismarck.",
+      "explanation": "Germany established the first national old-age pension insurance system in 1889, as part of Bismarck's social reforms.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Danish_West_Indies&oldid=1384892317"
+          "https://www.ssa.gov/history/ottob.html#:~:text=Germany%20became%20the%20first,Chancellor%2C%20Otto%20von%20Bismarck"
         ],
-        "checkedAt": "2026-11-19T08:10:11.051Z"
+        "checkedAt": "2026-11-18T15:46:17.581Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c357cc59eab6f94fd71",
+      "correctAnswer": "Rachmaninoff",
+      "incorrectAnswers": [
+        "Beethoven",
+        "Mozart",
+        "Stravinsky"
+      ],
+      "question": {
+        "text": "Whose 'Rhapsody on a Theme of Paganini' is a standard part of the piano repertoire?"
+      },
+      "tags": [
+        "category:music",
+        "music:classical",
+        "music:composers"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He was a Russian composer-pianist.",
+      "explanation": "Sergei Rachmaninoff composed his Rhapsody on a Theme of Paganini in 1934 for piano and orchestra; its 18th variation is famous.",
+      "sources": {
+        "urls": [
+          "https://saskatoonsymphony.org/paganini-variations#:~:text=Rachmaninoff%E2%80%99s%20Rhapsody%20is%20a,in%20the%20piano%20repertoire"
+        ],
+        "checkedAt": "2026-11-18T13:28:41.947Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "622a1c3c7cc59eab6f951a11",
+      "correctAnswer": "James Garfield",
+      "incorrectAnswers": [
+        "John F Kennedy",
+        "Abraham Lincoln",
+        "Bill Buchanan"
+      ],
+      "question": {
+        "text": "Which U.S. president was fatally shot in 1881?"
+      },
+      "tags": [
+        "category:history",
+        "category:society-and-culture",
+        "event:assassinations",
+        "era:19th-century",
+        "person:us-presidents",
+        "topic:american-history",
+        "topic:law-and-crime"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The attack came just months into his presidency, at a Washington, D.C., train station.",
+      "explanation": "James Garfield died in September 1881, months after the shooting; infection and complications from treatment contributed to his death.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Assassination_of_James_A._Garfield&oldid=1383054517"
+        ],
+        "checkedAt": "2026-11-19T00:33:07.387Z"
       }
     },
     {
       "category": "geography",
-      "id": "625e9df5796f721e95543f36",
-      "correctAnswer": "Yellow",
+      "id": "62374029cb85f7ce9e949ce2",
+      "correctAnswer": "Nicosia",
       "incorrectAnswers": [
-        "Black",
-        "Orange",
-        "Red"
+        "Riga",
+        "Dodoma",
+        "Port-au-Prince"
       ],
       "question": {
-        "text": "Which of these colors is included on the flag of Bosnia and Herzegovina?"
+        "text": "What is the capital city of Cyprus?"
       },
       "tags": [
         "category:geography",
-        "category:society-and-culture",
+        "place:capital-cities",
         "place:europe",
-        "place:balkans",
-        "topic:flags",
-        "topic:national-symbols",
-        "topic:colours"
+        "place:southern-europe",
+        "place:mediterranean"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The flag's large triangle contrasts with its blue field, while its stars are white.",
-      "explanation": "Yellow forms the large triangle on Bosnia and Herzegovina's flag, alongside a blue field and white stars.",
+      "hint": "The island's capital is famously divided by a UN buffer zone.",
+      "explanation": "Nicosia is divided by the Green Line, a UN-monitored buffer zone that has separated the city's two sides since 1974.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/flag-of-Bosnia-and-Herzegovina#:~:text=flag%20of%20Bosnia%20and,of%20nine%20white%20stars"
+          "https://www.britannica.com/place/Nicosia#:~:text=Nicosia%2C%20city%20and%20capital,the%20Republic%20of%20Cyprus"
         ],
-        "checkedAt": "2026-11-19T13:13:14.483Z"
+        "checkedAt": "2026-11-19T09:16:40.796Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "622a1c367cc59eab6f950360",
+      "correctAnswer": "John Lennon",
+      "incorrectAnswers": [
+        "John F Kennedy",
+        "Martin Luther King Jr",
+        "Harvey Milk"
+      ],
+      "question": {
+        "text": "Who was assassinated on December 8, 1980 in New York City?"
+      },
+      "tags": [
+        "category:history",
+        "category:music",
+        "category:society-and-culture",
+        "event:assassinations",
+        "era:1980s",
+        "era:20th-century",
+        "music:the-beatles",
+        "music:musicians",
+        "topic:law-and-crime"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The former Beatle was also known for solo songs such as “Imagine.”",
+      "explanation": "John Lennon was shot by Mark David Chapman outside the Dakota, his apartment building on Manhattan's Upper West Side.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/John-Lennon#:~:text=John%20Lennon%20was%20shot,on%20December%208%2C%201980"
+        ],
+        "checkedAt": "2026-11-18T15:45:55.666Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "645cb17f7d263fd5097043d7",
+      "correctAnswer": "44",
+      "incorrectAnswers": [
+        "22",
+        "66",
+        "88"
+      ],
+      "question": {
+        "text": "What is the lowest common multiple of 22 and 44?"
+      },
+      "tags": [
+        "category:science",
+        "science:mathematics",
+        "science:numbers"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "One number is exactly twice the other, so the larger is already a common multiple.",
+      "explanation": "44 is divisible by 22, so it is already a multiple of both numbers; no smaller positive number can be a common multiple.",
+      "sources": {
+        "urls": [
+          "https://byjus.com/maths/lcm-of-22-and-44/#:~:text=The%20Least%20Common%20Multiple,and%2044%20is%2044"
+        ],
+        "checkedAt": "2026-11-19T18:24:43.612Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "63afff822d1dcedfbb654556",
+      "correctAnswer": "Malvolio",
+      "incorrectAnswers": [
+        "Hamlet",
+        "Polonius",
+        "Gertrude"
+      ],
+      "question": {
+        "text": "Which of the following characters is not in 'Hamlet'?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "topic:fictional-characters",
+        "topic:literature",
+        "work:hamlet"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The pompous steward who falls for a cruel prank belongs to another Shakespeare comedy.",
+      "explanation": "Malvolio is the steward in Twelfth Night. Hamlet, Polonius, and Gertrude all appear in Hamlet.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T16:24:32.635Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "645fcc90541c4d4fc8cf309c",
+      "correctAnswer": "The Gregorian calendar",
+      "incorrectAnswers": [
+        "The Julian calendar",
+        "The Hebrew calendar",
+        "The Islamic calendar"
+      ],
+      "question": {
+        "text": "What is the name of the calendar first used in 1582, in which January is the first month of the year?"
+      },
+      "tags": [
+        "category:history",
+        "category:general-knowledge",
+        "topic:calendar-and-time",
+        "era:16th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its first adoption omitted ten dates from October to bring the seasons back into alignment.",
+      "explanation": "The Gregorian calendar was introduced under Pope Gregory XIII to correct seasonal drift that had accumulated under the Julian calendar.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Gregorian-calendar"
+        ],
+        "checkedAt": "2026-11-19T18:25:09.493Z"
       }
     },
     {
       "category": "geography",
-      "id": "62337535460f87b3e0e71862",
-      "correctAnswer": "North Dakota",
+      "id": "6233858b62eaad73716a8c79",
+      "correctAnswer": "Minnesota",
       "incorrectAnswers": [
-        "Montana",
-        "Wyoming",
-        "Oregon"
+        "Texas",
+        "Florida",
+        "Iowa"
       ],
       "question": {
-        "text": "Of which US State is Bismarck is the capital?"
+        "text": "What U.S state is known as The Land of 10,000 Lakes?"
       },
       "tags": [
         "category:geography",
@@ -123,500 +773,196 @@
         "place:north-america",
         "place:americas",
         "place:midwest",
-        "place:great-plains"
+        "topic:nicknames"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Fargo, the state’s largest city, is also in this Great Plains state.",
-      "explanation": "Bismarck sits along the Missouri River. North Dakota's name comes from the Dakota people, Indigenous inhabitants of the region.",
+      "hint": "Its Twin Cities are Minneapolis and St. Paul.",
+      "explanation": "Minnesota has 11,842 lakes of at least 10 acres, making the familiar nickname an understatement.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/place/Bismarck-North-Dakota#:~:text=Bismarck%2C%20city%2C%20capital%20of,(1873)%20of%20Burleigh%20county"
+          "https://www.britannica.com/place/Minnesota#:~:text=Minnesota%20is%20known%20for,%E2%80%9CLand%20of%2010%2C000%20Lakes.%E2%80%9D"
         ],
-        "checkedAt": "2026-11-19T08:11:06.932Z"
+        "checkedAt": "2026-11-19T08:46:04.159Z"
       }
     },
     {
-      "category": "arts_and_literature",
-      "id": "622a1c347cc59eab6f94f983",
-      "correctAnswer": "Portnoy's Complaint",
+      "category": "history",
+      "id": "6ac241857457498440f6ee6c",
+      "correctAnswer": "Jan III Sobieski",
       "incorrectAnswers": [
-        "One Hundred Years of Solitude",
-        "Heart of Darkness",
-        "The Big Sleep"
+        "Casimir III",
+        "Vladislaus II",
+        "Augustus II"
       ],
       "question": {
-        "text": "Which book contains the character 'Alex Portnoy'?"
+        "text": "Which Polish king led the relief of Vienna in 1683?"
       },
       "tags": [
-        "category:arts-and-literature",
-        "topic:literature",
-        "topic:fictional-characters",
-        "topic:modern-fiction",
-        "topic:american-literature"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Philip Roth's novel is framed as a confessional monologue by a young man discussing sex, family, and identity.",
-      "explanation": "Portnoy's Complaint is narrated as a comic monologue by Alex to his psychoanalyst, and its frank treatment of sexuality made it controversial.",
-      "sources": {
-        "urls": [
-          "https://www.ebsco.com/research-starters/literature-and-writing/portnoys-complaint-philip-roth#:~:text=%22Portnoy's%20Complaint%2C%22%20written%20by,its%20protagonist%2C%20Alexander%20Portnoy"
-        ],
-        "checkedAt": "2026-11-18T08:59:22.653Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "6237401fcb85f7ce9e949cde",
-      "correctAnswer": "Zagreb",
-      "incorrectAnswers": [
-        "Rabat",
-        "Ashgabat",
-        "Niamey"
-      ],
-      "question": {
-        "text": "What is the capital city of Croatia?"
-      },
-      "tags": [
-        "category:geography",
-        "place:capital-cities",
-        "place:croatia",
+        "category:history",
+        "event:battles",
+        "topic:military",
+        "era:17th-century",
+        "place:austria",
         "place:europe",
-        "place:balkans"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Croatia's capital is inland, in the country's northwest near the Slovenian border.",
-      "explanation": "Zagreb lies along the Sava River, beneath Medvednica Mountain.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Zagreb#:~:text=Zagreb%2C%20capital%20and%20chief%20city%20of%20Croatia"
-        ],
-        "checkedAt": "2026-11-19T09:16:40.108Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "65056f307a97013de78b53ef",
-      "correctAnswer": "Adventists",
-      "incorrectAnswers": [
-        "Samaritans",
-        "Assyrian Church",
-        "Anabaptists"
-      ],
-      "question": {
-        "text": "Which people believe that Christ will return to Earth in the near future?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "topic:christianity",
-        "topic:religion"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This Christian movement is named for its focus on Christ's expected Second Coming.",
-      "explanation": "Adventists take their name from this expectation; the Seventh-day Adventist Church also observes Saturday as the Sabbath.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/summary/Adventism#:~:text=Adventist%2C%20Member%20of%20any,is%20close%20at%20hand"
-        ],
-        "checkedAt": "2026-11-20T16:26:49.788Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "624dba29de6018633d31f6b8",
-      "correctAnswer": "Tom Jones",
-      "incorrectAnswers": [
-        "Adele",
-        "Shirley Bassey",
-        "Duran Duran"
-      ],
-      "question": {
-        "text": "Who performed the theme song to the James Bond film Thunderball?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "category:music",
-        "work:james-bond",
-        "music:film-and-tv-music",
-        "music:musicians"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The Welsh singer known for “It’s Not Unusual” recorded this 007 theme.",
-      "explanation": "Tom Jones’s recording is famous for its dramatic, sustained final note.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Thunderball_%28film%29&oldid=1383751877#:~:text=Barry%20then%20teamed%20up,sung%20by%20Tom%20Jones"
-        ],
-        "checkedAt": "2026-11-19T11:51:21.068Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c387cc59eab6f950ba2",
-      "correctAnswer": "Weezer",
-      "incorrectAnswers": [
-        "Foo Fighters",
-        "Fountains of Wayne",
-        "The Strokes"
-      ],
-      "question": {
-        "text": "Which alternative rock band from the United States released the studio album 'Everything Will Be Alright in the End'?"
-      },
-      "tags": [
-        "category:music",
-        "music:indie-and-alternative",
-        "music:musicians",
-        "music:albums"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The band also recorded “Buddy Holly” and “Island in the Sun.”",
-      "explanation": "Weezer reunited with producer Ric Ocasek for the album; he had also produced their Blue and Green albums.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Weezer_%28White_Album%29&oldid=1380839310#:~:text=Weezer%20continued%20the%20critical,Alright%20in%20the%20End"
-        ],
-        "checkedAt": "2026-11-18T18:09:03.439Z"
-      }
-    },
-    {
-      "category": "general_knowledge",
-      "id": "6355b7fce8b368eed3a6823e",
-      "correctAnswer": "The y in 'yellow'",
-      "incorrectAnswers": [
-        "The p in 'pin'",
-        "The t in 'train'",
-        "The sh in 'shop'"
-      ],
-      "question": {
-        "text": "In phonetics, which of these is an example of an approximant sound?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "topic:language"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Air flows past the tongue without a complete closure or the strong friction heard in a hiss.",
-      "explanation": "The y in “yellow” is a palatal approximant, made with the tongue near the hard palate. The sounds in “pin” and “train” are stops, while “shop” begins with a fricative.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T14:25:49.516Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c347cc59eab6f94f987",
-      "correctAnswer": "Heart of Darkness",
-      "incorrectAnswers": [
-        "The Quiet American",
-        "The Trial",
-        "Pale Fire"
-      ],
-      "question": {
-        "text": "Which book contains the character 'Kurtz'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:literature",
-        "topic:fictional-characters",
-        "topic:classic-literature",
-        "topic:british-literature"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Marlow recounts his journey up the Congo River to meet an ivory trader.",
-      "explanation": "In Heart of Darkness, Kurtz is an ivory agent whose reputation precedes him on Marlow’s journey into the Congo.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Mr-Kurtz"
-        ],
-        "checkedAt": "2026-11-18T08:59:24.009Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "6237400ecb85f7ce9e949cd7",
-      "correctAnswer": "Republic of the Congo",
-      "incorrectAnswers": [
-        "Central African Republic",
-        "Moldova",
-        "Tonga"
-      ],
-      "question": {
-        "text": "Brazzaville is the capital city of which country?"
-      },
-      "tags": [
-        "category:geography",
-        "place:capital-cities",
-        "place:cities",
-        "place:africa",
-        "place:central-africa",
-        "place:sub-saharan-africa"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its capital sits across the river from Kinshasa, capital of a neighboring country.",
-      "explanation": "The Republic of the Congo shares the Congo River with the Democratic Republic of the Congo; their capitals, Brazzaville and Kinshasa, face each other across it.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Brazzaville#:~:text=Brazzaville%2C%20city%20(commune)%2C%20capital%2C,of%20French%20Equatorial%20Africa"
-        ],
-        "checkedAt": "2026-11-19T09:16:37.934Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "648889135dba6c873ef650c0",
-      "correctAnswer": "Onions",
-      "incorrectAnswers": [
-        "Garlic",
-        "Carrots",
-        "Broccoli"
-      ],
-      "question": {
-        "text": "Which vegetable is scientifically named Allium cepa?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "category:science",
-        "food:vegetables",
-        "science:botany"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its layered bulbs release compounds that can make your eyes water when chopped.",
-      "explanation": "Onions belong to the genus Allium, which also includes garlic, but Allium cepa refers specifically to the familiar bulb vegetable.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Onion&oldid=1383660076#:~:text=The%20onion%20plant%20(Allium,of%20the%20genus%20Allium"
-        ],
-        "checkedAt": "2026-11-19T22:21:19.126Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c347cc59eab6f94f986",
-      "correctAnswer": "The Baron in the Trees",
-      "incorrectAnswers": [
-        "Catch-22",
-        "The Big Sleep",
-        "The Sun Also Rises"
-      ],
-      "question": {
-        "text": "Which book contains the character 'Cosimo Piovasco di Rondo'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:literature",
-        "topic:fictional-characters",
-        "topic:modern-fiction"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its author, Italo Calvino, also wrote Invisible Cities and If on a winter's night a traveler.",
-      "explanation": "In The Baron in the Trees, Cosimo climbs up after a quarrel with his family and vows never to come down.",
-      "sources": {
-        "urls": [
-          "https://ebsco.com/research-starters/literature-and-writing/baron-trees-analysis-major-characters#:~:text=%22The%20Baron%20in%20the,prepared%20by%20his%20sister"
-        ],
-        "checkedAt": "2026-11-18T08:59:23.670Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "62374250cb85f7ce9e949dc0",
-      "correctAnswer": "Ljubljana",
-      "incorrectAnswers": [
-        "Sarajevo",
-        "Yaounde",
-        "Reykjavik"
-      ],
-      "question": {
-        "text": "What is the capital city of Slovenia?"
-      },
-      "tags": [
-        "category:geography",
-        "place:capital-cities",
-        "place:europe",
-        "place:balkans",
+        "place:alps",
         "place:central-europe"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The river flowing through the capital’s old town has a closely related name.",
-      "explanation": "Ljubljana's old town sits beside the Ljubljanica River, with Ljubljana Castle overlooking the city.",
+      "hint": "His Polish army's famed Winged Hussars played a key role in breaking the Ottoman siege.",
+      "explanation": "Jan III Sobieski commanded Polish forces at the Battle of Vienna, where the Winged Hussars helped rout the besieging Ottoman army.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/place/Ljubljana#:~:text=Ljubljana%2C%20capital%20city%20and,on%20the%20Ljubljanica%20River"
+          "https://www.britannica.com/biography/John-III-Sobieski"
         ],
-        "checkedAt": "2026-11-19T09:17:11.801Z"
+        "checkedAt": "2026-11-24T21:47:05.145Z"
       }
     },
     {
-      "category": "geography",
-      "id": "622a1c357cc59eab6f94fe41",
-      "correctAnswer": "Oahu",
+      "category": "history",
+      "id": "622a1c377cc59eab6f950420",
+      "correctAnswer": "India",
       "incorrectAnswers": [
-        "Kauai",
-        "Hawaii",
-        "Maui"
+        "Brazil",
+        "China",
+        "Indonesia"
       ],
       "question": {
-        "text": "On what island is Pearl Harbour?"
+        "text": "In which country did the Sepoy Mutiny occur?"
       },
       "tags": [
+        "category:history",
         "category:geography",
-        "place:islands",
-        "place:hawaii",
-        "place:united-states",
-        "place:oceania",
-        "place:polynesia",
-        "place:pacific-islands"
+        "place:india",
+        "place:asia",
+        "place:south-asia",
+        "place:british-empire",
+        "era:19th-century",
+        "topic:colonialism"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Honolulu and its famous North Shore surf beaches are on the same island as the harbor.",
-      "explanation": "Oahu is home to Honolulu and the U.S. Navy base at Pearl Harbor, attacked by Japan in 1941.",
+      "hint": "The 1857 uprising targeted the British company that governed much of the South Asian subcontinent.",
+      "explanation": "India was the setting for the 1857 rebellion against the East India Company; its aftermath brought direct British Crown rule.",
       "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Oahu#:~:text=Oahu%20is%20the%20site%20of%20Pearl%20Harbor"
-        ],
-        "checkedAt": "2026-11-18T14:41:05.341Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "622a1c367cc59eab6f950117",
-      "correctAnswer": "Brigadoon",
-      "incorrectAnswers": [
-        "Ness",
-        "Langard",
-        "Brenkilly"
-      ],
-      "question": {
-        "text": "What mythical Scottish town appears for one day every 100 years?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "topic:fictional-places"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The town shares its name with a classic Broadway musical by Lerner and Loewe.",
-      "explanation": "Brigadoon is the title of the 1947 Broadway musical by Alan Jay Lerner and Frederick Loewe.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Brigadoon&oldid=1384035526#:~:text=The%20plot%20features%20two,young%20woman%20from%20Brigadoon"
-        ],
-        "checkedAt": "2026-11-18T15:43:38.086Z"
+        "urls": [],
+        "checkedAt": "2026-11-01T00:00:00.000Z"
       }
     },
     {
       "category": "arts_and_literature",
-      "id": "622a1c397cc59eab6f950ddc",
-      "correctAnswer": "Elias Lönnrot",
+      "id": "622a1c397cc59eab6f950ed4",
+      "correctAnswer": "Nikolai Gogol",
       "incorrectAnswers": [
-        "Astrid Lindgren",
-        "Agatha Christie",
-        "Aleksandr Solzhenitsyn"
+        "Virginia Woolf",
+        "Alexander Pushkin",
+        "Ayn Rand"
       ],
       "question": {
-        "text": "Which author wrote 'Kalevala'?"
+        "text": "Which author wrote 'Taras Bulba'?"
       },
       "tags": [
         "category:arts-and-literature",
         "topic:literature",
-        "topic:poetry",
-        "topic:folklore-and-legends",
-        "topic:mythology"
+        "topic:classic-literature",
+        "topic:russian-literature",
+        "person:authors"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The compiler was a Finnish physician who gathered oral folk poetry into Finland’s national epic.",
-      "explanation": "Elias Lönnrot compiled the Kalevala from Finnish and Karelian oral poetry; it became a cornerstone of Finnish national identity.",
+      "hint": "The same writer created the satirical novel Dead Souls and the short story The Nose.",
+      "explanation": "Nikolai Gogol’s novella depicts the life of Ukrainian Cossacks and their struggle against Polish rule.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/biography/Elias-Lonnrot#:~:text=Elias%20L%C3%B6nnrot%20(born%20April,collected%20from%20oral%20tradition"
+          "https://www.britannica.com/topic/Taras-Bulba#:~:text=Taras%20Bulba%2C%20story%20by,in%20the%20book%20Mirgorod"
         ],
-        "checkedAt": "2026-11-18T18:10:42.636Z"
+        "checkedAt": "2026-11-18T22:27:01.126Z"
       }
     },
     {
-      "category": "geography",
-      "id": "623388720161109f922aac89",
-      "correctAnswer": "Western Australia",
+      "category": "arts_and_literature",
+      "id": "622a1c397cc59eab6f950e09",
+      "correctAnswer": "Suzanne Collins",
       "incorrectAnswers": [
-        "Queensland",
-        "New South Wales",
-        "South Australia"
+        "Frederik Pohl",
+        "Dan Brown",
+        "Philip K. Dick"
       ],
       "question": {
-        "text": "Which is the largest state by area in the country whose capital is Canberra?"
+        "text": "Which author wrote 'Catching Fire'?"
       },
       "tags": [
-        "category:geography",
-        "place:australia",
-        "place:oceania",
-        "place:australasia",
-        "topic:geographical-records"
+        "category:arts-and-literature",
+        "person:authors",
+        "topic:literature",
+        "topic:young-adult-fiction",
+        "work:the-hunger-games"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Its capital, Perth, sits on the Indian Ocean coast.",
-      "explanation": "Western Australia covers about one-third of the Australian continent, making it the country's largest state by area.",
+      "hint": "Its author also created Katniss Everdeen and the dystopian world of Panem.",
+      "explanation": "Suzanne Collins also wrote The Hunger Games and Mockingjay; Catching Fire follows Katniss after her victory in the first novel.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T08:46:28.230Z"
+        "urls": [
+          "https://www.britannica.com/topic/The-Hunger-Games-trilogy#:~:text=The%20Hunger%20Games%20trilogy,(2009)%2C%20and%20Mockingjay%20(2010)"
+        ],
+        "checkedAt": "2026-11-18T18:10:55.007Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "622a1c347cc59eab6f94f955",
+      "correctAnswer": "The Quiet American",
+      "incorrectAnswers": [
+        "The Swimmer",
+        "Tinker, Tailor, Soldier, Spy",
+        "The World According to Garp"
+      ],
+      "question": {
+        "text": "Which book contains the character 'Alden Pyle'?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "topic:literature",
+        "topic:modern-fiction",
+        "topic:british-literature",
+        "topic:fictional-characters"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Graham Greene's novel follows a British journalist amid Vietnam's struggle for independence.",
+      "explanation": "The Quiet American is narrated by British journalist Thomas Fowler, whose perspective shapes the novel's account of Pyle's actions in Vietnam.",
+      "sources": {
+        "urls": [
+          "https://www.ebsco.com/research-starters/literature-and-writing/quiet-american-analysis-major-characters"
+        ],
+        "checkedAt": "2026-11-18T08:59:07.434Z"
       }
     },
     {
       "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94faff",
-      "correctAnswer": "Kate Winslet",
+      "id": "622a1c347cc59eab6f94fafd",
+      "correctAnswer": "Meryl Streep",
       "incorrectAnswers": [
-        "Anne Hathaway",
-        "Angelina Jolie",
-        "Melissa Leo"
+        "Glenn Close",
+        "Viola Davis",
+        "Rooney Mara"
       ],
       "question": {
-        "text": "Who won the 2008 Academy Award for Best Leading Actress for playing the role of Hanna Schmitz in The Reader?"
+        "text": "Who won the 2011 Academy Award for Best Leading Actress for playing the role of Margaret Thatcher in The Iron Lady?"
       },
       "tags": [
         "category:film-and-tv",
@@ -624,338 +970,21 @@
         "topic:awards-and-honours",
         "topic:film",
         "person:actors",
-        "era:2000s",
+        "person:meryl-streep",
+        "era:2010s",
         "era:21st-century"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "She also played Rose in Titanic.",
-      "explanation": "Kate Winslet won her first Academy Award after several earlier acting nominations, including for Titanic and Eternal Sunshine of the Spotless Mind.",
+      "hint": "The same actor played Julia Child in the film Julie & Julia.",
+      "explanation": "Meryl Streep's win for The Iron Lady was her third Academy Award; she had earlier won for Kramer vs. Kramer and Sophie's Choice.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/biography/Kate-Winslet#:~:text=Winslet%20won%20an%20Academy,in%20The%20Reader%20(2008)"
+          "https://www.britannica.com/biography/Meryl-Streep"
         ],
-        "checkedAt": "2026-11-18T10:16:36.450Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "624335c1cfaae40c129614c8",
-      "correctAnswer": "A Mare",
-      "incorrectAnswers": [
-        "A Worker",
-        "A Nanny",
-        "A Cow"
-      ],
-      "question": {
-        "text": "What would you call a female zebra?"
-      },
-      "tags": [
-        "category:science",
-        "animal:animals",
-        "animal:mammals",
-        "animal:african-wildlife",
-        "topic:animal-terminology"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Zebras are equids, so their females use the same term as adult female horses.",
-      "explanation": "A mare is a female equid; zebras belong to the same animal family as horses and donkeys.",
-      "sources": {
-        "urls": [
-          "https://zooatlanta.org/animal/plains-zebra#:~:text=An%20adult%20male%20zebra%2C,mares%2C%20are%20slightly%20smaller"
-        ],
-        "checkedAt": "2026-11-19T11:50:27.477Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "64e652c20b79e5bedd549498",
-      "correctAnswer": "An Alpha Particle",
-      "incorrectAnswers": [
-        "A Beta Particle",
-        "A Gamma Particle",
-        "An Omega Particle"
-      ],
-      "question": {
-        "text": "What is the name of the Greek letter particle that an atom may release to become more stable, which is identical to a helium atom nucleus?"
-      },
-      "tags": [
-        "category:science",
-        "science:atoms-and-particles",
-        "science:physics"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This radioactive emission has a +2 charge and can be stopped by a sheet of paper.",
-      "explanation": "An alpha particle contains two protons and two neutrons, so its emission lowers the atom’s atomic number by two.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/science/alpha-particle#:~:text=alpha%20particle%2C%20positively%20charged,by%20some%20radioactive%20substances"
-        ],
-        "checkedAt": "2026-12-06T10:12:21.679Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "625fd651dc0dd3b72da64ce7",
-      "correctAnswer": "2008",
-      "incorrectAnswers": [
-        "2006",
-        "2010",
-        "2012"
-      ],
-      "question": {
-        "text": "In which year was The Dark Knight first released in the cinema?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:superheroes",
-        "work:batman",
-        "work:dc-comics",
-        "era:2000s",
-        "era:21st-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Heath Ledger’s Joker earned a posthumous Oscar at the ceremony held the following year.",
-      "explanation": "The Dark Knight was released in 2008, three years after Batman Begins. Heath Ledger later won a posthumous Academy Award for playing the Joker.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/The-Dark-Knight#:~:text=The%20Dark%20Knight%2C%20American,superhero%20movies%20ever%20made"
-        ],
-        "checkedAt": "2026-11-19T13:13:37.816Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94f944",
-      "correctAnswer": "Gangs of New York",
-      "incorrectAnswers": [
-        "Broadcast News",
-        "Terms of Endearment",
-        "Sweet Smell of Success"
-      ],
-      "question": {
-        "text": "Which film contains the character 'William 'Bill the Butcher' Cutting'?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:fictional-characters"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Daniel Day-Lewis plays him in Martin Scorsese’s historical drama about rival street factions in 19th-century Manhattan.",
-      "explanation": "In Gangs of New York, Daniel Day-Lewis plays Bill the Butcher; the role earned him an Academy Award nomination.",
-      "sources": {
-        "urls": [
-          "https://theasc.com/article/gangs-of-new-york-native-sons"
-        ],
-        "checkedAt": "2026-11-18T08:40:00.148Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c377cc59eab6f950629",
-      "correctAnswer": "Angela Bassett",
-      "incorrectAnswers": [
-        "Audrey Hepburn",
-        "Catherine Deneuve",
-        "Frances Fisher"
-      ],
-      "question": {
-        "text": "Which actress was nominated for an academy award for playing the role of Queen Ramonda in the Black Panther films?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "category:society-and-culture",
-        "topic:film",
-        "topic:superheroes",
-        "topic:awards-and-honours",
-        "event:academy-awards",
-        "work:marvel",
-        "work:marvel-cinematic-universe",
-        "person:actors"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "She also portrayed Tina Turner in the biopic What's Love Got to Do with It.",
-      "explanation": "Angela Bassett's nomination for Black Panther: Wakanda Forever was the first acting Oscar nomination for a performance in a Marvel Cinematic Universe film.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Angela_Bassett&oldid=1385809036"
-        ],
-        "checkedAt": "2026-11-18T16:59:56.846Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94f971",
-      "correctAnswer": "The Third Man",
-      "incorrectAnswers": [
-        "The Usual Suspects",
-        "Mad Max",
-        "On the Waterfront"
-      ],
-      "question": {
-        "text": "Which film contains the character 'Harry Lime'?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:fictional-characters",
-        "topic:british-film",
-        "topic:classic-hollywood"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "A famous zither theme scores this postwar mystery set in Vienna.",
-      "explanation": "The Third Man features Orson Welles as Harry Lime, whose reveal became one of cinema’s most famous entrances.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/The-Third-Man"
-        ],
-        "checkedAt": "2026-11-18T08:59:16.557Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "62433445cfaae40c12961432",
-      "correctAnswer": "A Pup",
-      "incorrectAnswers": [
-        "A Joey",
-        "A Lava",
-        "An Owlet"
-      ],
-      "question": {
-        "text": "A young hamster is known as what?"
-      },
-      "tags": [
-        "category:science",
-        "animal:animals",
-        "animal:mammals",
-        "animal:rodents-and-small-mammals",
-        "topic:animal-terminology"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The same short term is used for the young of dogs and seals.",
-      "explanation": "A hamster pup is born hairless and blind, and remains in the nest while it develops.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T11:50:14.315Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "62373fd5cb85f7ce9e949cc0",
-      "correctAnswer": "Gitega",
-      "incorrectAnswers": [
-        "Tallinn",
-        "Male",
-        "Bissau"
-      ],
-      "question": {
-        "text": "What is the capital city of Burundi?"
-      },
-      "tags": [
-        "category:geography",
-        "place:capital-cities",
-        "place:africa",
-        "place:eastern-africa",
-        "place:sub-saharan-africa"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It replaced Bujumbura as Burundi’s political capital in 2019.",
-      "explanation": "Gitega became Burundi’s political capital in 2019; Bujumbura remains the country’s largest city and economic center.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Gitega#:~:text=Gitega%2C%20town%20in%20central,the%20country%E2%80%99s%20political%20capital"
-        ],
-        "checkedAt": "2026-11-19T08:46:59.298Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c347cc59eab6f94fa53",
-      "correctAnswer": "Baroque",
-      "incorrectAnswers": [
-        "Impressionism",
-        "Surrealism",
-        "Renaissance"
-      ],
-      "question": {
-        "text": "The painting \"Beheading of Saint John the Baptist\" by Caravaggio is a part of which art movement?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:art",
-        "topic:painting",
-        "topic:art-movements"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Dramatic lighting, strong contrasts, and theatrical emotion are hallmarks of this movement.",
-      "explanation": "Baroque art often used theatrical composition and strong contrasts of light and shadow; Caravaggio’s forceful realism helped shape that style.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T09:21:36.697Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "622a1c387cc59eab6f9508f7",
-      "correctAnswer": "El Salvador",
-      "incorrectAnswers": [
-        "Nicaragua",
-        "Costa Rica",
-        "Panama"
-      ],
-      "question": {
-        "text": "Which of these countries borders Guatemala?"
-      },
-      "tags": [
-        "category:geography",
-        "topic:borders",
-        "place:north-america",
-        "place:americas",
-        "place:central-america",
-        "place:latin-america"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This small Central American country lies southeast of Guatemala, alongside Honduras and the Pacific coast.",
-      "explanation": "El Salvador is the smallest country in Central America.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/El-Salvador#:~:text=El%20Salvador%20is%20bordered,Guatemala%20to%20the%20northwest"
-        ],
-        "checkedAt": "2026-11-18T17:00:55.014Z"
+        "checkedAt": "2026-11-18T10:16:36.110Z"
       }
     }
   ]
