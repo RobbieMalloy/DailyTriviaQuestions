@@ -1,66 +1,140 @@
 {
-  "gameDate": "2026-12-22",
+  "gameDate": "2026-12-23",
   "difficulty": "hard",
   "results": [
     {
-      "category": "film_and_tv",
-      "id": "625fd736dc0dd3b72da64d2b",
-      "correctAnswer": "2001",
-      "incorrectAnswers": [
-        "1992",
-        "1995",
-        "1998"
-      ],
-      "question": {
-        "text": "In which year was Monsters, Inc. first released in the cinema?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:animated-films",
-        "org:disney",
-        "org:pixar",
-        "era:2000s",
-        "era:21st-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Pixar released it after Toy Story 2 and before Finding Nemo.",
-      "explanation": "Monsters, Inc. was Pixar’s fourth feature-length film and introduced the monster duo Sulley and Mike Wazowski.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Monsters-Inc#:~:text=Monsters%2C%20Inc.%20is%20a,by%20Pixar%20Animation%20Studios"
-        ],
-        "checkedAt": "2026-11-19T13:13:59.120Z"
-      }
-    },
-    {
       "category": "history",
-      "id": "622a1c367cc59eab6f950403",
-      "correctAnswer": "The Crimean War",
+      "id": "62611f824b176d54800e3d5e",
+      "correctAnswer": "1921",
       "incorrectAnswers": [
-        "World War I",
-        "World War II",
-        "Russian Civil War"
+        "1940",
+        "1951",
+        "1968"
       ],
       "question": {
-        "text": "The Charge of the Light Brigade took place during which war?"
+        "text": "In which year was the vaccine for tuberculosis created?"
       },
       "tags": [
         "category:history",
-        "event:crimean-war",
-        "event:battles",
-        "topic:military",
-        "era:19th-century"
+        "category:science",
+        "science:medicine",
+        "science:drugs-and-medicines",
+        "science:diseases",
+        "era:1920s",
+        "era:20th-century"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The 1854 cavalry charge occurred in a conflict fought around the Black Sea against Russia.",
-      "explanation": "The Crimean War’s Charge of the Light Brigade took place at the Battle of Balaclava; a mistaken order sent British cavalry into a heavily defended position.",
+      "hint": "The BCG vaccine was first administered to an infant in Paris in the early 1920s.",
+      "explanation": "The BCG tuberculosis vaccine was first given to a human infant in 1921. It was developed by Albert Calmette and Camille Guérin.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/science/BCG-vaccine#:~:text=The%20vaccine%20was%20developed,Bacillus%20Calmette%2DGu%C3%A9rin%2C%20or%20BCG"
+        ],
+        "checkedAt": "2026-11-19T13:14:39.397Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "622a1c3c7cc59eab6f9519c9",
+      "correctAnswer": "Atari",
+      "incorrectAnswers": [
+        "Sega",
+        "Nintendo",
+        "Sony"
+      ],
+      "question": {
+        "text": "What company made the first color arcade game?"
+      },
+      "tags": [
+        "category:science",
+        "category:sport-and-leisure",
+        "category:general-knowledge",
+        "science:computing",
+        "science:technology",
+        "topic:video-games",
+        "topic:games-and-toys",
+        "topic:famous-firsts",
+        "org:companies",
+        "org:video-game-companies"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its cofounder Nolan Bushnell helped popularize arcade gaming with Pong.",
+      "explanation": "Atari's Indy 800 featured a full-color display, a notable advance over the monochrome screens of many early arcade games.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T00:33:01.764Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "622a1c397cc59eab6f950f65",
+      "correctAnswer": "Arthur Conan Doyle",
+      "incorrectAnswers": [
+        "Agatha Christie",
+        "Oscar Wilde",
+        "George Orwell"
+      ],
+      "question": {
+        "text": "Which author wrote 'A Scandal in Bohemia'?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "topic:literature",
+        "topic:short-stories",
+        "topic:crime-fiction",
+        "topic:classic-literature",
+        "person:authors",
+        "person:agatha-christie",
+        "work:sherlock-holmes"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its detective is the famous consulting sleuth who lives at 221B Baker Street.",
+      "explanation": "Arthur Conan Doyle's story introduces Irene Adler, one of the few people to outwit Holmes.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/The-Adventures-of-Sherlock-Holmes-by-Conan-Doyle"
+        ],
+        "checkedAt": "2026-11-18T22:27:39.300Z"
+      }
+    },
+    {
+      "category": "general_knowledge",
+      "id": "622a1c357cc59eab6f94fe21",
+      "correctAnswer": "Mont Blanc Tunnel",
+      "incorrectAnswers": [
+        "Gotthard Road Tunnel",
+        "Simplon Tunnel",
+        "Channel Tunnel"
+      ],
+      "question": {
+        "text": "Which road tunnel beneath the highest peak in the Alps connects France and Italy?"
+      },
+      "tags": [
+        "category:general-knowledge",
+        "category:geography",
+        "place:alps",
+        "place:france",
+        "place:italy",
+        "place:europe",
+        "place:western-europe",
+        "place:southern-europe",
+        "topic:transport"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its portals are near Chamonix in France and Courmayeur in Italy.",
+      "explanation": "The Mont Blanc Tunnel opened in 1965 and is about 11.6 kilometers long.",
       "sources": {
         "urls": [],
         "checkedAt": "2026-11-01T00:00:00.000Z"
@@ -68,320 +142,374 @@
     },
     {
       "category": "film_and_tv",
-      "id": "625fd755dc0dd3b72da64d34",
-      "correctAnswer": "1991",
+      "id": "622a1c377cc59eab6f950418",
+      "correctAnswer": "Pennsylvania",
       "incorrectAnswers": [
-        "1983",
-        "1987",
-        "1995"
+        "Ohio",
+        "Maryland",
+        "Delaware"
       ],
       "question": {
-        "text": "In which year was Beauty and the Beast released?"
+        "text": "In which American state is George A. Romero's 1968 film 'Night Of The Living Dead' set?"
       },
       "tags": [
         "category:film-and-tv",
-        "org:disney",
+        "category:geography",
         "topic:film",
-        "topic:animated-films",
-        "era:1990s",
+        "topic:horror",
+        "place:pennsylvania",
+        "place:us-states",
+        "place:united-states",
+        "place:north-america",
+        "place:americas",
+        "place:mid-atlantic",
+        "era:1960s",
         "era:20th-century"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "It arrived near the start of Disney's celebrated run of animated hits in the early 1990s.",
-      "explanation": "Beauty and the Beast was released in 1991 and became the first animated feature nominated for the Academy Award for Best Picture.",
+      "hint": "The story unfolds in the state whose western hub is Pittsburgh, Romero's longtime filmmaking base.",
+      "explanation": "Pennsylvania is the setting; Romero also filmed the movie around Evans City, north of Pittsburgh.",
       "sources": {
         "urls": [
-          "https://www.ebsco.com/research-starters/film/beauty-and-beast-film#:~:text=%22Beauty%20and%20the%20Beast%22,first%20released%20in%201991"
+          "https://en.wikipedia.org/w/index.php?title=Night_of_the_Living_Dead&oldid=1386085871"
         ],
-        "checkedAt": "2026-11-19T13:14:01.781Z"
+        "checkedAt": "2026-11-18T16:58:33.567Z"
       }
     },
     {
       "category": "geography",
-      "id": "622a1c387cc59eab6f9508ce",
-      "correctAnswer": "Laos",
+      "id": "622a1c357cc59eab6f94ff85",
+      "correctAnswer": "Lincoln",
       "incorrectAnswers": [
-        "Malaysia",
-        "Singapore",
-        "Brunei"
+        "Omaha",
+        "Nebraska City",
+        "Kearney"
       ],
       "question": {
-        "text": "Which of these countries borders Cambodia?"
+        "text": "What is the capital of Nebraska?"
       },
       "tags": [
         "category:geography",
-        "topic:borders",
-        "place:asia",
-        "place:southeast-asia"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The landlocked country directly north of Cambodia has Vientiane as its capital.",
-      "explanation": "Laos is landlocked and shares its southern border with Cambodia along the Mekong River.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Cambodia#:~:text=Cambodia%2C%20about%20one%2Dthird%20the,the%20Gulf%20of%20Thailand"
-        ],
-        "checkedAt": "2026-11-18T17:00:53.310Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "6233857b62eaad73716a8c73",
-      "correctAnswer": "Hartford",
-      "incorrectAnswers": [
-        "Belford",
-        "Scranton",
-        "Bellaclaire"
-      ],
-      "question": {
-        "text": "What U.S city is known as Insurance City?"
-      },
-      "tags": [
-        "category:geography",
-        "topic:nicknames",
-        "place:cities",
+        "place:us-states",
         "place:united-states",
         "place:north-america",
         "place:americas",
-        "place:new-england"
+        "place:midwest",
+        "place:great-plains"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Connecticut's capital has long been a major center for the insurance industry.",
-      "explanation": "Hartford is also commonly called the Insurance Capital of the World, reflecting its concentration of insurers.",
+      "explanation": "Lincoln is home to the Nebraska State Capitol. Nebraska has the only state legislature in the country with a single chamber.",
       "sources": {
         "urls": [
-          "https://kids.britannica.com/students/article/Hartford/274785#:~:text=Many%20insurance%20firms%20have,often%20called%20Insurance%20City"
+          "https://www.britannica.com/place/Lincoln-Nebraska#:~:text=Lincoln%2C%20city%2C%20capital%20and,(1869)%20of%20Lancaster%20county"
         ],
-        "checkedAt": "2026-11-19T08:46:03.492Z"
+        "checkedAt": "2026-11-18T14:42:01.323Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "623742e0cb85f7ce9e949dfa",
+      "correctAnswer": "Tashkent",
+      "incorrectAnswers": [
+        "Ulaanbaatar",
+        "Yaren District",
+        "Tarawa"
+      ],
+      "question": {
+        "text": "What is the capital city of Uzbekistan?"
+      },
+      "tags": [
+        "category:geography",
+        "place:capital-cities",
+        "place:asia",
+        "place:central-asia"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It is also the largest city in Central Asia.",
+      "explanation": "Tashkent was an important stop on the Silk Road, the historic trade network linking East and West.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Tashkent#:~:text=Tashkent%2C%20capital%20of%20Uzbekistan,city%20in%20Central%20Asia"
+        ],
+        "checkedAt": "2026-11-19T09:17:20.777Z"
       }
     },
     {
       "category": "science",
-      "id": "622a1c3e7cc59eab6f9522eb",
-      "correctAnswer": "Butterflies and moths",
+      "id": "622a1c3e7cc59eab6f952229",
+      "correctAnswer": "Jurassic",
       "incorrectAnswers": [
-        "Beetles",
-        "Dragonflies",
-        "Bees and wasps"
+        "Triassic",
+        "Cretaceous",
+        "Devonian"
       ],
       "question": {
-        "text": "Which order of insects is called Lepidoptera?"
+        "text": "In which time period did the diplodocus live?"
       },
       "tags": [
         "category:science",
-        "animal:animals",
-        "animal:insects",
-        "animal:invertebrates",
-        "animal:taxonomy",
-        "science:biology"
+        "animal:dinosaurs",
+        "science:palaeontology"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Their wings are covered with tiny overlapping scales.",
-      "explanation": "Butterflies and moths make up the order Lepidoptera, a name derived from Greek words for “scale” and “wing,” referring to the scales on their wings.",
+      "hint": "Its fossils are famously found in the Morrison Formation of western North America.",
+      "explanation": "Diplodocus lived during the Late Jurassic, and its fossils are known from the Morrison Formation in western North America.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/animal/lepidopteran#:~:text=Lepidoptera%2C%20(order%20Lepidoptera)%2C%20insect,butterflies%2C%20moths%2C%20and%20skippers"
+          "https://www.britannica.com/animal/Diplodocus#:~:text=Diplodocus%20(genus%20Diplodocus)%2C%20gigantic,146%20million%20years%20ago)"
         ],
-        "checkedAt": "2026-11-19T08:10:49.678Z"
+        "checkedAt": "2026-11-19T08:10:30.479Z"
       }
     },
     {
-      "category": "geography",
-      "id": "625e9ecd796f721e95543f6d",
-      "correctAnswer": "Iran",
+      "category": "music",
+      "id": "622a1c357cc59eab6f94fe6c",
+      "correctAnswer": "Britney Spears",
       "incorrectAnswers": [
-        "Costa Rica",
-        "Brazil",
-        "Azerbaijan"
+        "Christina Aguilera",
+        "Jessica Simpson",
+        "Mandy Moore"
       ],
       "question": {
-        "text": "Which country's flag fits the description of 'Three equal horizontal bands of green white and red.'?"
+        "text": "Which American singer, songwriter, dancer and actress released the song 'Hold It Against Me'?"
       },
       "tags": [
-        "category:geography",
-        "category:general-knowledge",
-        "topic:flags",
-        "topic:national-symbols",
-        "place:iran",
-        "place:asia",
-        "place:middle-east"
+        "category:music",
+        "music:musicians",
+        "music:pop"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "A red emblem sits in the center of its white band.",
-      "explanation": "Iran's flag features a central national emblem and repeated Kufic script along the borders between its bands.",
+      "hint": "She first became a global pop star with the debut single '...Baby One More Time'.",
+      "explanation": "Britney Spears released “Hold It Against Me” as the lead single from her 2011 album Femme Fatale.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T13:13:23.495Z"
+        "urls": [
+          "https://bbc.com/news/entertainment-arts-12248834#:~:text=Hold%20It%20Against%20Me,single%20of%20Spears'%20career"
+        ],
+        "checkedAt": "2026-11-18T14:41:14.504Z"
       }
     },
     {
-      "category": "geography",
-      "id": "64b9a297fa11352f5124c35b",
-      "correctAnswer": "Tallahassee",
+      "category": "arts_and_literature",
+      "id": "622a1c397cc59eab6f950dee",
+      "correctAnswer": "E. L. James",
       "incorrectAnswers": [
-        "Miami",
-        "Orlando",
-        "Jacksonville"
+        "Oscar Wilde",
+        "Charles Dickens",
+        "Nick Hornby"
       ],
       "question": {
-        "text": "Which city of Florida got its name from Creek words meaning 'old town'?"
+        "text": "Which author wrote 'Fifty Shades of Grey'?"
       },
       "tags": [
+        "category:arts-and-literature",
+        "topic:literature",
+        "topic:modern-fiction",
+        "topic:romance"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its author first developed the story as online fan fiction inspired by the Twilight novels.",
+      "explanation": "E. L. James first developed the story as Twilight fan fiction before revising it into the novel.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/E-L-James"
+        ],
+        "checkedAt": "2026-11-18T18:10:46.771Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "622a1c367cc59eab6f950402",
+      "correctAnswer": "Cuba",
+      "incorrectAnswers": [
+        "Puerto Rico",
+        "Mexico",
+        "The Bahamas"
+      ],
+      "question": {
+        "text": "In 1763, Spain ceded Florida to Britain in exchange for which territory?"
+      },
+      "tags": [
+        "category:history",
         "category:geography",
-        "category:society-and-culture",
-        "place:cities",
+        "topic:colonialism",
         "place:florida",
         "place:united-states",
         "place:north-america",
         "place:americas",
         "place:us-south",
-        "topic:etymology",
-        "topic:language"
+        "place:cuba",
+        "place:latin-america",
+        "place:caribbean",
+        "era:18th-century"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "It is Florida's capital, located in the Panhandle.",
-      "explanation": "Tallahassee is Florida's capital, near the Georgia border in the state's Panhandle.",
+      "hint": "British forces had captured Havana during the Seven Years’ War.",
+      "explanation": "Under the 1763 Treaty of Paris, Britain returned Havana and Cuba to Spain, while Spain ceded Florida to Britain.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/place/Tallahassee#:~:text=As%20a%20central%20location,the%20capital%20in%201824"
+          "https://history.state.gov/milestones/1750-1775/treaty-of-paris#:~:text=Under%20Choiseul%E2%80%99s%20plan%2C%20Britain,over%20to%20Great%20Britain"
         ],
-        "checkedAt": "2026-11-20T14:35:11.603Z"
+        "checkedAt": "2026-11-18T16:58:27.367Z"
       }
     },
     {
-      "category": "geography",
-      "id": "622a1c387cc59eab6f950867",
-      "correctAnswer": "Liberia",
+      "category": "arts_and_literature",
+      "id": "65056eb27a97013de78b533f",
+      "correctAnswer": "Operas",
       "incorrectAnswers": [
-        "Guinea-Bissau",
-        "Ivory Coast",
-        "The Gambia"
+        "Paintings",
+        "Novels",
+        "Sculptures"
       ],
       "question": {
-        "text": "Which of these countries borders Sierra Leone?"
+        "text": "For what is Giacomo Puccini mainly known?"
       },
       "tags": [
-        "category:geography",
-        "topic:borders",
-        "place:africa",
-        "place:western-africa",
-        "place:sub-saharan-africa"
+        "category:arts-and-literature",
+        "category:music",
+        "music:classical",
+        "music:composers",
+        "music:opera"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Its capital, Monrovia, lies southeast of Sierra Leone.",
-      "explanation": "Liberia’s capital, Monrovia, was named for U.S. President James Monroe.",
+      "hint": "La Bohème, Tosca, and Madama Butterfly are among his best-known works.",
+      "explanation": "Puccini is chiefly known for operas, including La Bohème, Tosca, and Madama Butterfly.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/place/Sierra-Leone#:~:text=Sierra%20Leone%20is%20bordered,by%20the%20Atlantic%20Ocean"
+          "https://en.wikipedia.org/w/index.php?title=Giacomo_Puccini&oldid=1380286625#:~:text=Giacomo%20Antonio%20Domenico%20Michele,primarily%20for%20his%20operas"
         ],
-        "checkedAt": "2026-11-18T17:00:51.261Z"
+        "checkedAt": "2026-11-20T14:37:51.230Z"
       }
     },
     {
       "category": "film_and_tv",
-      "id": "625699239da29df7b05f72b4",
-      "correctAnswer": "Quentin Beck",
+      "id": "622a1c347cc59eab6f94f919",
+      "correctAnswer": "In the Heat of the Night",
       "incorrectAnswers": [
-        "Obadiah Stane",
-        "James \"Rhodey\" Rhodes",
-        "Dr. Hank Pym"
+        "To Kill a Mockingbird",
+        "The Good, the Bad, and the Ugly",
+        "Fargo"
       ],
       "question": {
-        "text": "Jake Gyllenhaal plays the role of which character in the Marvel Cinematic Universe?"
+        "text": "Which film contains the character 'Detective Virgil Tibbs'?"
       },
       "tags": [
         "category:film-and-tv",
-        "category:society-and-culture",
-        "person:actors",
+        "topic:film",
         "topic:fictional-characters",
-        "topic:pop-culture",
-        "topic:superheroes",
-        "work:marvel",
-        "work:marvel-cinematic-universe"
+        "topic:crime-fiction"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "He befriends Peter Parker in Spider-Man: Far From Home while presenting himself as a hero from another dimension.",
-      "explanation": "Quentin Beck is revealed as Mysterio, using projection technology to stage attacks and manipulate public perception.",
+      "hint": "Sidney Poitier portrays this Philadelphia detective in a murder investigation set in the American South.",
+      "explanation": "In the Heat of the Night won the Academy Award for Best Picture, while Rod Steiger won Best Actor for playing police chief Bill Gillespie.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Spider-Man%3A_Far_From_Home&oldid=1385704621#:~:text=Jake%20Gyllenhaal%20as%20Quentin,Earth%2D833%20in%20the%20multiverse"
+          "https://www.ebsco.com/research-starters/film/heat-night"
         ],
-        "checkedAt": "2026-11-19T13:12:20.210Z"
-      }
-    },
-    {
-      "category": "sport_and_leisure",
-      "id": "622a1c367cc59eab6f950028",
-      "correctAnswer": "Tennis",
-      "incorrectAnswers": [
-        "Rugby",
-        "Baseball",
-        "Golf"
-      ],
-      "question": {
-        "text": "With which sport do you associate `Flushing Meadows`?"
-      },
-      "tags": [
-        "category:sport-and-leisure",
-        "sport:tennis",
-        "sport:racket-sports",
-        "sport:sports",
-        "sport:sports-venues",
-        "place:new-york-city",
-        "place:new-york-state",
-        "place:united-states",
-        "place:north-america",
-        "place:americas",
-        "place:mid-atlantic"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "New York’s U.S. Open championship is held at this park.",
-      "explanation": "Tennis's U.S. Open is one of the sport's four Grand Slam tournaments.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=USTA_Billie_Jean_King_National_Tennis_Center&oldid=1373441939"
-        ],
-        "checkedAt": "2026-11-18T14:42:26.764Z"
+        "checkedAt": "2026-11-18T08:39:47.756Z"
       }
     },
     {
       "category": "film_and_tv",
-      "id": "622a1c367cc59eab6f950207",
-      "correctAnswer": "Ron Howard",
+      "id": "622a1c347cc59eab6f94faf5",
+      "correctAnswer": "Frances McDormand",
       "incorrectAnswers": [
-        "Steven Spielberg",
-        "Woody Allen",
-        "Martin Scorsese"
+        "Sally Hawkins",
+        "Margot Robbie",
+        "Saoirse Ronan"
       ],
       "question": {
-        "text": "Which director directed Apollo 13?"
+        "text": "Who won the Academy Award for Best Actress for playing Mildred in Three Billboards outside Ebbing, Missouri?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "event:academy-awards",
+        "person:actors",
+        "topic:film"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Nominees in the same category included Sally Hawkins and Margot Robbie.",
+      "explanation": "Frances McDormand won the Academy Award for Best Actress for playing Mildred in Three Billboards outside Ebbing, Missouri, at the 90th Academy Awards held in 2018.",
+      "sources": {
+        "urls": [
+          "https://deadline.com/2018/03/frances-mcdormand-wins-oscar-best-actress-inclusion-rider-1202310705"
+        ],
+        "checkedAt": "2026-11-18T10:16:34.088Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "622a1c347cc59eab6f94fa20",
+      "correctAnswer": "Jackson Pollock",
+      "incorrectAnswers": [
+        "Raphael",
+        "René Magritte",
+        "Gustave Courbet"
+      ],
+      "question": {
+        "text": "Which artist painted \"No. 5, 1948\"?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "topic:art",
+        "topic:painting",
+        "topic:modern-art",
+        "person:artists"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He became a leading Abstract Expressionist, famous for dripping paint onto canvases laid on the floor.",
+      "explanation": "Jackson Pollock helped define Abstract Expressionism, using a drip technique that let him work across large canvases laid flat.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=No._5%2C_1948&oldid=1372526884#:~:text=No.%205%2C%201948%20is,the%20abstract%20expressionist%20movement"
+        ],
+        "checkedAt": "2026-11-18T09:21:24.966Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "64dfa27da6681754ea052bad",
+      "correctAnswer": "Christian Bale",
+      "incorrectAnswers": [
+        "Hugh Jackman",
+        "Robert Downey Jr.",
+        "Leonardo DiCaprio"
+      ],
+      "question": {
+        "text": "Which actor played the magician Alfred Borden in the movie 'The Prestige'?"
       },
       "tags": [
         "category:film-and-tv",
@@ -391,600 +519,459 @@
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Before directing, he played Richie Cunningham on Happy Days.",
-      "explanation": "Ron Howard was also widely known as Richie Cunningham on Happy Days before becoming a film director.",
+      "hint": "The actor later played Bruce Wayne in Christopher Nolan’s Batman trilogy.",
+      "explanation": "Christian Bale and Hugh Jackman play rival magicians in The Prestige; Jackman portrays Robert Angier, while Bale portrays Alfred Borden.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Apollo_13_%28film%29&oldid=1386342762#:~:text=Apollo%2013%20is%20a,Harris%20and%20Kathleen%20Quinlan"
+          "https://d23.com/a-to-z/prestige-the-film/"
         ],
-        "checkedAt": "2026-11-18T15:44:35.372Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c357cc59eab6f94feed",
-      "correctAnswer": "David Bowie",
-      "incorrectAnswers": [
-        "Elton John",
-        "Rod Stewart",
-        "Sting"
-      ],
-      "question": {
-        "text": "Which musician released the 1977 album 'Low'?"
-      },
-      "tags": [
-        "category:music",
-        "music:david-bowie",
-        "music:albums",
-        "era:1970s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This album began a trilogy that continued with Heroes and Lodger.",
-      "explanation": "Low was the first album in David Bowie's Berlin trilogy, followed by Heroes and Lodger.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-01T00:00:00.000Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "6357fd1d68bd5000211e717e",
-      "correctAnswer": "Sri Lanka",
-      "incorrectAnswers": [
-        "Uganda",
-        "Taiwan",
-        "Algeria"
-      ],
-      "question": {
-        "text": "Tamil is a language spoken in which of these countries?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:geography",
-        "topic:languages-of-the-world",
-        "place:sri-lanka",
-        "place:asia",
-        "place:south-asia"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "A large Tamil-speaking community lives on the island nation just southeast of India.",
-      "explanation": "Sri Lanka recognizes Tamil as an official language alongside Sinhala, reflecting its Tamil-speaking community.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Tamil_language&oldid=1386071279#:~:text=Tamil%20(%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D%2C%20Tami%E1%B8%BB%2C%20pronounced,Provinces%20in%20Sri%20Lanka"
-        ],
-        "checkedAt": "2026-11-19T14:25:51.625Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c367cc59eab6f950203",
-      "correctAnswer": "Robert Wise",
-      "incorrectAnswers": [
-        "Steven Spielberg",
-        "Woody Allen",
-        "Martin Scorsese"
-      ],
-      "question": {
-        "text": "Which director directed The Sound of Music?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "work:the-sound-of-music",
-        "era:1960s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The same filmmaker also directed the 1961 film version of West Side Story.",
-      "explanation": "Robert Wise won the Academy Award for Best Director for both The Sound of Music and West Side Story.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=The_Sound_of_Music_%28film%29&oldid=1382971457#:~:text=The%20Sound%20of%20Music,written%20by%20Ernest%20Lehman"
-        ],
-        "checkedAt": "2026-11-18T15:44:34.369Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "622a1c367cc59eab6f9503ac",
-      "correctAnswer": "Germany",
-      "incorrectAnswers": [
-        "Switzerland",
-        "Denmark",
-        "France"
-      ],
-      "question": {
-        "text": "Which country was first to operate an old age pension scheme?"
-      },
-      "tags": [
-        "category:history",
-        "category:geography",
-        "category:society-and-culture",
-        "place:germany",
-        "place:europe",
-        "place:central-europe",
-        "place:western-europe",
-        "topic:politics",
-        "topic:economics",
-        "era:19th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The scheme was part of social reforms introduced under Chancellor Otto von Bismarck.",
-      "explanation": "Germany established the first national old-age pension insurance system in 1889, as part of Bismarck's social reforms.",
-      "sources": {
-        "urls": [
-          "https://www.ssa.gov/history/ottob.html#:~:text=Germany%20became%20the%20first,Chancellor%2C%20Otto%20von%20Bismarck"
-        ],
-        "checkedAt": "2026-11-18T15:46:17.581Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c357cc59eab6f94fd71",
-      "correctAnswer": "Rachmaninoff",
-      "incorrectAnswers": [
-        "Beethoven",
-        "Mozart",
-        "Stravinsky"
-      ],
-      "question": {
-        "text": "Whose 'Rhapsody on a Theme of Paganini' is a standard part of the piano repertoire?"
-      },
-      "tags": [
-        "category:music",
-        "music:classical",
-        "music:composers"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He was a Russian composer-pianist.",
-      "explanation": "Sergei Rachmaninoff composed his Rhapsody on a Theme of Paganini in 1934 for piano and orchestra; its 18th variation is famous.",
-      "sources": {
-        "urls": [
-          "https://saskatoonsymphony.org/paganini-variations#:~:text=Rachmaninoff%E2%80%99s%20Rhapsody%20is%20a,in%20the%20piano%20repertoire"
-        ],
-        "checkedAt": "2026-11-18T13:28:41.947Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "622a1c3c7cc59eab6f951a11",
-      "correctAnswer": "James Garfield",
-      "incorrectAnswers": [
-        "John F Kennedy",
-        "Abraham Lincoln",
-        "Bill Buchanan"
-      ],
-      "question": {
-        "text": "Which U.S. president was fatally shot in 1881?"
-      },
-      "tags": [
-        "category:history",
-        "category:society-and-culture",
-        "event:assassinations",
-        "era:19th-century",
-        "person:us-presidents",
-        "topic:american-history",
-        "topic:law-and-crime"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The attack came just months into his presidency, at a Washington, D.C., train station.",
-      "explanation": "James Garfield died in September 1881, months after the shooting; infection and complications from treatment contributed to his death.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Assassination_of_James_A._Garfield&oldid=1383054517"
-        ],
-        "checkedAt": "2026-11-19T00:33:07.387Z"
+        "checkedAt": "2026-12-22T10:10:38.239Z"
       }
     },
     {
       "category": "geography",
-      "id": "62374029cb85f7ce9e949ce2",
-      "correctAnswer": "Nicosia",
+      "id": "622a1c387cc59eab6f9507fc",
+      "correctAnswer": "Asia",
       "incorrectAnswers": [
-        "Riga",
-        "Dodoma",
-        "Port-au-Prince"
+        "South America",
+        "Oceania",
+        "Europe"
       ],
       "question": {
-        "text": "What is the capital city of Cyprus?"
+        "text": "The country of Maldives is on which continent?"
       },
       "tags": [
         "category:geography",
-        "place:capital-cities",
-        "place:europe",
-        "place:southern-europe",
-        "place:mediterranean"
+        "place:asia",
+        "place:south-asia",
+        "place:indian-ocean-islands"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The island's capital is famously divided by a UN buffer zone.",
-      "explanation": "Nicosia is divided by the Green Line, a UN-monitored buffer zone that has separated the city's two sides since 1974.",
+      "hint": "It is an island nation in the Indian Ocean, southwest of India and Sri Lanka.",
+      "explanation": "The Maldives is an archipelago in the Indian Ocean, just southwest of India and Sri Lanka, placing it in Asia.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/place/Nicosia#:~:text=Nicosia%2C%20city%20and%20capital,the%20Republic%20of%20Cyprus"
+          "https://en.wikipedia.org/w/index.php?title=Maldives&oldid=1386392011#:~:text=The%20Maldives%2C%20officially%20the,of%20the%20Arabian%20Sea"
         ],
-        "checkedAt": "2026-11-19T09:16:40.796Z"
+        "checkedAt": "2026-11-18T17:00:41.974Z"
       }
     },
     {
-      "category": "history",
-      "id": "622a1c367cc59eab6f950360",
-      "correctAnswer": "John Lennon",
+      "category": "arts_and_literature",
+      "id": "6ac9c893820305a9f62c50bb",
+      "correctAnswer": "Mary Wollstonecraft",
       "incorrectAnswers": [
-        "John F Kennedy",
-        "Martin Luther King Jr",
-        "Harvey Milk"
+        "Jane Austen",
+        "Fanny Burney",
+        "Elizabeth Gaskell"
       ],
       "question": {
-        "text": "Who was assassinated on December 8, 1980 in New York City?"
+        "text": "Which early feminist author was the mother of Mary Shelley, who wrote 'Frankenstein'?"
       },
       "tags": [
+        "category:arts-and-literature",
         "category:history",
-        "category:music",
         "category:society-and-culture",
-        "event:assassinations",
-        "era:1980s",
-        "era:20th-century",
-        "music:the-beatles",
-        "music:musicians",
-        "topic:law-and-crime"
+        "era:18th-century",
+        "person:authors",
+        "topic:british-literature",
+        "topic:literature",
+        "topic:womens-history"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The former Beatle was also known for solo songs such as “Imagine.”",
-      "explanation": "John Lennon was shot by Mark David Chapman outside the Dakota, his apartment building on Manhattan's Upper West Side.",
+      "hint": "She argued for women's education in the influential A Vindication of the Rights of Woman.",
+      "explanation": "Mary Wollstonecraft wrote A Vindication of the Rights of Woman, a foundational work arguing for women's education and equality.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/biography/John-Lennon#:~:text=John%20Lennon%20was%20shot,on%20December%208%2C%201980"
+          "https://britannica.com/biography/Mary-Wollstonecraft#:~:text=The%20marriage%20was%20happy,the%20author%20of%20Frankenstein"
         ],
-        "checkedAt": "2026-11-18T15:45:55.666Z"
+        "checkedAt": "2026-11-24T21:47:28.641Z"
       }
     },
     {
       "category": "science",
-      "id": "645cb17f7d263fd5097043d7",
-      "correctAnswer": "44",
+      "id": "63a0394bc7d86251f9b65c37",
+      "correctAnswer": "13.8 billion years",
       "incorrectAnswers": [
-        "22",
-        "66",
-        "88"
+        "13.8 quadrillion years",
+        "13.8 million years",
+        "13.8 thousand years"
       ],
       "question": {
-        "text": "What is the lowest common multiple of 22 and 44?"
+        "text": "What is the approximate age of the universe?"
       },
       "tags": [
         "category:science",
-        "science:mathematics",
-        "science:numbers"
+        "science:astronomy",
+        "science:stars-and-galaxies"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "One number is exactly twice the other, so the larger is already a common multiple.",
-      "explanation": "44 is divisible by 22, so it is already a multiple of both numbers; no smaller positive number can be a common multiple.",
+      "hint": "The oldest stars formed not long after the Big Bang, providing a cosmic clock.",
+      "explanation": "The 13.8-billion-year estimate comes from measurements of cosmic expansion and the cosmic microwave background, the afterglow of the Big Bang.",
       "sources": {
         "urls": [
-          "https://byjus.com/maths/lcm-of-22-and-44/#:~:text=The%20Least%20Common%20Multiple,and%2044%20is%2044"
+          "https://science.nasa.gov/exoplanets/what-is-the-universe/#:~:text=The%20universe%2C%20on%20the,13.8%20billion%20years%20old"
         ],
-        "checkedAt": "2026-11-19T18:24:43.612Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "63afff822d1dcedfbb654556",
-      "correctAnswer": "Malvolio",
-      "incorrectAnswers": [
-        "Hamlet",
-        "Polonius",
-        "Gertrude"
-      ],
-      "question": {
-        "text": "Which of the following characters is not in 'Hamlet'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:fictional-characters",
-        "topic:literature",
-        "work:hamlet"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The pompous steward who falls for a cruel prank belongs to another Shakespeare comedy.",
-      "explanation": "Malvolio is the steward in Twelfth Night. Hamlet, Polonius, and Gertrude all appear in Hamlet.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T16:24:32.635Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "645fcc90541c4d4fc8cf309c",
-      "correctAnswer": "The Gregorian calendar",
-      "incorrectAnswers": [
-        "The Julian calendar",
-        "The Hebrew calendar",
-        "The Islamic calendar"
-      ],
-      "question": {
-        "text": "What is the name of the calendar first used in 1582, in which January is the first month of the year?"
-      },
-      "tags": [
-        "category:history",
-        "category:general-knowledge",
-        "topic:calendar-and-time",
-        "era:16th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its first adoption omitted ten dates from October to bring the seasons back into alignment.",
-      "explanation": "The Gregorian calendar was introduced under Pope Gregory XIII to correct seasonal drift that had accumulated under the Julian calendar.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Gregorian-calendar"
-        ],
-        "checkedAt": "2026-11-19T18:25:09.493Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "6233858b62eaad73716a8c79",
-      "correctAnswer": "Minnesota",
-      "incorrectAnswers": [
-        "Texas",
-        "Florida",
-        "Iowa"
-      ],
-      "question": {
-        "text": "What U.S state is known as The Land of 10,000 Lakes?"
-      },
-      "tags": [
-        "category:geography",
-        "place:us-states",
-        "place:united-states",
-        "place:north-america",
-        "place:americas",
-        "place:midwest",
-        "topic:nicknames"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its Twin Cities are Minneapolis and St. Paul.",
-      "explanation": "Minnesota has 11,842 lakes of at least 10 acres, making the familiar nickname an understatement.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Minnesota#:~:text=Minnesota%20is%20known%20for,%E2%80%9CLand%20of%2010%2C000%20Lakes.%E2%80%9D"
-        ],
-        "checkedAt": "2026-11-19T08:46:04.159Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "6ac241857457498440f6ee6c",
-      "correctAnswer": "Jan III Sobieski",
-      "incorrectAnswers": [
-        "Casimir III",
-        "Vladislaus II",
-        "Augustus II"
-      ],
-      "question": {
-        "text": "Which Polish king led the relief of Vienna in 1683?"
-      },
-      "tags": [
-        "category:history",
-        "event:battles",
-        "topic:military",
-        "era:17th-century",
-        "place:austria",
-        "place:europe",
-        "place:alps",
-        "place:central-europe"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "His Polish army's famed Winged Hussars played a key role in breaking the Ottoman siege.",
-      "explanation": "Jan III Sobieski commanded Polish forces at the Battle of Vienna, where the Winged Hussars helped rout the besieging Ottoman army.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/John-III-Sobieski"
-        ],
-        "checkedAt": "2026-11-24T21:47:05.145Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "622a1c377cc59eab6f950420",
-      "correctAnswer": "India",
-      "incorrectAnswers": [
-        "Brazil",
-        "China",
-        "Indonesia"
-      ],
-      "question": {
-        "text": "In which country did the Sepoy Mutiny occur?"
-      },
-      "tags": [
-        "category:history",
-        "category:geography",
-        "place:india",
-        "place:asia",
-        "place:south-asia",
-        "place:british-empire",
-        "era:19th-century",
-        "topic:colonialism"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The 1857 uprising targeted the British company that governed much of the South Asian subcontinent.",
-      "explanation": "India was the setting for the 1857 rebellion against the East India Company; its aftermath brought direct British Crown rule.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-01T00:00:00.000Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c397cc59eab6f950ed4",
-      "correctAnswer": "Nikolai Gogol",
-      "incorrectAnswers": [
-        "Virginia Woolf",
-        "Alexander Pushkin",
-        "Ayn Rand"
-      ],
-      "question": {
-        "text": "Which author wrote 'Taras Bulba'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:literature",
-        "topic:classic-literature",
-        "topic:russian-literature",
-        "person:authors"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The same writer created the satirical novel Dead Souls and the short story The Nose.",
-      "explanation": "Nikolai Gogol’s novella depicts the life of Ukrainian Cossacks and their struggle against Polish rule.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Taras-Bulba#:~:text=Taras%20Bulba%2C%20story%20by,in%20the%20book%20Mirgorod"
-        ],
-        "checkedAt": "2026-11-18T22:27:01.126Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c397cc59eab6f950e09",
-      "correctAnswer": "Suzanne Collins",
-      "incorrectAnswers": [
-        "Frederik Pohl",
-        "Dan Brown",
-        "Philip K. Dick"
-      ],
-      "question": {
-        "text": "Which author wrote 'Catching Fire'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "person:authors",
-        "topic:literature",
-        "topic:young-adult-fiction",
-        "work:the-hunger-games"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its author also created Katniss Everdeen and the dystopian world of Panem.",
-      "explanation": "Suzanne Collins also wrote The Hunger Games and Mockingjay; Catching Fire follows Katniss after her victory in the first novel.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/The-Hunger-Games-trilogy#:~:text=The%20Hunger%20Games%20trilogy,(2009)%2C%20and%20Mockingjay%20(2010)"
-        ],
-        "checkedAt": "2026-11-18T18:10:55.007Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c347cc59eab6f94f955",
-      "correctAnswer": "The Quiet American",
-      "incorrectAnswers": [
-        "The Swimmer",
-        "Tinker, Tailor, Soldier, Spy",
-        "The World According to Garp"
-      ],
-      "question": {
-        "text": "Which book contains the character 'Alden Pyle'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:literature",
-        "topic:modern-fiction",
-        "topic:british-literature",
-        "topic:fictional-characters"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Graham Greene's novel follows a British journalist amid Vietnam's struggle for independence.",
-      "explanation": "The Quiet American is narrated by British journalist Thomas Fowler, whose perspective shapes the novel's account of Pyle's actions in Vietnam.",
-      "sources": {
-        "urls": [
-          "https://www.ebsco.com/research-starters/literature-and-writing/quiet-american-analysis-major-characters"
-        ],
-        "checkedAt": "2026-11-18T08:59:07.434Z"
+        "checkedAt": "2026-11-19T16:23:52.543Z"
       }
     },
     {
       "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94fafd",
-      "correctAnswer": "Meryl Streep",
+      "id": "622a1c347cc59eab6f94fbd6",
+      "correctAnswer": "\"I’m the guy who does his job. You must be the other guy.\"",
       "incorrectAnswers": [
-        "Glenn Close",
-        "Viola Davis",
-        "Rooney Mara"
+        "\"You motorboatin’ son of a b****!\"",
+        "\"I am big! It's the pictures that got small.\"",
+        "\"I'm gonna make him an offer he can't refuse.\""
       ],
       "question": {
-        "text": "Who won the 2011 Academy Award for Best Leading Actress for playing the role of Margaret Thatcher in The Iron Lady?"
+        "text": "Which of these quotes is from the film 'The Departed'?"
       },
       "tags": [
         "category:film-and-tv",
-        "event:academy-awards",
-        "topic:awards-and-honours",
         "topic:film",
-        "person:actors",
-        "person:meryl-streep",
-        "era:2010s",
-        "era:21st-century"
+        "topic:film-quotes"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The same actor played Julia Child in the film Julie & Julia.",
-      "explanation": "Meryl Streep's win for The Iron Lady was her third Academy Award; she had earlier won for Kramer vs. Kramer and Sophie's Choice.",
+      "hint": "Boston’s undercover-cop thriller pits a police mole against a mob mole.",
+      "explanation": "The quote is spoken by Sgt. Sean Dignam, played by Mark Wahlberg, who received an Academy Award nomination for the role.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/biography/Meryl-Streep"
+          "https://gq.com/story/i-smell-a-rat"
         ],
-        "checkedAt": "2026-11-18T10:16:36.110Z"
+        "checkedAt": "2026-11-18T10:19:45.244Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c347cc59eab6f94f906",
+      "correctAnswer": "Angela Lansbury",
+      "incorrectAnswers": [
+        "Anne Bancroft",
+        "Katharine Hepburn",
+        "Holly Hunter"
+      ],
+      "question": {
+        "text": "Which actress played the role of Mrs. Iselin in The Manchurian Candidate?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "person:actors",
+        "topic:classic-hollywood"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "She later became famous as mystery writer Jessica Fletcher in Murder, She Wrote.",
+      "explanation": "Angela Lansbury earned an Academy Award nomination for Best Supporting Actress for her performance in the film.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-18T08:39:43.397Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "624333c3cfaae40c12961401",
+      "correctAnswer": "A Tiercel",
+      "incorrectAnswers": [
+        "A Drake",
+        "A Cock",
+        "A Billy"
+      ],
+      "question": {
+        "text": "What is the word for a male eagle?"
+      },
+      "tags": [
+        "category:science",
+        "animal:animals",
+        "animal:birds",
+        "topic:animal-terminology"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Falconers also use this term for a male falcon, which is usually smaller than the female.",
+      "explanation": "A tiercel is also the falconry term for a male falcon. In many birds of prey, males are smaller than females.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T11:50:08.571Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "622a1c3e7cc59eab6f952316",
+      "correctAnswer": "PVC",
+      "incorrectAnswers": [
+        "Plastic",
+        "Nylon",
+        "PoVy"
+      ],
+      "question": {
+        "text": "Developed in the USA in 1930, by what name is poly vinyl chloride better known?"
+      },
+      "tags": [
+        "category:science",
+        "category:history",
+        "science:chemistry",
+        "science:chemical-compounds",
+        "science:materials",
+        "science:inventions",
+        "topic:abbreviations-and-acronyms",
+        "era:1930s",
+        "era:20th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It is commonly used in plumbing pipes, electrical cable insulation, and vinyl flooring.",
+      "explanation": "PVC is a thermoplastic widely used in construction, including for pipes and window frames.",
+      "sources": {
+        "urls": [
+          "https://www.collinsdictionary.com/dictionary/english/pvc#:~:text=PVC%20is%20an%20abbreviation%20for%20'polyvinyl%20chloride'"
+        ],
+        "checkedAt": "2026-11-19T08:10:52.722Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "623735e5cfe13103f55eb57d",
+      "correctAnswer": "Eswatini",
+      "incorrectAnswers": [
+        "Switzerland",
+        "South Korea",
+        "Zambia"
+      ],
+      "question": {
+        "text": "Which region of the world uses '.sz' at the end of its web addresses?"
+      },
+      "tags": [
+        "category:geography",
+        "category:general-knowledge",
+        "topic:country-codes",
+        "place:eswatini",
+        "place:africa",
+        "place:southern-africa",
+        "place:sub-saharan-africa"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The country was known internationally as Swaziland until 2018.",
+      "explanation": "The .sz country-code domain reflects the former name Swaziland, which the country changed to Eswatini in 2018.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=.sz&oldid=1386262547#:~:text=.sz%20is%20the%20Internet,(%20ccTLD)%20for%20Eswatini"
+        ],
+        "checkedAt": "2026-11-19T08:46:45.918Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "622a1c357cc59eab6f94fd04",
+      "correctAnswer": "Aristotle",
+      "incorrectAnswers": [
+        "Baruch Spinoza",
+        "Ludwig Wittgenstein",
+        "Epictetus"
+      ],
+      "question": {
+        "text": "Which philosopher famously said 'Happiness lies in virtuous activity, and perfect happiness lies in the best activity, which is contemplative'?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "category:history",
+        "topic:philosophy",
+        "person:philosophers",
+        "topic:famous-quotes",
+        "era:ancient-greece",
+        "era:ancient-world"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He founded the Lyceum in Athens and tutored Alexander the Great.",
+      "explanation": "In the Nicomachean Ethics, Aristotle argues that happiness comes from virtuous activity and that contemplation is the highest form of it.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-18T13:26:38.171Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "622a1c3a7cc59eab6f95100b",
+      "correctAnswer": "Supermarine",
+      "incorrectAnswers": [
+        "Boeing",
+        "Avro",
+        "De Havilland"
+      ],
+      "question": {
+        "text": "Which aircraft manufacturer produced the Spitfire?"
+      },
+      "tags": [
+        "category:history",
+        "category:general-knowledge",
+        "category:science",
+        "event:world-war-ii",
+        "org:companies",
+        "topic:aviation",
+        "topic:military",
+        "topic:transport"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its Southampton factory also produced the Walrus, a biplane amphibious aircraft.",
+      "explanation": "Supermarine was a British aircraft maker, and the Spitfire became famous for its role in the Battle of Britain.",
+      "sources": {
+        "urls": [
+          "https://ingeniumcanada.org/aviation/artifact/supermarine-spitfire-mkiib"
+        ],
+        "checkedAt": "2026-11-18T22:28:19.235Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "622a1c397cc59eab6f950ea4",
+      "correctAnswer": "Neil Gaiman",
+      "incorrectAnswers": [
+        "Stephen King",
+        "H. P. Lovecraft",
+        "Douglas Adams"
+      ],
+      "question": {
+        "text": "Which author wrote 'The Sandman'?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "person:authors",
+        "topic:comics-and-graphic-novels",
+        "topic:fantasy",
+        "topic:horror"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its central character is Morpheus, the personification of dreams, in a celebrated comic-book series.",
+      "explanation": "Neil Gaiman's series centers on Dream, also known as Morpheus, and his interactions with the other members of the Endless.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/The-Sandman-comic#:~:text=Neil%20Gaiman%20wrote%20The,illustrated%20by%20multiple%20artists"
+        ],
+        "checkedAt": "2026-11-18T22:26:46.325Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "63d95300168979b94b2e4f73",
+      "correctAnswer": "David Ben-Gurion",
+      "incorrectAnswers": [
+        "Menachem Begin",
+        "Yitzhak Rabin",
+        "Ariel Sharon"
+      ],
+      "question": {
+        "text": "Who was the first Prime Minister of Israel?"
+      },
+      "tags": [
+        "category:history",
+        "category:society-and-culture",
+        "person:world-leaders",
+        "place:israel",
+        "place:asia",
+        "place:middle-east",
+        "place:levant",
+        "topic:politics"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He proclaimed Israel’s independence in 1948 and led the country at its founding.",
+      "explanation": "David Ben-Gurion served as prime minister when Israel declared independence and later returned to the office after a break.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/David-Ben-Gurion"
+        ],
+        "checkedAt": "2026-11-19T16:25:11.146Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "625740de9da29df7b05f73fe",
+      "correctAnswer": "After graduating, a student gives his entire savings to charity and hitchhikes to Alaska.",
+      "incorrectAnswers": [
+        "A detective hired to expose an adulterer finds himself caught up in a web of deceit.",
+        "A general accuses soldiers of cowardice and their commanding officer must defend them.",
+        "A former neo-nazi tries to prevent his brother from going down the same path that he did."
+      ],
+      "question": {
+        "text": "What is the plot of the movie Into the Wild?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "topic:film-plots"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The film adapts Jon Krakauer’s account of Chris McCandless’s journey into remote wilderness.",
+      "explanation": "Into the Wild follows Christopher McCandless, who leaves conventional life behind, gives away his money, and travels toward the Alaskan wilderness. The film is based on Jon Krakauer’s nonfiction book about McCandless.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-20T10:29:59.042Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c357cc59eab6f94fc41",
+      "correctAnswer": "\"What we've got here is failure to communicate.\"",
+      "incorrectAnswers": [
+        "\"Bond. James Bond.\"",
+        "\"That’s a bingo!\"",
+        "\"With great power comes great responsibility.\""
+      ],
+      "question": {
+        "text": "Which of these quotes is from the film 'Cool Hand Luke'?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "topic:film-quotes"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Paul Newman plays a defiant prisoner opposite a stern captain in this 1967 prison drama.",
+      "explanation": "The line is delivered by the prison captain, played by Strother Martin, during a confrontation with Luke.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=AFI%27s_100_Years...100_Movie_Quotes&oldid=1380096438#:~:text=%22%20What%20we've%20got,Hand%20Luke%20%7C%201967"
+        ],
+        "checkedAt": "2026-11-18T13:26:11.085Z"
       }
     }
   ]
