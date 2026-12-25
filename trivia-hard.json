@@ -1,131 +1,768 @@
 {
-  "gameDate": "2026-12-24",
+  "gameDate": "2026-12-25",
   "difficulty": "hard",
   "results": [
     {
-      "category": "society_and_culture",
-      "id": "6293ec9b7f41d6338b96eefd",
-      "correctAnswer": "Lao Tzu",
+      "category": "history",
+      "id": "622a1c3d7cc59eab6f951b8e",
+      "correctAnswer": "France",
       "incorrectAnswers": [
-        "Zoroaster",
-        "Mao Zedong",
-        "Sun Tzu"
+        "Italy",
+        "The United Kingdom",
+        "Spain"
       ],
       "question": {
-        "text": "Which influential historical person was the author of Tao Te Ching and founder of Taoism?"
+        "text": "In 1956, Tunisia gained independence from which country?"
+      },
+      "tags": [
+        "category:history",
+        "event:decolonisation",
+        "era:1950s",
+        "era:20th-century",
+        "place:tunisia",
+        "place:africa",
+        "place:northern-africa",
+        "place:france",
+        "place:europe",
+        "place:western-europe"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its capital is Paris.",
+      "explanation": "Independence ended the French protectorate established in 1881; Habib Bourguiba became Tunisia’s first president.",
+      "sources": {
+        "urls": [
+          "https://history.state.gov/countries/tunisia"
+        ],
+        "checkedAt": "2026-11-19T00:33:38.062Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c357cc59eab6f94fd7d",
+      "correctAnswer": "Janis Joplin",
+      "incorrectAnswers": [
+        "Patti Smith",
+        "Joni Mitchell",
+        "Yoko Ono"
+      ],
+      "question": {
+        "text": "Who was the lead singer of Big Brother and the Holding Company?"
+      },
+      "tags": [
+        "category:music",
+        "music:musicians",
+        "music:rock"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Her raw, blues-influenced vocals helped make the band’s 1967 Monterey Pop Festival performance a sensation.",
+      "explanation": "Janis Joplin’s breakthrough came with Big Brother and the Holding Company’s performance at the 1967 Monterey Pop Festival; she later became a major solo star.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-01T00:00:00.000Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "627164b51ba117625baac970",
+      "correctAnswer": "Riga Black Balsam",
+      "incorrectAnswers": [
+        "Unicum",
+        "Sangria",
+        "Chapalo"
+      ],
+      "question": {
+        "text": "Which of these drinks would you associate with Latvia?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "category:geography",
+        "food:drinks",
+        "food:alcoholic-drinks",
+        "food:spirits",
+        "food:world-cuisine",
+        "place:baltic-states",
+        "place:europe"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Latvia’s capital is famous for a dark, herbal digestif.",
+      "explanation": "Riga Black Balsam is a traditional Latvian herbal liqueur, often enjoyed mixed with blackcurrant juice.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T14:25:00.244Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "6266e6c7ff2394bd44dee064",
+      "correctAnswer": "Dieci",
+      "incorrectAnswers": [
+        "Zehn",
+        "Dez",
+        "Otto"
+      ],
+      "question": {
+        "text": "In Italian, what is the word for for 'ten'?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "topic:italian-language",
+        "topic:translations",
+        "topic:language"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It is one more than nove.",
+      "explanation": "Dieci is the Italian word for ten.",
+      "sources": {
+        "urls": [
+          "https://www.collinsdictionary.com/dictionary/italian-english/dieci#:~:text=dare%20un%20dieci%20a,ten%20out%20of%20ten"
+        ],
+        "checkedAt": "2026-11-19T14:24:45.105Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "646089e4de964ebc39016ca8",
+      "correctAnswer": "Pleasantville",
+      "incorrectAnswers": [
+        "The Incredible Mr. Limpet",
+        "The Ghost and Mr. Chicken",
+        "Hot Lead and Cold Feet"
+      ],
+      "question": {
+        "text": "In which 1998 movie did Don Knotts play a magical TV repairman who transports two siblings to a black and white town?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "era:1990s",
+        "era:20th-century",
+        "topic:film",
+        "topic:film-plots",
+        "topic:fantasy",
+        "person:actors"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The film stars Tobey Maguire and Reese Witherspoon.",
+      "explanation": "Don Knotts played the TV repairman in Pleasantville (1998), who sends two siblings into a black-and-white sitcom world.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T18:25:30.087Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "622a1c367cc59eab6f9503a9",
+      "correctAnswer": "Yom Kippur War",
+      "incorrectAnswers": [
+        "Six-Day War",
+        "Suez War",
+        "Lebanon War"
+      ],
+      "question": {
+        "text": "Which Arab-Israeli war began in 1973?"
+      },
+      "tags": [
+        "category:history",
+        "category:society-and-culture",
+        "event:arab-israeli-conflict",
+        "topic:military",
+        "era:1970s",
+        "era:20th-century",
+        "place:israel",
+        "place:asia",
+        "place:middle-east",
+        "place:levant"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The conflict began on the Jewish holy day when many Israelis were fasting.",
+      "explanation": "The Yom Kippur War began with Egypt and Syria's surprise attack on Israel; it is named for the Jewish holiday on which the fighting started.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-01T00:00:00.000Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c347cc59eab6f94fb30",
+      "correctAnswer": "Slumdog Millionaire",
+      "incorrectAnswers": [
+        "The Curious Case of Benjamin Button",
+        "Frost/Nixon",
+        "Milk"
+      ],
+      "question": {
+        "text": "Which film won the Academy Award for Best Picture at the ceremony held in 2009?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "category:general-knowledge",
+        "category:society-and-culture",
+        "event:academy-awards",
+        "era:2000s",
+        "era:21st-century",
+        "topic:awards-and-honours",
+        "topic:film"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Other nominees that year included The Curious Case of Benjamin Button and Frost/Nixon.",
+      "explanation": "Slumdog Millionaire won Best Picture at the 81st Academy Awards, held in 2009 and honoring films of 2008.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Slumdog-Millionaire#:~:text=Slumdog%20Millionaire%2C%20a%20British,and%20Golden%20Globe%20Awards"
+        ],
+        "checkedAt": "2026-11-18T10:16:43.879Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "622a1c397cc59eab6f950f1a",
+      "correctAnswer": "Alice Munro",
+      "incorrectAnswers": [
+        "Ivan Turgenev",
+        "E. T. A. Hoffmann",
+        "Alphonse Daudet"
+      ],
+      "question": {
+        "text": "Which author wrote 'Lying Under the Apple Tree'?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "person:authors",
+        "topic:literature",
+        "topic:short-stories",
+        "topic:canadian-literature",
+        "topic:modern-fiction"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "This Canadian short-story writer won the Nobel Prize in Literature in 2013.",
+      "explanation": "Alice Munro received the 2013 Nobel Prize in Literature, recognized for her mastery of the contemporary short story.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_short_stories_by_Alice_Munro&oldid=1358336102"
+        ],
+        "checkedAt": "2026-11-18T22:27:21.769Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "623b584ffd6c701a921183af",
+      "correctAnswer": "France",
+      "incorrectAnswers": [
+        "Chile",
+        "New Zealand",
+        "Guatemala"
+      ],
+      "question": {
+        "text": "In which country would you find the UNESCO World Heritage site of The Loire Valley?"
+      },
+      "tags": [
+        "category:geography",
+        "place:france",
+        "place:europe",
+        "place:western-europe",
+        "place:world-heritage-sites"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its famous châteaux line a river that reaches the Atlantic near Nantes.",
+      "explanation": "France’s Loire Valley UNESCO site is recognized for its historic towns, châteaux, and cultural landscape along the river.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Loire_Valley&oldid=1383397370"
+        ],
+        "checkedAt": "2026-11-19T10:33:01.676Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "64959827e831b1ab5aa11101",
+      "correctAnswer": "A greengrocer",
+      "incorrectAnswers": [
+        "A farmstall",
+        "A fresh provider",
+        "A produce stand"
+      ],
+      "question": {
+        "text": "What is a retailer of fresh vegetables and fruits in England called?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "category:society-and-culture",
+        "food:fruit",
+        "food:vegetables",
+        "topic:language",
+        "topic:occupations",
+        "topic:words"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its name combines a leafy hue with a term for a shopkeeper.",
+      "explanation": "Greengrocer is the traditional British term; American English more often uses produce store or produce market.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Greengrocer&oldid=1304948510"
+        ],
+        "checkedAt": "2026-11-19T22:22:08.530Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "6242cb56d543524f1b19c924",
+      "correctAnswer": "A leap",
+      "incorrectAnswers": [
+        "A nye",
+        "A nest",
+        "A sloth"
+      ],
+      "question": {
+        "text": "What is the word for a group of leopards?"
+      },
+      "tags": [
+        "category:science",
+        "topic:animal-terminology",
+        "animal:animals",
+        "animal:mammals",
+        "animal:big-cats"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "This unusual cat-group term is also used for an athletic action involving a sudden rise or crossing.",
+      "explanation": "A leap is a traditional collective noun for leopards, even though leopards generally live and hunt alone.",
+      "sources": {
+        "urls": [
+          "https://animals.howstuffworks.com/mammals/what-is-a-group-of-leopards-called.htm#:~:text=The%20most%20commonly%20accepted,of%20leopards%20is%20%22leap.%22"
+        ],
+        "checkedAt": "2026-11-19T11:49:43.264Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "622a1c367cc59eab6f950130",
+      "correctAnswer": "Eschatology",
+      "incorrectAnswers": [
+        "Teleology",
+        "Epistemology",
+        "Ontology"
+      ],
+      "question": {
+        "text": "In theology, the study of final things such as death, judgement and the end of the world is called?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "topic:religion",
+        "topic:ologies-and-phobias",
+        "topic:words"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its name draws on a Greek word for “last” and a suffix used for branches of study.",
+      "explanation": "Eschatology combines a Greek root meaning “last” with one meaning “study.” Teleology concerns purpose, epistemology knowledge, and ontology the nature of being.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/eschatology#:~:text=In%20religion%2C%20eschatology%20is,and%20the%20messianic%20era"
+        ],
+        "checkedAt": "2026-11-18T15:43:44.451Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "62cde07a6f1416d08c914194",
+      "correctAnswer": "North America",
+      "incorrectAnswers": [
+        "Africa",
+        "Europe",
+        "Asia"
+      ],
+      "question": {
+        "text": "Chia seeds originated in which continent?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "category:geography",
+        "category:science",
+        "food:nuts-seeds-and-grains",
+        "place:americas",
+        "place:north-america",
+        "science:botany"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The Aztecs cultivated this seed in the region that includes Mexico.",
+      "explanation": "Chia is native to Mexico and Guatemala, where Mesoamerican peoples cultivated it long before it became popular as a modern health food.",
+      "sources": {
+        "urls": [
+          "https://britannica.com/plant/chia#:~:text=The%20chia%20plant%20(Salvia,other%20Mesoamerican%20Indian%20cultures"
+        ],
+        "checkedAt": "2026-11-19T14:25:45.635Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "622a1c347cc59eab6f94f972",
+      "correctAnswer": "The Horse's Mouth",
+      "incorrectAnswers": [
+        "The Member of the Wedding",
+        "Breakfast at Tiffany's",
+        "On the Road"
+      ],
+      "question": {
+        "text": "Which book contains the character 'Gulley Jimson'?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "topic:literature",
+        "topic:fictional-characters",
+        "topic:british-literature",
+        "topic:classic-literature"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its author, Joyce Cary, also wrote Mister Johnson.",
+      "explanation": "The Horse's Mouth is Joyce Cary's novel about Gulley Jimson, a bohemian painter. Its title echoes the idiom for getting information directly from its source.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Gulley-Jimson"
+        ],
+        "checkedAt": "2026-11-18T08:59:16.896Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "622a1c357cc59eab6f94fd18",
+      "correctAnswer": "Plato",
+      "incorrectAnswers": [
+        "Jean-Paul Sartre",
+        "Ludwig Wittgenstein",
+        "Friedrich Nietzsche"
+      ],
+      "question": {
+        "text": "Which ancient Greek philosopher is commonly credited with saying 'You can discover more about a person in an hour of play than in a year of conversation'?"
       },
       "tags": [
         "category:society-and-culture",
         "category:history",
         "person:philosophers",
-        "person:religious-figures",
         "topic:philosophy",
-        "topic:religion",
-        "era:ancient-china",
+        "topic:famous-quotes",
+        "era:ancient-greece",
         "era:ancient-world"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Traditional accounts place him as an older contemporary of Confucius in ancient China.",
-      "explanation": "Lao Tzu is traditionally credited with writing the Tao Te Ching, whose teachings center on the Dao, often translated as “the Way.”",
+      "hint": "He was a student of Socrates and teacher of Aristotle.",
+      "explanation": "The line is popularly credited to Plato, although it is not found in his works and is probably a later paraphrase.",
       "sources": {
         "urls": [],
-        "checkedAt": "2026-11-19T14:25:18.185Z"
+        "checkedAt": "2026-11-18T13:26:44.671Z"
       }
     },
     {
-      "category": "history",
-      "id": "6ab8b295f1b63503c9eed761",
-      "correctAnswer": "Santorini",
+      "category": "society_and_culture",
+      "id": "622a1c357cc59eab6f94fd00",
+      "correctAnswer": "Seneca the Younger",
       "incorrectAnswers": [
-        "Crete",
-        "Rhodes",
-        "Corfu"
+        "Thomas Hobbes",
+        "Denis Diderot",
+        "Ludwig Wittgenstein"
       ],
       "question": {
-        "text": "Which Greek island's Bronze Age eruption buried the Minoan town of Akrotiri?"
+        "text": "Which philosopher famously said 'Virtue is nothing else than right reason'?"
       },
       "tags": [
+        "category:society-and-culture",
         "category:history",
-        "category:science",
-        "category:geography",
-        "place:greece",
-        "place:europe",
-        "place:southern-europe",
-        "place:mediterranean",
-        "place:islands",
-        "place:ancient-sites",
-        "era:prehistory",
-        "era:ancient-world",
-        "event:disasters",
-        "science:archaeology",
-        "science:volcanoes-and-earthquakes"
+        "topic:philosophy",
+        "person:philosophers",
+        "topic:famous-quotes",
+        "era:ancient-rome",
+        "era:ancient-world"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Its crescent-shaped landscape frames one of the Aegean's most famous flooded volcanic calderas.",
-      "explanation": "Santorini's eruption buried Akrotiri beneath volcanic ash, preserving buildings and frescoes for archaeologists to uncover.",
+      "hint": "This Roman Stoic philosopher served as a tutor and adviser to Emperor Nero.",
+      "explanation": "Seneca the Younger was also a playwright and statesman in ancient Rome.",
       "sources": {
-        "urls": [
-          "https://www.smithsonianmag.com/history/greece-has-its-own-pompeii-and-the-ruins-tell-a-captivating-story-of-a-sophisticated-seafaring-bronze-age-society-180989747/#:~:text=The%20Thera%20volcano%2C%20on,or%2016th%20century%20B.C.E"
-        ],
-        "checkedAt": "2026-11-24T21:46:33.379Z"
+        "urls": [],
+        "checkedAt": "2026-11-18T13:26:36.791Z"
       }
     },
     {
-      "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94f942",
-      "correctAnswer": "The Shining",
+      "category": "food_and_drink",
+      "id": "622a1c367cc59eab6f95028f",
+      "correctAnswer": "Veal",
       "incorrectAnswers": [
-        "The Silence of the Lambs",
-        "Casablanca",
-        "Caddyshack"
+        "Beef",
+        "Pork",
+        "Lamb"
       ],
       "question": {
-        "text": "Which film contains the character 'Jack Torrance'?"
+        "text": "What type of meat is used in the preparation of Osso Bucco?"
       },
       "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:fictional-characters",
-        "topic:horror"
+        "category:food-and-drink",
+        "food:italian-cuisine",
+        "food:meat"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "He takes a winter job as caretaker of the isolated Overlook Hotel.",
-      "explanation": "The Shining is Stanley Kubrick’s adaptation of Stephen King’s novel, with Jack Nicholson playing Torrance.",
+      "hint": "The classic Milanese dish uses cross-cut shanks with marrow-filled bones.",
+      "explanation": "Veal is typically cut from the shank for osso buco. The Italian name means “bone with a hole,” referring to the marrow bone.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Jack_Torrance&oldid=1371601678#:~:text=Torrance%20is%20a%20fictional,novel%20The%20Shining%20(1977)"
+          "https://en.wikipedia.org/w/index.php?title=Ossobuco&oldid=1325393708"
         ],
-        "checkedAt": "2026-11-18T08:39:59.477Z"
+        "checkedAt": "2026-11-18T15:45:08.557Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "6266e668ff2394bd44dee048",
+      "correctAnswer": "Vijf",
+      "incorrectAnswers": [
+        "Cinque",
+        "Fünf",
+        "Groen"
+      ],
+      "question": {
+        "text": "What is the Dutch word for 'five'?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "topic:language",
+        "topic:translations",
+        "science:numbers"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its spelling contains the Dutch vowel pair often pronounced like the vowel in “eye.”",
+      "explanation": "Vijf is Dutch; German uses fünf and Italian uses cinque for the same number.",
+      "sources": {
+        "urls": [
+          "https://dictionary.cambridge.org/dictionary/dutch-english/vijf#:~:text=vijf%20numeral%20five%20%5Bnumber%5D,number%20or%20figure%205"
+        ],
+        "checkedAt": "2026-11-19T14:24:42.287Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "62373f86cb85f7ce9e949ca1",
+      "correctAnswer": "Bahamas",
+      "incorrectAnswers": [
+        "Vanuatu",
+        "Peru",
+        "Kiribati"
+      ],
+      "question": {
+        "text": "Nassau is the capital city of which country?"
+      },
+      "tags": [
+        "category:geography",
+        "place:capital-cities",
+        "place:north-america",
+        "place:americas",
+        "place:caribbean"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "This Atlantic archipelago lies southeast of Florida and north of Cuba.",
+      "explanation": "The Bahamas is made up of hundreds of islands and cays; Nassau is on New Providence Island.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Nassau-The-Bahamas#:~:text=Nassau%2C%20capital%20of%20The%20Bahamas"
+        ],
+        "checkedAt": "2026-11-19T08:46:54.296Z"
       }
     },
     {
       "category": "sport_and_leisure",
-      "id": "6aba0484f1b63503c9eed8da",
-      "correctAnswer": "Mika Häkkinen",
+      "id": "6ab4bed95e1f40ab5b557bf9",
+      "correctAnswer": "Martina Navratilova",
       "incorrectAnswers": [
-        "Kimi Räikkönen",
-        "Keke Rosberg",
-        "Valtteri Bottas"
+        "Chris Evert",
+        "Steffi Graf",
+        "Billie Jean King"
       ],
       "question": {
-        "text": "Which Finnish driver won back-to-back Formula One world titles in 1998 and 1999?"
+        "text": "Which tennis champion defected from Czechoslovakia to the United States in 1975?"
       },
       "tags": [
         "category:sport-and-leisure",
-        "sport:formula-one",
-        "sport:motor-racing",
+        "category:history",
+        "category:society-and-culture",
+        "sport:tennis",
+        "sport:racket-sports",
         "sport:sports",
-        "sport:sports-trophies-and-records",
         "person:sportspeople",
+        "topic:politics",
+        "era:1970s",
+        "era:20th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Her nine Wimbledon singles titles remain a record in women's tennis.",
+      "explanation": "Martina Navratilova later became a U.S. citizen and won nine Wimbledon singles titles, the most by any woman.",
+      "sources": {
+        "urls": [
+          "https://www.tennis.com/news/articles/1975-martina-navratilova-defects-to-u-s-while-playing-the-u-s-open#:~:text=The%20previous%20night%2C%20after,to%20the%20United%20States"
+        ],
+        "checkedAt": "2026-11-24T21:46:20.624Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "622a1c357cc59eab6f94fca9",
+      "correctAnswer": "Uralic",
+      "incorrectAnswers": [
+        "Turkic",
+        "Koreanic",
+        "Indo-European"
+      ],
+      "question": {
+        "text": "The language 'Hungarian' belongs to which language family?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "topic:language",
+        "topic:languages-of-the-world"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Finnish and Estonian belong to the same language family, despite being spoken far from Hungary.",
+      "explanation": "Hungarian is Uralic, unlike the Indo-European languages spoken by many of its neighbors.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Hungarian-language#:~:text=Hungarian%20language%2C%20member%20of,the%20Uralic%20language%20family"
+        ],
+        "checkedAt": "2026-11-18T13:26:16.240Z"
+      }
+    },
+    {
+      "category": "general_knowledge",
+      "id": "6b24cfa3f88474a8e3a9d925",
+      "correctAnswer": "Octothorpe",
+      "incorrectAnswers": [
+        "Pilcrow",
+        "Interrobang",
+        "Obelus"
+      ],
+      "question": {
+        "text": "Which odd-sounding word is an alternative name for the # symbol?"
+      },
+      "tags": [
+        "category:general-knowledge",
+        "category:society-and-culture",
+        "topic:symbols-and-signs",
+        "topic:words",
+        "topic:language"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "On a telephone keypad, it is the key paired with the asterisk.",
+      "explanation": "Octothorpe is commonly explained as combining a reference to the symbol’s eight projecting ends with a second element whose origin is uncertain.",
+      "sources": {
+        "urls": [
+          "https://kids.britannica.com/scholars/article/number-sign/636252#:~:text=number%20sign%2C%20also%20called,octothorpe%2C%20versatile%20symbol%20(%23)"
+        ],
+        "checkedAt": "2026-12-18T10:12:20.115Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "645c9f8642ea81e2554c5f30",
+      "correctAnswer": "Ritchie Valens",
+      "incorrectAnswers": [
+        "Buddy Holly",
+        "Eddie Cochran",
+        "Chuck Berry"
+      ],
+      "question": {
+        "text": "Who performed the song 'La Bamba'?"
+      },
+      "tags": [
+        "category:music",
+        "music:musicians",
+        "music:rock-and-roll"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The performer was a teenage Mexican-American rock-and-roll pioneer who adapted a traditional Mexican folk song.",
+      "explanation": "Ritchie Valens recorded the song in 1958, bringing a traditional Mexican folk song to a wider rock-and-roll audience.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/Ritchie-Valens#:~:text=and%20%E2%80%9CLa%20Bamba%2C%E2%80%9D%20Valens%E2%80%99s,traditional%20Mexican%20wedding%20song"
+        ],
+        "checkedAt": "2026-11-19T18:23:53.715Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c357cc59eab6f94ffe1",
+      "correctAnswer": "Ace of Base",
+      "incorrectAnswers": [
+        "Roxette",
+        "The Cardigans",
+        "Army of Lovers"
+      ],
+      "question": {
+        "text": "Which 1990s group features the singing sisters Jenny and Linn Berggren?"
+      },
+      "tags": [
+        "category:music",
+        "music:musicians",
+        "music:pop",
         "era:1990s",
         "era:20th-century"
       ],
@@ -133,854 +770,208 @@
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "He was nicknamed the Flying Finn and raced for McLaren.",
-      "explanation": "Mika Häkkinen won both championships with McLaren; Michael Schumacher finished second in the 1998 title race.",
+      "hint": "Their international breakthrough included the reggae-influenced hit “All That She Wants.”",
+      "explanation": "Ace of Base also scored a major hit with “The Sign.” The Swedish group included Jenny and Linn Berggren’s brother Jonas.",
       "sources": {
         "urls": [
-          "https://formula1.com/en/information/drivers-hall-of-fame-mika-hakkinen.7ptiWW1foQkbFQSp2boc9d#:~:text=In%201999%20the%20reigning,second%20successive%20driving%20title"
+          "https://en.wikipedia.org/w/index.php?title=Ace_of_Base&oldid=1386432957"
         ],
-        "checkedAt": "2026-11-24T21:46:37.266Z"
+        "checkedAt": "2026-11-18T14:42:14.901Z"
       }
     },
     {
-      "category": "geography",
-      "id": "62602e774b176d54800e3cdd",
-      "correctAnswer": "Taiwan",
+      "category": "music",
+      "id": "622a1c357cc59eab6f94fedd",
+      "correctAnswer": "Mariah Carey",
       "incorrectAnswers": [
-        "Japan",
-        "Sri Lanka",
-        "Myanmar"
+        "Whitney Houston",
+        "Céline Dion",
+        "Toni Braxton"
       ],
       "question": {
-        "text": "Where would you find the city of Kaohsiung?"
+        "text": "Which American singer released the album 'Music Box'?"
       },
       "tags": [
-        "category:geography",
-        "place:cities",
-        "place:taiwan",
-        "place:asia",
-        "place:east-asia"
+        "category:music",
+        "music:musicians",
+        "music:albums",
+        "music:pop"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "It is a major port on the island just off China's southeastern coast.",
-      "explanation": "Kaohsiung is a major seaport and one of the largest cities on Taiwan’s southwest coast.",
+      "hint": "The album includes the hit singles “Dreamlover” and “Hero.”",
+      "explanation": "Mariah Carey's album includes “Without You,” her cover of a song first recorded by Badfinger.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/summary/Kao-hsiung-Taiwan#:~:text=Kao%2Dhsiung%2C%20Port%20city%20(pop.%2C,est.%3A%201%2C512%2C677)%2C%20southwestern%20Taiwan"
+          "https://en.wikipedia.org/w/index.php?title=Music_Box_%28album%29&oldid=1385523995#:~:text=Music%20Box%20is%20the,American%20singer%2Dsongwriter%20Mariah%20Carey"
         ],
-        "checkedAt": "2026-11-19T13:14:16.439Z"
+        "checkedAt": "2026-11-18T14:41:34.871Z"
       }
     },
     {
       "category": "geography",
-      "id": "623742cdcb85f7ce9e949df2",
-      "correctAnswer": "Abu Dhabi",
+      "id": "6237427dcb85f7ce9e949dd2",
+      "correctAnswer": "Bern",
       "incorrectAnswers": [
-        "Rabat",
-        "Meccah",
-        "Islamabad"
+        "Geneva",
+        "Zurich",
+        "Basel"
       ],
       "question": {
-        "text": "What is the capital city of United Arab Emirates?"
+        "text": "What is the capital city of Switzerland?"
       },
       "tags": [
         "category:geography",
         "place:capital-cities",
-        "place:united-arab-emirates",
-        "place:asia",
-        "place:middle-east",
-        "place:gulf-states"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The capital shares its name with the largest of the country's seven emirates.",
-      "explanation": "Abu Dhabi is also the capital of the UAE's largest emirate, which occupies most of the country's land area.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Abu-Dhabi#:~:text=Abu%20Dhabi%20is%20the,the%20United%20Arab%20Emirates"
-        ],
-        "checkedAt": "2026-11-19T09:17:20.091Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "6b165102adafb2d5272e9657",
-      "correctAnswer": "Robert Hooke",
-      "incorrectAnswers": [
-        "Antonie van Leeuwenhoek",
-        "Robert Boyle",
-        "Isaac Newton"
-      ],
-      "question": {
-        "text": "Which English scientist coined the biological term 'cell' after studying a slice of cork?"
-      },
-      "tags": [
-        "category:science",
-        "category:history",
-        "science:biology",
-        "person:scientists",
-        "topic:etymology"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He also formulated a famous law relating a spring’s extension to the force applied.",
-      "explanation": "Robert Hooke named the tiny compartments in cork after the small rooms occupied by monks. He published his microscopic observations in Micrographia.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/Robert-Hooke#:~:text=English%20physicist%20Robert%20Hooke,microscopic%20cavities%20in%20cork)"
-        ],
-        "checkedAt": "2026-12-07T10:17:54.209Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "622a1c367cc59eab6f9503c1",
-      "correctAnswer": "Sandwich Islands",
-      "incorrectAnswers": [
-        "Cook Islands",
-        "Friendly Islands",
-        "Society Islands"
-      ],
-      "question": {
-        "text": "What name did Captain James Cook give to Hawaii in 1778, honoring the First Lord of the Admiralty?"
-      },
-      "tags": [
-        "category:history",
-        "category:geography",
-        "person:explorers",
-        "topic:exploration",
-        "topic:former-place-names",
-        "place:hawaii",
-        "place:united-states",
-        "place:polynesia",
-        "place:oceania",
-        "place:pacific-islands",
-        "place:west-coast",
-        "place:islands",
-        "era:18th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "explanation": "Sandwich Islands honored John Montagu, 4th Earl of Sandwich, who was First Lord of the Admiralty when Cook named the archipelago.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/John-Montagu-4th-Earl-of-Sandwich"
-        ],
-        "checkedAt": "2026-11-18T16:58:11.529Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "650570177a97013de78b552e",
-      "correctAnswer": "Graphite",
-      "incorrectAnswers": [
-        "Cobalt",
-        "Lead",
-        "Silicon"
-      ],
-      "question": {
-        "text": "Which of these is an allotrope of carbon?"
-      },
-      "tags": [
-        "category:science",
-        "science:chemical-elements",
-        "science:chemistry",
-        "science:materials"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its carbon atoms form slippery layers, making it useful in pencil cores and as a lubricant.",
-      "explanation": "Graphite’s carbon atoms are arranged in sheets that can slide over one another, and it conducts electricity.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/science/carbon-chemical-element/Structure-of-carbon-allotropes#:~:text=the%20two%20most%20common,are%20diamond%20and%20graphite"
-        ],
-        "checkedAt": "2026-11-20T16:28:19.528Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c397cc59eab6f950dfe",
-      "correctAnswer": "Adam Mickiewicz",
-      "incorrectAnswers": [
-        "Oscar Wilde",
-        "G. K. Chesterton",
-        "Marcel Proust"
-      ],
-      "question": {
-        "text": "Which author wrote 'Pan Tadeusz'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "person:poets",
-        "topic:literature",
-        "topic:poetry",
-        "topic:classic-literature"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This Polish Romantic poet is often regarded as his country's national bard.",
-      "explanation": "Adam Mickiewicz’s verse epic is widely regarded as Poland’s national epic and is set in the Polish-Lithuanian Commonwealth.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/Adam-Mickiewicz-Polish-poet#:~:text=Mickiewicz%E2%80%99s%20masterpiece%2C%20the%20great,poem%20Pan%20Tadeusz%20(1834"
-        ],
-        "checkedAt": "2026-11-18T18:10:52.244Z"
-      }
-    },
-    {
-      "category": "sport_and_leisure",
-      "id": "622a1c367cc59eab6f9500a8",
-      "correctAnswer": "An Ice Skating Rink",
-      "incorrectAnswers": [
-        "A Football Pitch",
-        "A Tennis Court",
-        "A Rugby Pitch"
-      ],
-      "question": {
-        "text": "In the world of sport what has the maximum dimensions of 60 metres by 30 metres?"
-      },
-      "tags": [
-        "category:sport-and-leisure",
-        "sport:sports",
-        "sport:winter-sports",
-        "sport:ice-hockey",
-        "sport:sports-venues",
-        "sport:sports-rules-and-terms"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Figure skaters and hockey players both use this kind of sporting surface.",
-      "explanation": "Ice Skating Rink dimensions vary, but international hockey rules allow a playing surface up to 60 metres long and 30 metres wide.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Ice_rink&oldid=1374538737"
-        ],
-        "checkedAt": "2026-11-18T14:43:05.142Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "6b13ace1f3a41f19c067a375",
-      "correctAnswer": "Mount Erebus",
-      "incorrectAnswers": [
-        "Mount Terror",
-        "Mount Vinson",
-        "Deception Island"
-      ],
-      "question": {
-        "text": "Which Antarctic volcano is the southernmost active volcano on Earth?"
-      },
-      "tags": [
-        "category:geography",
-        "category:science",
-        "place:antarctica",
-        "place:polar-regions",
-        "topic:geographical-records",
-        "science:earth-science",
-        "science:volcanoes-and-earthquakes"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its summit crater is known for a persistent lava lake.",
-      "explanation": "Mount Erebus is notable for its persistent lava lake, a rare feature among the world’s volcanoes.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Mount-Erebus#:~:text=Mount%20Erebus%2C%20the%20world%E2%80%99s,in%20the%20Ross%20Sea"
-        ],
-        "checkedAt": "2026-12-05T10:14:37.033Z"
-      }
-    },
-    {
-      "category": "general_knowledge",
-      "id": "645f952f541c4d4fc8cf2ed1",
-      "correctAnswer": "94",
-      "incorrectAnswers": [
-        "97",
-        "89",
-        "91"
-      ],
-      "question": {
-        "text": "What is the result of the mathematical operation obtained by subtracting the number of Snow White's dwarfs from the original title number of 'Disney Dalmatians'?"
-      },
-      "tags": [
-        "category:general-knowledge",
-        "category:science",
-        "science:mathematics",
-        "science:numbers",
-        "org:disney"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Snow White has seven dwarfs; subtract their count from the original film title's number.",
-      "explanation": "One Hundred and One Dalmatians gives 101; subtracting Snow White's seven dwarfs leaves 94.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T18:24:59.536Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "6af94ef8a4b633775a2784d7",
-      "correctAnswer": "SS Great Britain",
-      "incorrectAnswers": [
-        "SS Great Western",
-        "Cutty Sark",
-        "HMS Warrior"
-      ],
-      "question": {
-        "text": "Which Brunel-designed ship was the first iron-hulled, propeller-driven steamship to cross the Atlantic?"
-      },
-      "tags": [
-        "category:history",
-        "category:general-knowledge",
-        "category:science",
-        "era:19th-century",
-        "topic:famous-firsts",
-        "topic:ships-and-boats",
-        "topic:transport",
-        "science:engineering"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The vessel was recovered from the Falkland Islands and returned to Bristol for restoration.",
-      "explanation": "SS Great Britain later carried emigrants to Australia, and its restored hull is preserved in a Bristol dry dock.",
-      "sources": {
-        "urls": [
-          "https://www.asme.org/about-asme/engineering-history/landmarks/97-ss-great-britain#:~:text=The%20innovative%20SS%20Great,the%20late%20nineteenth%20century"
-        ],
-        "checkedAt": "2026-11-25T13:02:40.029Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "624db9ccde6018633d31f6a2",
-      "correctAnswer": "Roger Moore",
-      "incorrectAnswers": [
-        "Pierce Brosnan",
-        "Sean Connery",
-        "Daniel Craig"
-      ],
-      "question": {
-        "text": "Who played the role of James Bond in Octopussy?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "category:society-and-culture",
-        "person:actors",
-        "topic:film",
-        "work:james-bond"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The actor also played Simon Templar in the television series The Saint.",
-      "explanation": "Roger Moore played Bond in seven films, beginning with Live and Let Die and ending with A View to a Kill.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Octopussy&oldid=1386292367#:~:text=It%20is%20the%20sixth,directed%20by%20John%20Glen"
-        ],
-        "checkedAt": "2026-11-19T11:51:14.280Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "65056f267a97013de78b53e1",
-      "correctAnswer": "Christiaan Barnard",
-      "incorrectAnswers": [
-        "Johannes Kepler",
-        "Edwin Hubble",
-        "Edmond Halley"
-      ],
-      "question": {
-        "text": "Which of these people was not an astronomer?"
-      },
-      "tags": [
-        "category:science",
-        "science:astronomy"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The South African surgeon behind the first successful human heart transplant worked in medicine rather than studying the stars.",
-      "explanation": "Christiaan Barnard was a South African cardiac surgeon who performed the first successful human heart transplant in 1967; Kepler, Hubble, and Halley are all noted astronomers.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-20T16:26:44.830Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c367cc59eab6f9501cb",
-      "correctAnswer": "The A.B.C. Murders",
-      "incorrectAnswers": [
-        "The Murder of Roger Ackroyd",
-        "Lolita",
-        "The Name of the Rose"
-      ],
-      "question": {
-        "text": "Which piece of written work starts with the line 'It was in June of 1935 that I came home from my ranch in South America for a stay of about six months.'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:opening-lines",
-        "topic:literature",
-        "topic:crime-fiction",
-        "topic:classic-literature",
-        "topic:british-literature",
-        "person:agatha-christie",
-        "era:1930s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Poirot receives taunting letters that point to an alphabetical sequence.",
-      "explanation": "The A.B.C. Murders is an Hercule Poirot mystery in which the killer follows an alphabetical pattern and leaves an ABC railway guide at each crime scene.",
-      "sources": {
-        "urls": [
-          "https://lovereading.co.uk/extract/9696/The-ABC-Murders-by-Agatha-Christie.html"
-        ],
-        "checkedAt": "2026-11-18T15:44:21.325Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "6497ef4d0752843c0d8aadd3",
-      "correctAnswer": "The cerebellum",
-      "incorrectAnswers": [
-        "The amygdala",
-        "The hippocampus",
-        "The thalamus"
-      ],
-      "question": {
-        "text": "Which part of the brain is involved in the coordination of voluntary motor movements?"
-      },
-      "tags": [
-        "category:science",
-        "science:biology",
-        "science:human-body",
-        "science:organs-and-systems"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Located at the back of the brain, this structure also helps maintain balance and posture.",
-      "explanation": "The cerebellum fine-tunes movement and helps maintain balance. The hippocampus supports memory, the amygdala processes emotion, and the thalamus relays sensory information.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/science/cerebellum#:~:text=The%20cerebellum%20integrates%20nerve,masses%20in%20voluntary%20motions"
-        ],
-        "checkedAt": "2026-11-19T22:22:20.115Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c397cc59eab6f950ee5",
-      "correctAnswer": "Charles Dickens",
-      "incorrectAnswers": [
-        "Oscar Wilde",
-        "Joseph Conrad",
-        "Henryk Sienkiewicz"
-      ],
-      "question": {
-        "text": "Which author wrote 'The Old Curiosity Shop'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:literature",
-        "topic:classic-literature",
-        "topic:british-literature",
-        "era:victorian-era",
-        "person:authors",
-        "person:charles-dickens"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The same Victorian novelist created Oliver Twist and Ebenezer Scrooge.",
-      "explanation": "Charles Dickens first published the novel in installments in his periodical Master Humphrey’s Clock. Its young heroine, Little Nell, became one of Dickens’s best-known characters.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/The-Old-Curiosity-Shop#:~:text=The%20Old%20Curiosity%20Shop%2C,book%20form%20in%201841"
-        ],
-        "checkedAt": "2026-11-18T22:27:05.265Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "6237416bcb85f7ce9e949d64",
-      "correctAnswer": "Palikir",
-      "incorrectAnswers": [
-        "Windhoek",
-        "Conakry",
-        "Bamako"
-      ],
-      "question": {
-        "text": "What is the capital city of Micronesia?"
-      },
-      "tags": [
-        "category:geography",
-        "place:capital-cities",
-        "place:micronesia",
-        "place:oceania",
-        "place:pacific-islands"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The capital is on Pohnpei, one of the four states in the Federated States of Micronesia.",
-      "explanation": "Palikir is near Kolonia, a larger town on Pohnpei.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Palikir#:~:text=Palikir%2C%20capital%20of%20the%20Federated%20States%20of%20Micronesia"
-        ],
-        "checkedAt": "2026-11-19T09:16:59.402Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94f8dd",
-      "correctAnswer": "Robert Englund",
-      "incorrectAnswers": [
-        "Peter Lorre",
-        "Andy Serkis",
-        "Jack Nicholson"
-      ],
-      "question": {
-        "text": "Which actor played the role of Freddy Krueger in A Nightmare on Elm Street?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "person:actors",
-        "topic:horror",
-        "era:1980s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He also played Willie, a friendly alien visitor, in the science-fiction miniseries V.",
-      "explanation": "Robert Englund reprised Freddy in every installment of the original film series; the 2010 reboot instead starred Jackie Earle Haley.",
-      "sources": {
-        "urls": [
-          "https://www.robertenglund.com/about-robert/#:~:text=Englund%E2%80%99s%20interview%20with%20Wes,him%20into%20horror%20history"
-        ],
-        "checkedAt": "2026-11-18T08:01:07.090Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "622a1c357cc59eab6f94fd02",
-      "correctAnswer": "Spinoza",
-      "incorrectAnswers": [
-        "Thomas Hobbes",
-        "Denis Diderot",
-        "Albert Camus"
-      ],
-      "question": {
-        "text": "Which philosopher famously said 'I can control my passions and emotions if I can understand their nature'?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "topic:philosophy",
-        "topic:famous-quotes",
-        "era:17th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This 17th-century Dutch philosopher is best known for a major work titled Ethics.",
-      "explanation": "In Ethics, Spinoza treats emotions as part of nature and argues that understanding their causes can help people gain greater freedom.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T13:26:37.488Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "622a1c387cc59eab6f950a84",
-      "correctAnswer": "Azerbaijan",
-      "incorrectAnswers": [
-        "Georgia",
-        "Syria",
-        "Uzbekistan"
-      ],
-      "question": {
-        "text": "Which of these countries borders Iran?"
-      },
-      "tags": [
-        "category:geography",
-        "topic:borders",
-        "place:iran",
-        "place:asia",
-        "place:middle-east",
-        "place:caucasus"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its capital, Baku, lies near the western shore of the Caspian Sea.",
-      "explanation": "Azerbaijan also includes the exclave of Nakhchivan, which is separated from the country's main territory and borders Iran.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Iran#:~:text=Iran%20is%20bounded%20to,and%20the%20Caspian%20Sea"
-        ],
-        "checkedAt": "2026-11-18T18:08:34.245Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "625fd6afdc0dd3b72da64d03",
-      "correctAnswer": "2008",
-      "incorrectAnswers": [
-        "2004",
-        "2006",
-        "2010"
-      ],
-      "question": {
-        "text": "In which year was WALL·E first released in the cinema?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:animated-films",
-        "topic:science-fiction",
-        "org:disney",
-        "org:pixar",
-        "era:2000s",
-        "era:21st-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Pixar released Ratatouille the year before and Up the year after.",
-      "explanation": "WALL·E was Pixar's ninth feature-length film, following Ratatouille.",
-      "sources": {
-        "urls": [
-          "https://www.bfi.org.uk/film/24ca55d5-4bde-5786-a822-1c9c285074bc/wall-e#:~:text=WALL%2DE%20(2008)"
-        ],
-        "checkedAt": "2026-11-19T13:13:46.802Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "63bc3fb50e893d6e5a6a0fe4",
-      "correctAnswer": "The Divan",
-      "incorrectAnswers": [
-        "The Ottoman",
-        "The Futon",
-        "The Chaise Lounge"
-      ],
-      "question": {
-        "text": "What was the name of the Ottoman Empire's governing body?"
-      },
-      "tags": [
-        "category:history",
-        "category:society-and-culture",
-        "place:ottoman-empire",
-        "topic:politics"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The term also names a collection of poems in Persian literary tradition.",
-      "explanation": "The Divan, also known as the Imperial Council, dealt with matters of state under the sultan’s authority.",
-      "sources": {
-        "urls": [
-          "https://topkapipalacemuseum.org/en/blog/the-imperial-council-divan-i-humayun#:~:text=The%20Divan%2D%C4%B1%20H%C3%BCmayun%20was,of%20its%20classical%20period"
-        ],
-        "checkedAt": "2026-11-19T16:25:08.371Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "624ab0e1348a461bfc6706a2",
-      "correctAnswer": "Southeast Asia",
-      "incorrectAnswers": [
-        "China",
-        "South America",
-        "Central Asia"
-      ],
-      "question": {
-        "text": "From which part of the world do oranges originate?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "category:geography",
-        "food:fruit",
-        "science:botany",
-        "place:southeast-asia"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The fruit's ancestral range included the tropical Malay Archipelago.",
-      "explanation": "Oranges originated in Southeast Asia; the familiar sweet orange is a hybrid of mandarin and pomelo.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T11:50:53.797Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "64626250ab138b829b81e9fc",
-      "correctAnswer": "13",
-      "incorrectAnswers": [
-        "1",
-        "2",
-        "8"
-      ],
-      "question": {
-        "text": "What is the atomic number of aluminum?"
-      },
-      "tags": [
-        "category:science",
-        "science:chemistry",
-        "science:chemical-elements"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "On the periodic table, aluminum sits between magnesium and silicon.",
-      "explanation": "An element’s atomic number equals the number of protons in its nucleus, so aluminum atoms have 13 protons.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Aluminium&oldid=1385800522#:~:text=Aluminium%20(the%20Commonwealth%20and,and%20atomic%20number%2013"
-        ],
-        "checkedAt": "2026-11-19T20:34:39.200Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "623b5804fd6c701a92118391",
-      "correctAnswer": "Croatia",
-      "incorrectAnswers": [
-        "Libya",
-        "Italy",
-        "Ecuador"
-      ],
-      "question": {
-        "text": "In which country would you find the City of Dubrovnik?"
-      },
-      "tags": [
-        "category:geography",
-        "place:croatia",
+        "place:switzerland",
         "place:europe",
-        "place:balkans",
-        "place:mediterranean",
-        "place:cities",
-        "place:landmarks"
+        "place:alps",
+        "place:central-europe",
+        "place:western-europe"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The city lies on the Adriatic coast in the historic Dalmatian region.",
-      "explanation": "Croatia's Dubrovnik is famed for its medieval city walls and historic Old Town, a UNESCO World Heritage Site.",
+      "hint": "Switzerland's federal parliament and government are based in this city, known for its historic arcades.",
+      "explanation": "Bern is officially known as Switzerland’s federal city rather than formally designated as its capital; it is the seat of the Federal Assembly and Federal Council.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/place/Dubrovnik#:~:text=Dubrovnik%20is%20a%20port,the%20Adriatic%20Sea%20coast"
+          "https://swissinfo.ch/eng/demographics/bern-the-home-of-strategy-and-teamplay/47582#:~:text=Bern%20is%20Switzerland%E2%80%99s%20federal,a%20sleepy%20provincial%20town"
         ],
-        "checkedAt": "2026-11-19T10:32:54.273Z"
+        "checkedAt": "2026-11-19T09:17:14.564Z"
       }
     },
     {
       "category": "arts_and_literature",
-      "id": "64a728e5a94f308c21c3c54c",
-      "correctAnswer": "Max Brooks",
+      "id": "622a1c397cc59eab6f950e2d",
+      "correctAnswer": "L. Frank Baum",
       "incorrectAnswers": [
-        "George R. R. Martin",
-        "Martin Strong",
-        "Frank Reynolds"
+        "Suzanne Collins",
+        "James Fenimore Cooper",
+        "Donna Leon"
       ],
       "question": {
-        "text": "Which author wrote the book 'World War Z' which was later turned into a movie?"
+        "text": "Which author wrote 'The Wonderful Wizard of Oz'?"
       },
       "tags": [
         "category:arts-and-literature",
-        "category:film-and-tv",
         "topic:literature",
-        "topic:modern-fiction",
-        "topic:adaptations",
-        "person:authors"
+        "person:authors",
+        "topic:childrens-books",
+        "topic:american-literature",
+        "topic:classic-literature",
+        "work:the-wizard-of-oz"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "He also wrote The Zombie Survival Guide, a guide to surviving a zombie outbreak.",
-      "explanation": "Max Brooks's novel is told through interviews and accounts from survivors, rather than following the film's central character.",
+      "hint": "He was a children's author whose stories about a girl named Dorothy became a classic fantasy series.",
+      "explanation": "L. Frank Baum’s 1900 fantasy began a series of Oz books, and he wrote thirteen sequels.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=World_War_Z&oldid=1384446616#:~:text=World%20War%20Z%3A%20An,American%20author%20Max%20Brooks"
+          "https://www.britannica.com/biography/L-Frank-Baum"
         ],
-        "checkedAt": "2026-11-20T14:35:01.996Z"
+        "checkedAt": "2026-11-18T18:11:05.666Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "6ac8927fd8f99ae2f1cf25c4",
+      "correctAnswer": "Ringo Starr",
+      "incorrectAnswers": [
+        "Paul McCartney",
+        "George Harrison",
+        "John Lennon"
+      ],
+      "question": {
+        "text": "Which former Beatle was the first narrator of the children's television series Thomas & Friends?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:television",
+        "topic:childrens-tv"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The Beatles' drummer was the voice behind the railway adventures at the start of the series.",
+      "explanation": "Ringo Starr narrated the show's first two seasons before other narrators took over.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-24T21:47:25.099Z"
       }
     },
     {
       "category": "science",
-      "id": "622a1c3a7cc59eab6f95103a",
-      "correctAnswer": "A crash",
+      "id": "6242cb66d543524f1b19c92a",
+      "correctAnswer": "A barren",
       "incorrectAnswers": [
-        "A herd",
-        "A pack",
-        "A pride"
+        "A sounder",
+        "A leap",
+        "A flight"
       ],
       "question": {
-        "text": "What is the collective noun for a group of rhinoceroses?"
+        "text": "What is the word for a group of mules?"
       },
       "tags": [
         "category:science",
+        "category:society-and-culture",
+        "topic:animal-terminology",
+        "topic:language",
         "animal:animals",
-        "animal:mammals",
-        "topic:animal-terminology"
+        "animal:horses",
+        "animal:mammals"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "explanation": "A crash is the collective noun for rhinoceroses. The word is also used for a sudden failure or collapse, as in a computer crash.",
+      "hint": "The term is also used to describe land that produces little vegetation.",
+      "explanation": "A barren is the collective noun for mules. A sounder is a group of pigs, while a flight can refer to a group of birds.",
       "sources": {
         "urls": [
-          "https://www.dublinzoo.ie/animals/southern-white-rhinoceros#:~:text=A%20group%20of%20rhinoceros%20is%20called%20a%20crash"
+          "https://almanac.com/animal-group-names#:~:text=A%20barren%20or%20span%20of%20mules"
         ],
-        "checkedAt": "2026-11-18T22:28:30.251Z"
+        "checkedAt": "2026-11-19T11:49:44.963Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "65056f937a97013de78b5479",
+      "correctAnswer": "Cyprus",
+      "incorrectAnswers": [
+        "Sardinia",
+        "Majorca",
+        "Malta"
+      ],
+      "question": {
+        "text": "What mediterranean island was invaded by Turkey in 1974?"
+      },
+      "tags": [
+        "category:history",
+        "category:geography",
+        "topic:military",
+        "era:1970s",
+        "era:20th-century",
+        "place:europe",
+        "place:mediterranean"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its capital, Nicosia, is still divided by a United Nations buffer zone.",
+      "explanation": "Cyprus was invaded by Turkey after a coup backed by Greece’s military junta sought union with Greece; the island has remained divided since then.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Cyprus#:~:text=The%20long%2Dstanding%20conflict%20between,unrecognized%E2%80%94partition%20of%20the%20island"
+        ],
+        "checkedAt": "2026-11-20T16:27:29.818Z"
       }
     }
   ]
