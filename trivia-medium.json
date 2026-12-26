@@ -1,51 +1,552 @@
 {
-  "gameDate": "2026-12-25",
+  "gameDate": "2026-12-26",
   "difficulty": "medium",
   "results": [
     {
-      "category": "society_and_culture",
-      "id": "63b0586f4799123c67712f2a",
-      "correctAnswer": "Pound",
+      "category": "food_and_drink",
+      "id": "624ab06dc64ce21c11f06e9a",
+      "correctAnswer": "Central America",
       "incorrectAnswers": [
-        "Euro",
-        "Dollar",
-        "Shilling"
+        "Europe",
+        "The Middle East",
+        "South America"
       ],
       "question": {
-        "text": "What is the name of the British currency?"
+        "text": "From which part of the world does papaya originate?"
       },
       "tags": [
+        "category:food-and-drink",
         "category:geography",
-        "topic:currencies",
-        "topic:money-and-finance",
-        "place:united-kingdom",
-        "place:europe",
-        "place:british-isles"
+        "food:fruit",
+        "place:central-america",
+        "place:north-america",
+        "place:americas"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Its symbol is £, and one unit is divided into 100 pence.",
-      "explanation": "The British pound is also known as pound sterling, and its symbol is £.",
+      "hint": "Its native range includes southern Mexico and the tropical isthmus linking the two American continents.",
+      "explanation": "Central America is part of papaya’s native range; the fruit later spread to tropical regions around the world.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/money/pound-sterling#:~:text=pound%20sterling%2C%20the%20basic,into%20100%20new%20pence"
+          "https://www.britannica.com/plant/papaya#:~:text=The%20papaya%2C%20Carica%20papaya%2C,Mexico%20and%20Central%20America"
         ],
-        "checkedAt": "2026-11-19T16:24:39.915Z"
+        "checkedAt": "2026-11-19T11:50:41.971Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "622a1c3b7cc59eab6f9515c8",
+      "correctAnswer": "Potato dumplings",
+      "incorrectAnswers": [
+        "Raw beef",
+        "Pickled turnip",
+        "Carrot sauce"
+      ],
+      "question": {
+        "text": "What is gnocchi?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "food:italian-cuisine",
+        "food:pasta"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "These soft Italian morsels are often rolled over a fork to leave ridges before cooking.",
+      "explanation": "Gnocchi are often made with mashed potato and flour, though versions can also use ricotta or semolina.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/gnocchi#:~:text=gnocchi%2C%20potato%20dumplings%20of,tomato%20or%20pesto%20sauce"
+        ],
+        "checkedAt": "2026-11-19T00:31:27.489Z"
+      }
+    },
+    {
+      "category": "sport_and_leisure",
+      "id": "622a1c367cc59eab6f9500c4",
+      "correctAnswer": "24",
+      "incorrectAnswers": [
+        "12",
+        "32",
+        "40"
+      ],
+      "question": {
+        "text": "How many pieces are on the board at the start of a game of English draughts?"
+      },
+      "tags": [
+        "category:sport-and-leisure",
+        "topic:board-games",
+        "topic:games-and-toys"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Each player begins with a dozen men on the dark squares nearest their side.",
+      "explanation": "There are 24 pieces altogether: each player has 12, set on the dark squares of the three rows nearest them.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=English_draughts&oldid=1381217440",
+          "https://www.britannica.com/sports/checkers#:~:text=Checkers%20is%20played%20on,pieces%20of%20contrasting%20colors"
+        ],
+        "checkedAt": "2026-11-18T14:43:12.598Z"
       }
     },
     {
       "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94fade",
-      "correctAnswer": "Michael Douglas",
+      "id": "62573f789da29df7b05f739e",
+      "correctAnswer": "The Departed",
       "incorrectAnswers": [
-        "William Hurt",
-        "Marcello Mastroianni",
-        "Jack Nicholson"
+        "Double Indemnity",
+        "Indiana Jones and the Last Crusade",
+        "Groundhog Day"
       ],
       "question": {
-        "text": "Who won the 1987 Academy Award for Best Leading Actor for playing the role of Gordon Gekko in Wall Street?"
+        "text": "Name the movie that matches the following plot summary: 'An undercover cop and a mole in the police try to identify each other while infiltrating a gang.'"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "topic:film-plots",
+        "topic:crime-fiction"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Martin Scorsese directed this Boston crime thriller starring Leonardo DiCaprio and Matt Damon.",
+      "explanation": "The Departed is a remake of the Hong Kong crime thriller Infernal Affairs. It earned Martin Scorsese his first Academy Award for Best Director.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=The_Departed&oldid=1382342732#:~:text=The%20film%20is%20set,infiltrate%20Costello's%20mob%20crew"
+        ],
+        "checkedAt": "2026-11-19T13:12:34.209Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "65056f237a97013de78b53dd",
+      "correctAnswer": "Mosque",
+      "incorrectAnswers": [
+        "Temple",
+        "Cathedral",
+        "Synagogue"
+      ],
+      "question": {
+        "text": "Masjid al-Haram in Mecca is the largest of which type of religious building in the world?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "category:society-and-culture",
+        "place:saudi-arabia",
+        "place:asia",
+        "place:middle-east",
+        "place:gulf-states",
+        "place:religious-buildings",
+        "place:landmarks",
+        "topic:islam",
+        "topic:religion"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Muslims gather in this kind of building for communal prayers.",
+      "explanation": "Masjid al-Haram is a mosque that encompasses the Kaaba, Islam’s most sacred site; pilgrims circle the Kaaba during Hajj.",
+      "sources": {
+        "urls": [
+          "https://www.ebsco.com/research-starters/architecture/masjid-al-haram-great-mosque-mecca#:~:text=Masjid%20al%2DHaram%2C%20also%20known,in%20Mecca%2C%20Saudi%20Arabia"
+        ],
+        "checkedAt": "2026-11-20T16:26:43.411Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "622a1c367cc59eab6f950223",
+      "correctAnswer": "Artichokes",
+      "incorrectAnswers": [
+        "Spinach",
+        "Tomatoes",
+        "Onions"
+      ],
+      "question": {
+        "text": "Which vegetable comes in 'globe' and 'Jerusalem' varieties?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "food:vegetables"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "One variety is an edible flower bud, while the other is a knobby tuber.",
+      "explanation": "Globe artichokes are harvested as flower buds; Jerusalem artichokes are tubers of a sunflower relative.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-18T15:44:43.406Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "647f9df73a4302a71927169f",
+      "correctAnswer": "Friends",
+      "incorrectAnswers": [
+        "Seinfeld",
+        "The Office",
+        "Band of Brothers"
+      ],
+      "question": {
+        "text": "What Emmy-winning show did Lisa Kudrow star in?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "category:music",
+        "category:society-and-culture",
+        "event:film-and-tv-awards",
+        "topic:american-tv",
+        "topic:comedy",
+        "topic:sitcoms",
+        "topic:television",
+        "work:friends"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "She played quirky musician Phoebe Buffay in a sitcom centered on a close-knit group in Manhattan.",
+      "explanation": "Friends follows six friends navigating life in New York City; Kudrow won an Emmy for playing Phoebe Buffay.",
+      "sources": {
+        "urls": [
+          "https://www.televisionacademy.com/bios/lisa-kudrow#:~:text=Known%20to%20millions%20as,actress%2C%20writer%2C%20and%20producer"
+        ],
+        "checkedAt": "2026-11-19T22:20:26.197Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "6ae1a8b63f3b0b676f6e9baa",
+      "correctAnswer": "Pixar",
+      "incorrectAnswers": [
+        "DreamWorks Animation",
+        "Illumination",
+        "Blue Sky Studios"
+      ],
+      "question": {
+        "text": "Which animation studio began life as the computer graphics division of Lucasfilm?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "category:general-knowledge",
+        "org:pixar",
+        "org:film-studios",
+        "topic:business"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Steve Jobs bought the division from George Lucas before it became an independent studio.",
+      "explanation": "Pixar became an independent company after Steve Jobs purchased Lucasfilm's computer graphics division. Its feature debut, Toy Story, was the first fully computer-animated feature film.",
+      "sources": {
+        "urls": [
+          "https://www.latimes.com/archives/la-xpm-1986-02-08-fi-5742-story.html#:~:text=Pixar%20was%20half%20of,his%20high%2Dtechnology%2Doriented%20film%20company"
+        ],
+        "checkedAt": "2026-11-24T21:48:23.488Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c347cc59eab6f94fbb7",
+      "correctAnswer": "\"All Star\" by Smash Mouth",
+      "incorrectAnswers": [
+        "\"I Will Always Love You\" by Whitney Houston",
+        "\"Let's Go Crazy\" by Prince and The Revolution",
+        "\"You're So Vain\" by Carly Simon"
+      ],
+      "question": {
+        "text": "Which song begins with the lyrics: \"Somebody once told me / The world is gonna roll me...\"?"
+      },
+      "tags": [
+        "category:music",
+        "music:song-lyrics",
+        "music:indie-and-alternative",
+        "music:pop",
+        "music:musicians"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It became closely associated with the opening of the animated film Shrek.",
+      "explanation": "Smash Mouth’s “All Star” appeared in Shrek and became closely tied to the film’s opening scene.",
+      "sources": {
+        "urls": [
+          "https://www.azlyrics.com/lyrics/smashmouth/allstar.html#:~:text=%22All%20Star%22%20Somebody%20once,is%20gonna%20roll%20me"
+        ],
+        "checkedAt": "2026-11-19T00:30:57.938Z"
+      }
+    },
+    {
+      "category": "general_knowledge",
+      "id": "622a1c3d7cc59eab6f951be3",
+      "correctAnswer": "LXIX",
+      "incorrectAnswers": [
+        "CXIX",
+        "LIXX",
+        "CIXX"
+      ],
+      "question": {
+        "text": "How do you write 69 in Roman numerals?"
+      },
+      "tags": [
+        "category:general-knowledge",
+        "category:science",
+        "science:mathematics",
+        "science:numbers"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its final pair uses the subtractive pattern for nine, following symbols that represent fifty and ten.",
+      "explanation": "LXIX combines L (50), X (10), and IX (9). In Roman numerals, placing a smaller value before a larger one signals subtraction.",
+      "sources": {
+        "urls": [
+          "https://byjus.com/maths/69-in-roman-numerals#:~:text=69%20in%20Roman%20Numerals%20is%20LXIX"
+        ],
+        "checkedAt": "2026-11-19T00:33:42.989Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "64fadc3c717513cb79190388",
+      "correctAnswer": "Buddhism",
+      "incorrectAnswers": [
+        "Yoga",
+        "Miming",
+        "Karate"
+      ],
+      "question": {
+        "text": "What would you associate with the Dhyana Mudra gesture?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "topic:buddhism",
+        "topic:religion"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its hands rest in the lap, a meditative pose often shown in statues of the Buddha.",
+      "explanation": "Dhyana means meditation in Sanskrit. The gesture appears in many depictions of the Buddha, linking it to Buddhism.",
+      "sources": {
+        "urls": [
+          "https://smarthistory.org/mudras-in-buddhist-art/#:~:text=Referring%20to%20the%20prince,mudras%20in%20Buddhist%20art"
+        ],
+        "checkedAt": "2026-11-20T14:36:35.584Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c387cc59eab6f950b36",
+      "correctAnswer": "The Police",
+      "incorrectAnswers": [
+        "Level 42",
+        "Wings",
+        "Ultravox"
+      ],
+      "question": {
+        "text": "Which English rock band released the song 'Every Breath You Take'?"
+      },
+      "tags": [
+        "category:music",
+        "music:musicians",
+        "music:rock"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Sting fronted this English trio, known for blending rock with reggae influences.",
+      "explanation": "The Police's hit is often mistaken for a love song, but its lyrics describe possessive surveillance.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Every_Breath_You_Take&oldid=1385778432#:~:text=%22Every%20Breath%20You%20Take%22,studio%20album%20Synchronicity%20(1983)"
+        ],
+        "checkedAt": "2026-11-18T18:08:46.572Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "6266bc59ff2394bd44dee002",
+      "correctAnswer": "Stringed",
+      "incorrectAnswers": [
+        "Brass",
+        "Woodwind",
+        "Percussion"
+      ],
+      "question": {
+        "text": "What type of instrument is a harpsichord?"
+      },
+      "tags": [
+        "category:music",
+        "music:instruments"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Pressing a key makes a small plectrum pluck a taut wire inside it.",
+      "explanation": "Stringed is the right classification: a harpsichord's keys activate jacks that pluck its strings, unlike a piano's hammers.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/art/harpsichord#:~:text=harpsichord%2C%20keyboard%20musical%20instrument,in%20vibration%20by%20plucking"
+        ],
+        "checkedAt": "2026-11-19T14:24:34.914Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "646338e001d576cfac3aa2f3",
+      "correctAnswer": "Will Smith",
+      "incorrectAnswers": [
+        "Tom Cruise",
+        "Brad Pitt",
+        "George Clooney"
+      ],
+      "question": {
+        "text": "In the 1997 movie 'Independence Day,' which actor won the MTV Movie Award for 'Best Kiss' with Vivica Fox?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "category:society-and-culture",
+        "era:1990s",
+        "era:20th-century",
+        "event:film-and-tv-awards",
+        "person:actors",
+        "person:will-smith",
+        "topic:awards-and-honours",
+        "topic:film",
+        "topic:pop-culture"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He later battled aliens again alongside Tommy Lee Jones in a hit sci-fi comedy.",
+      "explanation": "Will Smith played Marine pilot Steven Hiller, who famously punches an alien and quips, “Welcome to Earth.”",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T20:35:01.578Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "6505702a7a97013de78b5548",
+      "correctAnswer": "Dark matter",
+      "incorrectAnswers": [
+        "White dwarfs",
+        "Neutrinos",
+        "Protons"
+      ],
+      "question": {
+        "text": "Which substance's existence is inferred only from its gravitational effects on visible matter?"
+      },
+      "tags": [
+        "category:science",
+        "science:astronomy",
+        "science:physics",
+        "science:stars-and-galaxies"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Galaxies rotate faster than their visible stars and gas alone can explain.",
+      "explanation": "Dark matter is inferred from gravity rather than detected through light; its pull also helps explain gravitational lensing.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/science/dark-matter#:~:text=Dark%20matter%20is%20a,rather%20than%20its%20luminosity"
+        ],
+        "checkedAt": "2026-11-20T16:28:26.676Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "6471e4297206d7c314606f77",
+      "correctAnswer": "Woolf",
+      "incorrectAnswers": [
+        "Austen",
+        "Brontë",
+        "Christie"
+      ],
+      "question": {
+        "text": "What surname did the writer, born Adeline Virginia Stephen, publish her novels under?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "person:authors",
+        "topic:british-literature",
+        "topic:literature",
+        "topic:pseudonyms"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "She married fellow writer Leonard, whose surname she adopted for her published work.",
+      "explanation": "Woolf became a central figure in literary modernism, known for novels such as Mrs Dalloway and To the Lighthouse.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/summary/Virginia-Woolf"
+        ],
+        "checkedAt": "2026-11-19T20:35:52.443Z"
+      }
+    },
+    {
+      "category": "general_knowledge",
+      "id": "6239f8199129041bf3925cc6",
+      "correctAnswer": "Juliett",
+      "incorrectAnswers": [
+        "Jump",
+        "Jericho",
+        "Jolly"
+      ],
+      "question": {
+        "text": "What word is used in the NATO Phonetic Alphabet for the letter J?"
+      },
+      "tags": [
+        "category:general-knowledge",
+        "topic:alphabets-and-codes"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The code word is pronounced like the woman famously associated with a balcony in a Shakespeare tragedy.",
+      "explanation": "Juliett is spelled with two t's so the final sound is less likely to be dropped, including by French speakers.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T09:17:34.918Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c347cc59eab6f94fad1",
+      "correctAnswer": "Denzel Washington",
+      "incorrectAnswers": [
+        "Russell Crowe",
+        "Sean Penn",
+        "Will Smith"
+      ],
+      "question": {
+        "text": "Who won the 2001 Academy Award for Best Leading Actor for playing the role of Alonzo in Training Day?"
       },
       "tags": [
         "category:film-and-tv",
@@ -53,917 +554,407 @@
         "topic:awards-and-honours",
         "topic:film",
         "person:actors",
-        "era:1980s",
-        "era:20th-century"
+        "era:2000s",
+        "era:21st-century"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "His father played the title hero in the 1960 film Spartacus.",
-      "explanation": "Michael Douglas also won an Oscar as a producer of One Flew Over the Cuckoo's Nest.",
+      "hint": "He also portrayed Malcolm X and won an earlier Oscar for Glory.",
+      "explanation": "Denzel Washington became the second Black actor to win the Academy Award for Best Actor, after Sidney Poitier.",
       "sources": {
         "urls": [
-          "https://www.oscars.org/oscars/ceremonies/1988#:~:text=Michael%20Douglas%20winning%20Best%20Actor%20for%20%22Wall%20Street%22"
+          "https://oscars.org/oscars/ceremonies/2002/memorable-moments#:~:text=Denzel%20Washington%20became%20the,Best%20Actor%20(Training%20Day)"
         ],
-        "checkedAt": "2026-11-18T10:16:31.381Z"
+        "checkedAt": "2026-11-18T10:16:27.994Z"
       }
     },
     {
-      "category": "science",
-      "id": "6243356bcfaae40c129614a6",
-      "correctAnswer": "A Nymph",
+      "category": "society_and_culture",
+      "id": "62c2f9f7b3eadb0437fda6b5",
+      "correctAnswer": "Slazenger",
       "incorrectAnswers": [
-        "An Elver",
-        "A Kitten",
-        "An Owlet"
+        "Giorgio Armani",
+        "Mustang",
+        "World Wildlife Fund"
       ],
       "question": {
-        "text": "What is the word for a young termite?"
+        "text": "Which of these brands has a panther on its logo?"
       },
       "tags": [
-        "category:science",
-        "topic:animal-terminology"
+        "category:society-and-culture",
+        "category:general-knowledge",
+        "org:brands"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "It is the juvenile stage of insects that do not form pupae.",
-      "explanation": "Termites undergo incomplete metamorphosis, so young hatch as nymphs that resemble small adults.",
+      "hint": "The brand is especially known for tennis balls and other sporting goods.",
+      "explanation": "Slazenger has supplied the official tennis balls for Wimbledon since 1902.",
       "sources": {
         "urls": [
-          "https://termiteweb.com/the-typical-termite-life-cycle#:~:text=Termite%20babies%20are%20often,to%20call%20them%20nymphs"
+          "https://www.slazengerheritage.com/vintage-logo-and-retro-designs-of-slazenger"
         ],
-        "checkedAt": "2026-11-19T11:50:24.771Z"
+        "checkedAt": "2026-11-19T14:25:42.459Z"
       }
     },
     {
       "category": "food_and_drink",
-      "id": "647f9de83a4302a719271654",
-      "correctAnswer": "Brandy",
+      "id": "645cb19b7d263fd5097043e7",
+      "correctAnswer": "Rice",
       "incorrectAnswers": [
-        "Gin",
-        "Wine",
-        "Whiskey"
+        "Quinoa",
+        "Bulgar wheat",
+        "Barley"
       ],
       "question": {
-        "text": "Made in France, what type of alcohol is Armagnac?"
+        "text": "What is the grain used to make La Bandera, a traditional dish in the Dominican Republic?"
       },
       "tags": [
         "category:food-and-drink",
-        "food:alcoholic-drinks",
-        "food:spirits",
-        "food:drinks",
-        "place:france",
-        "place:europe",
-        "place:western-europe"
+        "food:world-cuisine",
+        "food:mexican-and-latin-american-cuisine",
+        "food:nuts-seeds-and-grains",
+        "place:dominican-republic",
+        "place:north-america",
+        "place:americas",
+        "place:latin-america",
+        "place:caribbean"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Its namesake region lies in southwestern France, near the Pyrenees.",
-      "explanation": "Armagnac is a grape-based brandy from Gascony in southwestern France, a region neighboring Cognac.",
+      "hint": "It forms the white part of a plate commonly served with red beans and meat.",
+      "explanation": "Rice is served in La Bandera with red beans and meat. The dish's name means “the flag,” referring to the colors on the plate.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/brandy#:~:text=Outstanding%20French%20brandies%20include,from%20the%20Gers%20region"
+          "https://www.dominicancooking.com/bandera-dominicana-lunch#:~:text=La%20Bandera%20Dominicana%2C%20or,rice%2C%20beans%20and%20meat"
         ],
-        "checkedAt": "2026-11-19T22:20:15.455Z"
+        "checkedAt": "2026-11-19T18:24:48.558Z"
       }
     },
     {
-      "category": "history",
-      "id": "622a1c367cc59eab6f950318",
-      "correctAnswer": "John Adams",
+      "category": "food_and_drink",
+      "id": "6463394f01d576cfac3aa33c",
+      "correctAnswer": "Borscht",
       "incorrectAnswers": [
-        "Abraham Lincoln",
-        "Thomas Jefferson",
-        "George Washington"
+        "Stroganoff",
+        "Pelmeni",
+        "Blintz"
       ],
       "question": {
-        "text": "Who was the second President of the USA?"
+        "text": "What is the name of the Russian beet soup usually served with sour cream?"
       },
       "tags": [
-        "category:history",
-        "category:society-and-culture",
-        "person:us-presidents",
-        "topic:american-history",
-        "topic:politics",
-        "topic:us-politics",
-        "era:18th-century"
+        "category:food-and-drink",
+        "food:soups-and-stews",
+        "food:world-cuisine",
+        "place:russia",
+        "place:europe",
+        "place:eastern-europe"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "This Massachusetts Founding Father was a leading diplomat during the American Revolution.",
-      "explanation": "John Adams was the first president to live in the White House, moving in near the end of his term.",
+      "hint": "Its vivid red color comes from beets, and recipes can be served hot or chilled.",
+      "explanation": "Borscht has many regional versions across Eastern Europe; Ukrainian borscht was added to UNESCO’s list of intangible cultural heritage in 2022.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T20:35:14.596Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "6257402e9da29df7b05f73ca",
+      "correctAnswer": "A group of low-level criminals fight to track down a priceless stolen diamond.",
+      "incorrectAnswers": [
+        "A research team in Antarctica is hunted by a shape-shifting alien.",
+        "When two girls move to the country, they have adventures with the forest spirits who live nearby.",
+        "In order to power the city, beasts have to scare children so that they scream."
+      ],
+      "question": {
+        "text": "What is the plot of the movie Snatch?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "topic:film-plots",
+        "topic:crime-fiction"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Brad Pitt plays a bare-knuckle boxer whose heavily accented speech is famously difficult to understand.",
+      "explanation": "Snatch follows low-level criminals pursuing a stolen diamond, alongside a bare-knuckle boxing scheme featuring Brad Pitt as Mickey O’Neil.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T13:12:48.177Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "623b57d4fd6c701a92118381",
+      "correctAnswer": "Italy",
+      "incorrectAnswers": [
+        "China",
+        "Belgium",
+        "Argentina"
+      ],
+      "question": {
+        "text": "In which country would you find the Dolomites?"
+      },
+      "tags": [
+        "category:geography",
+        "place:italy",
+        "place:europe",
+        "place:southern-europe",
+        "place:alps",
+        "place:mountains"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Their famous peaks rise in South Tyrol, in the northeastern Alps.",
+      "explanation": "Italy's Dolomites are part of the Alps and are recognized as a UNESCO World Heritage site.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=John_Adams&oldid=1386333003#:~:text=John%20Adams%20(October%2030%2C,from%201797%20to%201801"
+          "https://whc.unesco.org/en/list/1237/#:~:text=The%20site%20of%20the,the%20northern%20Italian%20Alps"
         ],
-        "checkedAt": "2026-11-18T15:45:37.132Z"
+        "checkedAt": "2026-11-19T10:32:49.533Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "623384cf62eaad73716a8c31",
+      "correctAnswer": "The Amazon",
+      "incorrectAnswers": [
+        "The Ganges",
+        "The Loire",
+        "The Mekong"
+      ],
+      "question": {
+        "text": "What is the world's widest river?"
+      },
+      "tags": [
+        "category:geography",
+        "place:amazon",
+        "place:south-america",
+        "place:rivers"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its enormous flow spreads across a vast floodplain during the wet season.",
+      "explanation": "The Amazon is often described as the world's widest river because its floodplain spreads across vast areas during the rainy season.",
+      "sources": {
+        "urls": [
+          "https://www.guinnessworldrecords.com/world-records/widest-river"
+        ],
+        "checkedAt": "2026-11-19T08:11:14.382Z"
       }
     },
     {
       "category": "science",
-      "id": "622a1c377cc59eab6f9504c3",
-      "correctAnswer": "illness",
+      "id": "622a1c3a7cc59eab6f95108e",
+      "correctAnswer": "Alchemy",
       "incorrectAnswers": [
-        "the study of fermentation",
-        "the study of the nervous system",
-        "the study of drug dosage"
+        "Chemistry",
+        "Metallurgy",
+        "Sorcery"
       ],
       "question": {
-        "text": "What is Pathology the study of?"
+        "text": "What was the ancient attempt to turn base metals into gold called?"
       },
       "tags": [
         "category:science",
-        "science:medicine",
-        "science:diseases",
-        "topic:ologies-and-phobias"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This medical field examines what goes wrong in the body's tissues and organs.",
-      "explanation": "Pathology investigates the causes and effects of illness, often by examining tissues, organs, and bodily fluids.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/science/pathology#:~:text=pathology%2C%20medical%20specialty%20concerned,occurring%20in%20abnormal%20conditions"
-        ],
-        "checkedAt": "2026-11-18T16:59:03.149Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c387cc59eab6f950bb8",
-      "correctAnswer": "Simon & Garfunkel",
-      "incorrectAnswers": [
-        "The Everly Brothers",
-        "The Righteous Brothers",
-        "Hall & Oates"
-      ],
-      "question": {
-        "text": "Which American music duo released the studio album 'Bridge over Troubled Water'?"
-      },
-      "tags": [
-        "category:music",
-        "music:folk",
-        "music:musicians",
-        "music:albums"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The duo also recorded the folk-rock hit “The Sound of Silence.”",
-      "explanation": "Simon & Garfunkel’s 1970 album won the Grammy for Album of the Year.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Bridge_over_Troubled_Water&oldid=1386378003"
-        ],
-        "checkedAt": "2026-11-18T18:09:08.238Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "622a1c3d7cc59eab6f951c5c",
-      "correctAnswer": "Macedon",
-      "incorrectAnswers": [
-        "Thrace",
-        "Epirus",
-        "Mycenae"
-      ],
-      "question": {
-        "text": "Alexander the Great was king of which kingdom?"
-      },
-      "tags": [
         "category:history",
-        "person:alexander-the-great",
-        "person:monarchs",
-        "era:ancient-greece",
+        "science:chemistry",
         "era:ancient-world"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "His father, Philip II, ruled the same ancient kingdom before him.",
-      "explanation": "Macedon was the kingdom Philip II strengthened before Alexander inherited its throne; Alexander used its army as the foundation for his conquests.",
+      "hint": "Its practitioners also sought the legendary philosopher’s stone, believed to enable this transformation.",
+      "explanation": "Alchemy also pursued the philosopher’s stone and, in some traditions, an elixir believed to prolong life.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/biography/Alexander-the-Great#:~:text=Alexander%20the%20Great%20(born,of%20Macedonia%20(336%E2%80%93323%20bce)"
+          "https://www.merriam-webster.com/dictionary/alchemy"
         ],
-        "checkedAt": "2026-11-19T08:10:17.092Z"
+        "checkedAt": "2026-11-18T22:28:50.888Z"
       }
     },
     {
       "category": "history",
-      "id": "622a1c367cc59eab6f950348",
-      "correctAnswer": "Harry S. Truman",
+      "id": "6b28c2d0258462597855a1e6",
+      "correctAnswer": "An-225 Mriya",
       "incorrectAnswers": [
-        "Franklin D. Roosevelt",
-        "Herbert Hoover",
-        "John F. Kennedy"
+        "Airbus Beluga",
+        "Boeing Dreamlifter",
+        "Lockheed C-5 Galaxy"
       ],
       "question": {
-        "text": "Who was President of the United States in 1952?"
+        "text": "Which giant Ukrainian cargo aircraft, the heaviest ever built, was destroyed at an airfield near Kyiv in 2022?"
       },
       "tags": [
         "category:history",
-        "category:society-and-culture",
-        "person:us-presidents",
-        "era:1950s",
-        "era:20th-century",
-        "topic:american-history",
-        "topic:us-politics"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He became president in April 1945 after his predecessor died, just before Germany surrendered.",
-      "explanation": "Harry S. Truman's presidency included the end of World War II and the start of the Korean War.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/Harry-S-Truman"
-        ],
-        "checkedAt": "2026-11-18T15:45:49.612Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "622a1c397cc59eab6f950fc2",
-      "correctAnswer": "Alfred Nobel",
-      "incorrectAnswers": [
-        "Nikola Tesla",
-        "Thomas Edison",
-        "Leonardo da Vinci"
-      ],
-      "question": {
-        "text": "Who invented dynamite?"
-      },
-      "tags": [
+        "category:general-knowledge",
         "category:science",
-        "science:inventions",
-        "person:inventors"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The inventor later endowed famous prizes for achievements in science, literature, and peace.",
-      "explanation": "Alfred Nobel patented dynamite in 1867, and his will provided for the prizes that bear his name.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/Alfred-Nobel#:~:text=Alfred%20Nobel%20(born%20October,founded%20the%20Nobel%20Prizes"
-        ],
-        "checkedAt": "2026-11-18T22:28:03.413Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "622a1c3a7cc59eab6f9510af",
-      "correctAnswer": "Pascal",
-      "incorrectAnswers": [
-        "Newton",
-        "Joule",
-        "Watt"
-      ],
-      "question": {
-        "text": "What is the SI unit of pressure?"
-      },
-      "tags": [
-        "category:science",
-        "science:physics",
-        "science:units-of-measurement"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Pressure is force divided by area, so its SI unit is equivalent to force per square meter.",
-      "explanation": "The pascal is named after Blaise Pascal, a French mathematician and physicist who studied pressure.",
-      "sources": {
-        "urls": [
-          "https://nist.gov/blogs/taking-measure/under-pressure-blaise-pascal-barometer-and-bike-tires"
-        ],
-        "checkedAt": "2026-11-18T22:28:58.791Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c367cc59eab6f9501f1",
-      "correctAnswer": "Christopher Nolan",
-      "incorrectAnswers": [
-        "Steven Spielberg",
-        "Woody Allen",
-        "Martin Scorsese"
-      ],
-      "question": {
-        "text": "Which director directed Batman Begins?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "person:film-directors",
-        "person:christopher-nolan",
-        "topic:film",
-        "topic:superheroes",
-        "topic:adaptations",
-        "work:batman",
-        "work:dc-comics"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He later directed Inception and continued this Batman story with two sequels.",
-      "explanation": "Christopher Nolan's film began a trilogy starring Christian Bale as Batman, followed by The Dark Knight and The Dark Knight Rises.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Batman_Begins&oldid=1385269981"
-        ],
-        "checkedAt": "2026-11-18T15:44:30.692Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c347cc59eab6f94f9f3",
-      "correctAnswer": "Johannes Vermeer",
-      "incorrectAnswers": [
-        "Georges Seurat",
-        "Pablo Picasso",
-        "Jackson Pollock"
-      ],
-      "question": {
-        "text": "Which artist painted \"Girl with a Pearl Earring\"?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "person:artists",
-        "topic:art",
-        "topic:painting"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Another of his best-known works shows a maid pouring milk in a sunlit room.",
-      "explanation": "Johannes Vermeer is also known for The Milkmaid, a quiet domestic scene admired for its careful use of light.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Girl-with-a-Pearl-Earring-by-Vermeer#:~:text=_Girl%20with%20a%20Pearl,and%20a%20pearl%20earring"
-        ],
-        "checkedAt": "2026-11-18T09:21:13.569Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "622a1c3c7cc59eab6f951811",
-      "correctAnswer": "The Reichstag",
-      "incorrectAnswers": [
-        "The Brandenburg Gate",
-        "Charlottenburg Palace",
-        "The Berlin Wall"
-      ],
-      "question": {
-        "text": "Which building in Berlin was burned down In 1933?"
-      },
-      "tags": [
-        "category:history",
-        "category:society-and-culture",
-        "era:1930s",
-        "era:20th-century",
-        "event:disasters",
-        "place:berlin",
-        "place:germany",
+        "topic:aviation",
+        "topic:transport",
+        "science:technology",
+        "topic:world-records",
+        "era:21st-century",
+        "era:2020s",
+        "place:ukraine",
         "place:europe",
-        "place:western-europe",
-        "place:central-europe",
-        "place:landmarks",
-        "topic:politics"
+        "place:eastern-europe"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "It housed Germany’s parliament, and its fire became a pretext for Nazi repression.",
-      "explanation": "The Reichstag fire of 27 February 1933 was used by the Nazis to suspend civil liberties.",
+      "hint": "It was originally built to transport the Soviet Buran space shuttle and its rocket.",
+      "explanation": "An-225 Mriya was designed to carry the Buran spaceplane and its Energia rocket; only one was completed.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/event/Reichstag-fire#:~:text=Reichstag%20fire%2C%20burning%20of,of%20February%2027%2C%201933"
+          "https://reuters.com/world/europe/ukraine-made-giant-air-cargo-mriya-burnt-russian-shelling-2022-02-27"
         ],
-        "checkedAt": "2026-11-19T00:32:18.239Z"
+        "checkedAt": "2026-12-21T10:11:29.006Z"
       }
     },
     {
       "category": "food_and_drink",
-      "id": "622a1c3b7cc59eab6f9515a7",
-      "correctAnswer": "Two",
+      "id": "645ab413158db1bd1779f1b8",
+      "correctAnswer": "Moo Shoo",
       "incorrectAnswers": [
-        "Five",
-        "Four",
-        "Three"
+        "Kung Pao",
+        "General Tso's Chicken",
+        "Lo Mein"
       ],
       "question": {
-        "text": "How many standard bottles of champagne are in a magnum?"
+        "text": "What Chinese dish is traditionally made of shredded pork stir-fried with eggs, bamboo shoots, other vegetables, and served in thin pancakes?"
       },
       "tags": [
         "category:food-and-drink",
-        "food:drinks",
-        "food:alcoholic-drinks",
-        "food:wine"
+        "food:chinese-cuisine",
+        "food:world-cuisine",
+        "food:meat",
+        "food:cooking"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "A standard bottle holds 750 mL, while a magnum holds 1.5 liters.",
-      "explanation": "A magnum contains 1.5 liters of champagne, compared with 750 mL in a standard bottle.",
+      "hint": "The pancakes are used to wrap the filling, giving this dish a resemblance to a Chinese-style taco.",
+      "explanation": "Moo Shoo is commonly served with hoisin sauce, which diners spread on the pancakes before wrapping the filling.",
       "sources": {
         "urls": [
-          "https://www.decanter.com/learn/wine-bottle-sizes-methuselah-vs-balthazar-440193/#:~:text=In%20wine%20bottle%20sizes%2C,bottle%E2%80%99%2C%20holding%201.5%20litres"
+          "https://ahdictionary.com/word/search.html?q=mu+shu#:~:text=A%20Chinese%20dish%20of,in%20a%20thin%20pancake"
         ],
-        "checkedAt": "2026-11-19T00:31:22.592Z"
+        "checkedAt": "2026-11-19T18:23:12.220Z"
       }
     },
     {
-      "category": "music",
-      "id": "6477ba5c550bc819ad646a8a",
-      "correctAnswer": "David Bowie",
+      "category": "film_and_tv",
+      "id": "622a1c377cc59eab6f95075d",
+      "correctAnswer": "Forest Whitaker",
       "incorrectAnswers": [
-        "Elton John",
-        "Freddie Mercury",
-        "Jim Morrison"
+        "Dan Aykroyd",
+        "Christian Bale",
+        "Shah Rukh Khan"
       ],
       "question": {
-        "text": "Which musician wrote the lyrics 'Am I sitting in a tin can? Far above the world, planet Earth is blue and there's nothing I can do'?"
+        "text": "Which actor has featured in films including Rogue One and Black Panther?"
       },
       "tags": [
-        "category:music",
-        "music:david-bowie",
-        "music:song-lyrics",
-        "music:rock"
+        "category:film-and-tv",
+        "person:actors",
+        "topic:film",
+        "work:marvel",
+        "work:marvel-cinematic-universe",
+        "work:star-wars"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "The lyric comes from a space-themed song about an astronaut called Major Tom.",
-      "explanation": "David Bowie introduced Major Tom in “Space Oddity”; the character returned in his later song “Ashes to Ashes.”",
+      "hint": "He played rebel fighter Saw Gerrera and Wakandan elder Zuri in those films.",
+      "explanation": "Forest Whitaker won an Academy Award for portraying Idi Amin in The Last King of Scotland.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T20:36:46.389Z"
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Forest_Whitaker&oldid=1385768450"
+        ],
+        "checkedAt": "2026-11-18T17:00:23.089Z"
+      }
+    },
+    {
+      "category": "sport_and_leisure",
+      "id": "622a1c347cc59eab6f94f88e",
+      "correctAnswer": "Tennis",
+      "incorrectAnswers": [
+        "Snooker",
+        "Hockey",
+        "Cycling"
+      ],
+      "question": {
+        "text": "With which sport is John McEnroe associated?"
+      },
+      "tags": [
+        "category:sport-and-leisure",
+        "sport:sports",
+        "sport:tennis",
+        "sport:racket-sports",
+        "person:sportspeople"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "His fiery arguments with officials became famous during matches played over a net.",
+      "explanation": "John McEnroe won seven Grand Slam singles titles and later became a prominent tennis commentator.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/John-McEnroe"
+        ],
+        "checkedAt": "2026-11-18T08:00:42.616Z"
       }
     },
     {
       "category": "science",
-      "id": "622a1c3a7cc59eab6f951033",
-      "correctAnswer": "Emperor",
+      "id": "624334b9cfaae40c12961460",
+      "correctAnswer": "An Infant",
       "incorrectAnswers": [
-        "King",
-        "Gentoo",
-        "Adélie"
-      ],
-      "question": {
-        "text": "What is the largest species of penguin?"
-      },
-      "tags": [
-        "category:science",
-        "animal:animals",
-        "animal:birds",
-        "animal:polar-animals",
-        "animal:animal-records"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It breeds on Antarctic sea ice and keeps its egg balanced on its feet through the harsh winter.",
-      "explanation": "The emperor penguin is the largest living penguin and breeds during the Antarctic winter.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/animal/emperor-penguin#:~:text=Emperor%20penguin%2C%20(Aptenodytes%20forsteri)%2C,the%20penguin%20order%20(Sphenisciformes)"
-        ],
-        "checkedAt": "2026-11-18T22:28:28.877Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "64e6533a0b79e5bedd549506",
-      "correctAnswer": "Honolulu",
-      "incorrectAnswers": [
-        "Sacramento",
-        "Annapolis",
-        "Juneau"
-      ],
-      "question": {
-        "text": "Which state capital contains the National Memorial Cemetery of the Pacific, where WWII, Korean War, and Vietnam War dead are buried?"
-      },
-      "tags": [
-        "category:geography",
-        "place:hawaii",
-        "place:united-states",
-        "place:us-states",
-        "place:north-america",
-        "place:americas",
-        "place:oceania",
-        "place:polynesia",
-        "place:pacific-islands",
-        "place:landmarks"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The cemetery sits in Punchbowl Crater on the island of Oahu.",
-      "explanation": "Honolulu is home to the cemetery, also called Punchbowl Cemetery because it sits in the Punchbowl Crater.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-26T10:10:56.042Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "624334cfcfaae40c12961469",
-      "correctAnswer": "A Foal",
-      "incorrectAnswers": [
-        "A Cria",
+        "A Pup",
         "A Bunny",
-        "A Lamb"
+        "A Piglet"
       ],
       "question": {
-        "text": "What is the word for a young mule?"
+        "text": "What is a baby monkey known as?"
       },
       "tags": [
         "category:science",
         "animal:animals",
-        "animal:horses",
         "animal:mammals",
+        "animal:primates",
         "topic:animal-terminology"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "The same term is used for a young horse or donkey.",
-      "explanation": "A foal is the young of a horse or donkey. A mule is the hybrid offspring of a male donkey and a female horse.",
+      "hint": "Monkeys share the broad age-stage label used for very young humans, rather than a species-specific young-animal name.",
+      "explanation": "In primate studies, young monkeys are often categorized as infants before progressing to the juvenile stage.",
       "sources": {
         "urls": [],
-        "checkedAt": "2026-11-19T11:50:18.365Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "622a1c3c7cc59eab6f951b47",
-      "correctAnswer": "1947",
-      "incorrectAnswers": [
-        "1942",
-        "1950",
-        "1953"
-      ],
-      "question": {
-        "text": "In which year did India gain independence from Britain?"
-      },
-      "tags": [
-        "category:history",
-        "event:decolonisation",
-        "era:1940s",
-        "era:20th-century",
-        "place:india",
-        "place:asia",
-        "place:south-asia",
-        "place:british-empire"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The transfer of power coincided with the partition of British India into India and Pakistan.",
-      "explanation": "India gained independence in 1947 and became a republic in 1950.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/event/British-raj#:~:text=British%20raj%2C%20period%20of,and%20Pakistan%20in%201947"
-        ],
-        "checkedAt": "2026-11-19T00:33:33.834Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "6af74a89034e45b04e31bc79",
-      "correctAnswer": "Water of life",
-      "incorrectAnswers": [
-        "Barley brew",
-        "Golden water",
-        "Fire spirit"
-      ],
-      "question": {
-        "text": "The word \"whisky\" comes from the Gaelic \"uisce beatha\". What does that phrase mean?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "category:society-and-culture",
-        "food:drinks",
-        "food:alcoholic-drinks",
-        "food:spirits",
-        "topic:language",
-        "topic:etymology",
-        "topic:translations"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The phrase is a literal two-word name, not a description of whisky’s color or ingredients.",
-      "explanation": "Uisce beatha was anglicized as “usquebaugh,” which helped give whisky its name. The Gaelic phrase literally translates as “water of life.”",
-      "sources": {
-        "urls": [
-          "https://kids.britannica.com/kids/article/whiskey/76785#:~:text=The%20name%2C%20spelled%20without,meaning%20%E2%80%9Cwater%20of%20life%E2%80%9D)"
-        ],
-        "checkedAt": "2026-11-25T13:02:05.941Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "645cb0ee602ff42ca52fb41a",
-      "correctAnswer": "A glider",
-      "incorrectAnswers": [
-        "A leaper",
-        "A flyer",
-        "A hanger"
-      ],
-      "question": {
-        "text": "What name is often used to refer to a type of flying possum?"
-      },
-      "tags": [
-        "category:science",
-        "animal:animals",
-        "animal:mammals",
-        "animal:australian-wildlife"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "A skin membrane stretching between its limbs lets it cross gaps between trees without wingbeats.",
-      "explanation": "A glider has a membrane of skin between its limbs that lets it travel between trees without powered flight.",
-      "sources": {
-        "urls": [
-          "https://environment.nsw.gov.au/topics/animals-and-plants/native-animals/native-animal-facts/gliding-possums#:~:text=Gliding%20possums%20are%20marsupials,or%20simply%20as%20gliders"
-        ],
-        "checkedAt": "2026-11-19T18:24:22.038Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "622a1c3a7cc59eab6f95104d",
-      "correctAnswer": "Carbon dioxide",
-      "incorrectAnswers": [
-        "Nitrogen",
-        "Oxygen",
-        "Methane"
-      ],
-      "question": {
-        "text": "What is dry ice made of?"
-      },
-      "tags": [
-        "category:science",
-        "science:chemical-compounds",
-        "science:chemistry"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Plants absorb this gas from the air during photosynthesis.",
-      "explanation": "Carbon dioxide is called dry ice because it changes directly from a solid to a gas at ordinary pressure, without melting into a liquid.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/science/dry-ice"
-        ],
-        "checkedAt": "2026-11-18T22:28:34.726Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "6498a5e40752843c0d8aae09",
-      "correctAnswer": "Democratic Republic of the Congo",
-      "incorrectAnswers": [
-        "Nigeria",
-        "Ethiopia",
-        "Egypt"
-      ],
-      "question": {
-        "text": "What is the name of the second-largest country in Africa by area?"
-      },
-      "tags": [
-        "category:geography",
-        "place:africa",
-        "place:central-africa",
-        "place:sub-saharan-africa",
-        "topic:geographical-records"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The equator crosses this vast country, much of which lies within central Africa’s great rainforest basin.",
-      "explanation": "The Democratic Republic of the Congo contains much of the Congo Basin, home to the world's second-largest tropical rainforest.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Democratic-Republic-of-the-Congo"
-        ],
-        "checkedAt": "2026-11-19T22:22:26.914Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "647f9de83a4302a719271649",
-      "correctAnswer": "The Jackson 5",
-      "incorrectAnswers": [
-        "The Osmonds",
-        "The Temptations",
-        "The Supremes"
-      ],
-      "question": {
-        "text": "Which family group had four No. 1 hits in 1970, including 'ABC'?"
-      },
-      "tags": [
-        "category:music",
-        "music:charts",
-        "music:musicians",
-        "music:pop",
-        "music:michael-jackson",
-        "era:1970s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "A Motown brother group was fronted by a young singer who later became the King of Pop.",
-      "explanation": "The Jackson 5’s four 1970 No. 1 hits were “I Want You Back,” “ABC,” “The Love You Save,” and “I’ll Be There.”",
-      "sources": {
-        "urls": [
-          "https://britannica.com/topic/Jackson-Five#:~:text=They%20scored%20four%20consecutive,Be%20There%E2%80%9D%20in%201970"
-        ],
-        "checkedAt": "2026-11-19T22:20:13.371Z"
-      }
-    },
-    {
-      "category": "sport_and_leisure",
-      "id": "694074b01f8f53a6d4021a22",
-      "correctAnswer": "Kubb",
-      "incorrectAnswers": [
-        "Mölkky",
-        "Cornhole",
-        "Boules"
-      ],
-      "question": {
-        "text": "Which traditional Swedish lawn game involves knocking over wooden blocks by throwing wooden batons and is sometimes called 'Viking chess'?"
-      },
-      "tags": [
-        "category:sport-and-leisure",
-        "topic:games-and-toys"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its origins are in Sweden.",
-      "explanation": "Kubb is a Swedish lawn game, nicknamed Viking chess, where teams topple wooden blocks with thrown batons.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-20T20:05:03.178Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "6ac490eca19933666c44d9a3",
-      "correctAnswer": "Lech Walesa",
-      "incorrectAnswers": [
-        "Mikhail Gorbachev",
-        "Nelson Mandela",
-        "Andrei Sakharov"
-      ],
-      "question": {
-        "text": "Which Polish trade union leader won the Nobel Peace Prize?"
-      },
-      "tags": [
-        "category:history",
-        "category:society-and-culture",
-        "person:activists",
-        "event:nobel-prize",
-        "topic:awards-and-honours",
-        "topic:politics"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He became the public face of the Solidarity movement, which began with strikes at the Gdańsk Shipyard.",
-      "explanation": "Lech Walesa helped found Solidarity, Poland’s first independent trade union under communist rule, and received the Nobel Peace Prize in 1983.",
-      "sources": {
-        "urls": [
-          "https://www.nobelprize.org/prizes/peace/1983/summary/#:~:text=The%20Nobel%20Peace%20Prize,human%20rights%20in%20Poland%22"
-        ],
-        "checkedAt": "2026-11-24T21:47:11.445Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c347cc59eab6f94f97e",
-      "correctAnswer": "The Wind in the Willows",
-      "incorrectAnswers": [
-        "Tinker, Tailor, Soldier, Spy",
-        "The Sun Also Rises",
-        "The Big Sleep"
-      ],
-      "question": {
-        "text": "Which book contains the character 'Toad'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:literature",
-        "topic:childrens-books",
-        "topic:classic-literature",
-        "topic:british-literature",
-        "topic:fictional-characters"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Kenneth Grahame's classic follows animal friends beside an English river.",
-      "explanation": "The Wind in the Willows is Kenneth Grahame's tale of Mole, Rat, Badger, and the impulsive Toad, whose motorcar craze drives much of the plot.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Mr._Toad&oldid=1365932783#:~:text=Toad%2C%20of%20Toad%20Hall%2C,Willows%20by%20Kenneth%20Grahame"
-        ],
-        "checkedAt": "2026-11-18T08:59:20.967Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "6498aef29acaa77d9ad7c50c",
-      "correctAnswer": "Xenophobia",
-      "incorrectAnswers": [
-        "Acrophobia",
-        "Claustrophobia",
-        "Arachnophobia"
-      ],
-      "question": {
-        "text": "What word refers to the fear of people from other cultures?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "topic:language",
-        "topic:words",
-        "topic:ologies-and-phobias"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its Greek root also appears in words for strangers and foreign things.",
-      "explanation": "Xenophobia combines Greek roots meaning “stranger” and “fear.”",
-      "sources": {
-        "urls": [
-          "https://www.merriam-webster.com/dictionary/xenophobia"
-        ],
-        "checkedAt": "2026-11-19T22:22:30.245Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "625007210d86c8f685d80f16",
-      "correctAnswer": "Strand pasta",
-      "incorrectAnswers": [
-        "Shaped pasta",
-        "Tubular pasta",
-        "Stuffed pasta"
-      ],
-      "question": {
-        "text": "What type of pasta is vermicelli?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "food:pasta"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Like spaghetti, it is long and thin rather than hollow or filled.",
-      "explanation": "Vermicelli is classified as strand pasta because it is formed in long, thin lengths. Its name comes from the Italian word for little worms.",
-      "sources": {
-        "urls": [
-          "https://www.merriam-webster.com/dictionary/vermicelli#:~:text=pasta%20made%20in%20long,in%20diameter%20than%20spaghetti"
-        ],
-        "checkedAt": "2026-11-19T11:51:38.700Z"
+        "checkedAt": "2026-11-19T11:50:17.691Z"
       }
     }
   ]
