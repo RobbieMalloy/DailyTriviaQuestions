@@ -1,780 +1,719 @@
 {
-  "gameDate": "2026-12-26",
+  "gameDate": "2026-12-27",
   "difficulty": "easy",
   "results": [
     {
-      "category": "geography",
-      "id": "622a1c357cc59eab6f94fe55",
-      "correctAnswer": "South America",
+      "category": "film_and_tv",
+      "id": "62573f569da29df7b05f7396",
+      "correctAnswer": "Back to the Future",
       "incorrectAnswers": [
-        "Africa",
-        "Europe",
-        "Asia"
+        "The Truman Show",
+        "Raiders of the Lost Ark",
+        "Forrest Gump"
       ],
       "question": {
-        "text": "In which continent would you find the Amazon River?"
+        "text": "Name the movie that matches the following plot summary: 'A high school student is sent thirty years into the past in a time-traveling car.'"
       },
       "tags": [
-        "category:geography",
-        "place:amazon",
-        "place:south-america"
+        "category:film-and-tv",
+        "category:society-and-culture",
+        "topic:film",
+        "topic:film-plots",
+        "topic:science-fiction",
+        "work:back-to-the-future"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "The river flows through Brazil and drains into the Atlantic Ocean.",
-      "explanation": "South America contains most of the Amazon basin, which spans several countries, including Brazil and Peru.",
+      "hint": "The time machine is a DeLorean, and the student must help his parents fall in love.",
+      "explanation": "Back to the Future follows teenager Marty McFly and inventor Doc Brown; their DeLorean became one of cinema’s most recognizable cars.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T14:41:10.435Z"
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Back_to_the_Future&oldid=1385039574#:~:text=Set%20in%201985%2C%20it,back%20to%20the%20future"
+        ],
+        "checkedAt": "2026-11-19T13:12:30.870Z"
       }
     },
     {
-      "category": "general_knowledge",
-      "id": "64e6fca90b79e5bedd55c7f7",
-      "correctAnswer": "Infinity",
+      "category": "sport_and_leisure",
+      "id": "622a1c347cc59eab6f94f8be",
+      "correctAnswer": "Tennis",
       "incorrectAnswers": [
-        "Equals sign",
-        "Plus sign",
-        "Minus sign"
+        "Badminton",
+        "Swimming",
+        "Cycling"
       ],
       "question": {
-        "text": "What is the mathematical symbol that looks like an 8 on its side?"
+        "text": "With which sport is Roger Federer associated?"
+      },
+      "tags": [
+        "category:sport-and-leisure",
+        "sport:sports",
+        "sport:tennis",
+        "sport:racket-sports",
+        "person:sportspeople",
+        "person:roger-federer"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He became especially famous for his long run of success at Wimbledon.",
+      "explanation": "Federer won a record eight men's singles titles at Wimbledon in the Open Era.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/Roger-Federer#:~:text=Roger%20Federer%2C%20born%20in,the%20early%2021st%20century"
+        ],
+        "checkedAt": "2026-11-18T08:00:54.676Z"
+      }
+    },
+    {
+      "category": "sport_and_leisure",
+      "id": "64e6fd5e0b79e5bedd55c87f",
+      "correctAnswer": "A Frisbee",
+      "incorrectAnswers": [
+        "A Boomerang",
+        "A Discus",
+        "A Flying Saucer"
+      ],
+      "question": {
+        "text": "What is the trademark name for a plastic concave throwing disk, often used for recreational purposes?"
       },
       "tags": [
         "category:general-knowledge",
-        "category:science",
-        "science:mathematics",
-        "topic:symbols-and-signs"
+        "category:sport-and-leisure",
+        "org:brands",
+        "topic:games-and-toys",
+        "topic:toys"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "It represents a quantity with no upper or lower bound.",
-      "explanation": "John Wallis introduced the ∞ symbol in a mathematical work published in 1655.",
+      "hint": "It was popularized by Wham-O, the company that also made the Hula Hoop famous.",
+      "explanation": "Wham-O renamed the flying disc Frisbee, inspired by Frisbie Pie Company tins that people had tossed for fun.",
       "sources": {
         "urls": [
-          "https://www.dictionary.com/culture/pop-culture/infinity-symbol#:~:text=The%20infinity%20symbol%2C%20a,with%20respect%20to%20love"
+          "https://www.thefreedictionary.com/Frisbee#:~:text=Fris%C2%B7bee%20(fr%C4%ADz%E2%80%B2b%C4%93)%20A%20trademark,players%20throw%20and%20catch"
         ],
-        "checkedAt": "2026-11-27T10:14:20.543Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94f914",
-      "correctAnswer": "The Silence of the Lambs",
-      "incorrectAnswers": [
-        "Casablanca",
-        "A Nightmare on Elm Street",
-        "Taxi Driver"
-      ],
-      "question": {
-        "text": "Which film contains the character 'Hannibal Lecter'?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:fictional-characters",
-        "topic:crime-fiction"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "An FBI trainee consults this imprisoned psychiatrist while hunting a serial killer.",
-      "explanation": "Anthony Hopkins won the Academy Award for Best Actor for playing Hannibal Lecter, despite appearing on screen for only about 16 minutes.",
-      "sources": {
-        "urls": [
-          "https://britannica.com/topic/The-Silence-of-the-Lambs#:~:text=In%20*The%20Silence%20of,insight%20on%20current%20cases"
-        ],
-        "checkedAt": "2026-11-18T08:39:46.075Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "64dfa27da6681754ea052baf",
-      "correctAnswer": "A warthog",
-      "incorrectAnswers": [
-        "A lion",
-        "An elephant",
-        "A rhinoceros"
-      ],
-      "question": {
-        "text": "In The Lion King, what sort of animal is Pumbaa?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "category:science",
-        "animal:animals",
-        "animal:mammals",
-        "animal:african-wildlife",
-        "topic:fictional-characters",
-        "topic:animated-films",
-        "work:the-lion-king"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "His prominent tusks and broad snout are recognizable in the savanna scenes.",
-      "explanation": "Pumbaa is a warthog; his name comes from a Swahili word meaning foolish or careless.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-12-20T10:08:17.587Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "65056eb17a97013de78b533d",
-      "correctAnswer": "Through the Looking Glass",
-      "incorrectAnswers": [
-        "Sylvie and Bruno",
-        "The Hunting of the Snark",
-        "A Tangled Tale"
-      ],
-      "question": {
-        "text": "Which Lewis Carroll book is a sequel to \"Alice's Adventures in Wonderland\"?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:literature",
-        "topic:childrens-books",
-        "topic:classic-literature",
-        "work:alices-adventures-in-wonderland"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Alice's journey in this follow-up is framed as a chess game, with characters moving like pieces.",
-      "explanation": "Through the Looking Glass introduces characters such as Tweedledum and Tweedledee, as well as the poem “Jabberwocky.”",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Through-the-Looking-Glass#:~:text=Written%20as%20a%20sequel,world%20of%20illogical%20behaviour"
-        ],
-        "checkedAt": "2026-11-20T14:37:50.525Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "622a1c367cc59eab6f9501f0",
-      "correctAnswer": "Christopher Nolan",
-      "incorrectAnswers": [
-        "Steven Spielberg",
-        "Woody Allen",
-        "Martin Scorsese"
-      ],
-      "question": {
-        "text": "Which director directed Interstellar?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "person:christopher-nolan",
-        "topic:science-fiction",
-        "era:2010s",
-        "era:21st-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The filmmaker behind Inception and the Dark Knight trilogy also made this space epic.",
-      "explanation": "Christopher Nolan co-wrote Interstellar with his brother Jonathan Nolan, and Hans Zimmer composed its score.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Interstellar_%28film%29&oldid=1386204990#:~:text=Interstellar%20is%20a%202014,his%20brother%2C%20Jonathan%20Nolan"
-        ],
-        "checkedAt": "2026-11-18T15:44:30.358Z"
+        "checkedAt": "2026-11-20T14:36:01.147Z"
       }
     },
     {
       "category": "society_and_culture",
-      "id": "626288354b176d54800e3d90",
-      "correctAnswer": "Have it your way",
+      "id": "63e4c35a106de6ffa7d4a7da",
+      "correctAnswer": "Green",
       "incorrectAnswers": [
-        "A glass and a half in every half pound",
-        "Finger lickin' good",
-        "Snap! Crackle! Pop!"
-      ],
-      "question": {
-        "text": "What is the marketing slogan of Burger King?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:general-knowledge",
-        "category:food-and-drink",
-        "topic:advertising-and-slogans",
-        "food:fast-food"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Burger King's famous tagline highlights customizing each order to suit personal preferences.",
-      "explanation": "Burger King’s Have It Your Way campaign emphasized customized orders and was introduced in 1974.",
-      "sources": {
-        "urls": [
-          "https://www.cnbc.com/2014/05/19/burger-king-scrapping-have-it-your-way-slogan.html#:~:text=Burger%20King%20is%20scrapping,personal%20%22Be%20Your%20Way.%22"
-        ],
-        "checkedAt": "2026-11-19T14:24:07.134Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "622a1c3a7cc59eab6f951073",
-      "correctAnswer": "Black",
-      "incorrectAnswers": [
-        "White",
+        "Blue",
         "Red",
-        "Brown"
+        "Yellow"
       ],
       "question": {
-        "text": "What color spots has the common ladybird?"
+        "text": "What is the traditional color associated with St. Patrick's Day?"
       },
       "tags": [
-        "category:science",
-        "animal:animals",
-        "animal:insects",
-        "science:biology",
-        "topic:colours"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its spots are the same color as the dots on a standard domino.",
-      "explanation": "The common ladybird's red-and-black coloring warns predators that it may taste unpleasant.",
-      "sources": {
-        "urls": [
-          "https://wildlifetrusts.org/wildlife-explorer/invertebrates/beetles/7-spot-ladybird#:~:text=The%207%2Dspot%20ladybird%20is,a%20familiar%20black%2Dand%2Dwhite%2Dpatterned%20thorax"
-        ],
-        "checkedAt": "2026-11-18T22:28:42.983Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "65056fda7a97013de78b54d9",
-      "correctAnswer": "Tsunami",
-      "incorrectAnswers": [
-        "Solar wind",
-        "Hurricane",
-        "Comet"
-      ],
-      "question": {
-        "text": "Which phenomenon is usually caused by an earthquake?"
-      },
-      "tags": [
-        "category:science",
-        "science:earth-science",
-        "science:volcanoes-and-earthquakes"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "A quake beneath the ocean can suddenly displace water and send powerful surges toward shore.",
-      "explanation": "Tsunamis are often triggered by undersea earthquakes that displace the seafloor; they can travel across entire ocean basins.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/science/tsunami#:~:text=A%20tsunami%20is%20a,by%20a%20submarine%20earthquake"
-        ],
-        "checkedAt": "2026-11-20T16:28:00.260Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "6462624aab138b829b81e9d8",
-      "correctAnswer": "Morse code",
-      "incorrectAnswers": [
-        "Binary code",
-        "ASCII code",
-        "Unicode"
-      ],
-      "question": {
-        "text": "What is the name of the communication method represented by a series of dots and dashes?"
-      },
-      "tags": [
-        "category:science",
-        "category:general-knowledge",
-        "science:telecommunications",
-        "topic:alphabets-and-codes"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its signals can be sent as short and long sounds, flashes, or taps.",
-      "explanation": "Morse code was designed for telegraphy, with each letter represented by a distinct pattern of short and long signals.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/technology/Morse-Code#:~:text=Morse%20Code%2C%20either%20of,dots%2C%20dashes%2C%20and%20spaces"
-        ],
-        "checkedAt": "2026-11-19T20:34:33.725Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "622a1c3e7cc59eab6f952331",
-      "correctAnswer": "Weathering",
-      "incorrectAnswers": [
-        "Deposition",
-        "Condensation",
-        "Sublimation"
-      ],
-      "question": {
-        "text": "Which process breaks down rock in place through exposure to wind, rain and temperature changes?"
-      },
-      "tags": [
-        "category:science",
-        "science:earth-science"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Rocks are broken down by the elements.",
-      "explanation": "Weathering breaks rock down where it sits; erosion is the later movement of the fragments.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/science/weathering-geology#:~:text=weathering%2C%20disintegration%20or%20alteration,wind%2C%20water%2C%20and%20climate"
-        ],
-        "checkedAt": "2026-11-19T08:10:54.755Z"
-      }
-    },
-    {
-      "category": "general_knowledge",
-      "id": "622a1c3e7cc59eab6f95224a",
-      "correctAnswer": "Narcissism",
-      "incorrectAnswers": [
-        "Greed",
-        "Ego",
-        "Obsession"
-      ],
-      "question": {
-        "text": "In the field of psychiatry, which term means self-love?"
-      },
-      "tags": [
-        "category:science",
         "category:society-and-culture",
-        "science:psychology",
-        "science:medical-terminology",
-        "science:medicine",
-        "topic:language"
+        "topic:customs-and-traditions",
+        "topic:colours",
+        "event:holidays-and-festivals"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "In Greek myth, a young man became captivated by his own reflection.",
-      "explanation": "Narcissism takes its name from Narcissus, the figure in Greek myth who fell in love with his reflection.",
+      "hint": "Ireland's three-leaf shamrock is closely tied to this holiday.",
+      "explanation": "Green is linked to the shamrock and Ireland’s nickname, the Emerald Isle. Wearing it is a popular St. Patrick’s Day custom.",
       "sources": {
         "urls": [
-          "https://encyclopedia.com/medicine/psychology/psychology-and-psychiatry/narcissism#:~:text=The%20term%20narcissism%2C%20in,Narcissus%2C%20refers%20to%20self%2Dlove"
+          "https://www.history.com/articles/why-we-wear-green-on-st-patricks-day"
         ],
-        "checkedAt": "2026-11-19T08:10:34.493Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "65056e077a97013de78b5250",
-      "correctAnswer": "Jules Verne",
-      "incorrectAnswers": [
-        "Edgar Allan Poe",
-        "Harriet Beecher Stowe",
-        "Herman Melville"
-      ],
-      "question": {
-        "text": "Who wrote \"Around the World in 80 Days\"?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "person:jules-verne",
-        "topic:classic-literature",
-        "topic:french-literature",
-        "topic:literature"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The same French novelist imagined Captain Nemo and the Nautilus.",
-      "explanation": "Jules Verne was a French novelist whose other adventure stories include Twenty Thousand Leagues Under the Sea and Journey to the Center of the Earth.",
-      "sources": {
-        "urls": [
-          "https://britannica.com/topic/Around-the-World-in-Eighty-Days-by-Verne#:~:text=Around%20the%20World%20in,known%20for%20science%20fiction"
-        ],
-        "checkedAt": "2026-11-20T14:36:54.915Z"
+        "checkedAt": "2026-11-19T16:25:47.366Z"
       }
     },
     {
       "category": "geography",
-      "id": "623b5834fd6c701a921183a4",
-      "correctAnswer": "Russia",
+      "id": "623388b60161109f922aaca4",
+      "correctAnswer": "Pisa",
       "incorrectAnswers": [
-        "Bosnia & Herzegovina",
-        "Greece",
-        "Sweden"
+        "Florence",
+        "Naples",
+        "Turin"
       ],
       "question": {
-        "text": "In which country would you find the city of Saint Petersburg?"
+        "text": "Which Italian city is famous for its leaning tower?"
       },
       "tags": [
         "category:geography",
         "place:cities",
-        "place:russia",
+        "place:italy",
         "place:europe",
-        "place:eastern-europe"
+        "place:southern-europe",
+        "place:landmarks"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "The city stands at the eastern end of the Gulf of Finland, beside the Baltic Sea.",
-      "explanation": "Saint Petersburg was founded by Peter the Great and served as Russia's capital before the capital moved back to Moscow.",
+      "hint": "The tower stands in a Tuscan city near the mouth of the Arno River.",
+      "explanation": "Pisa's tower is the freestanding bell tower of its cathedral; it began tilting during construction because its foundation rested on soft, unstable ground.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/place/St-Petersburg-Russia"
+          "https://www.britannica.com/topic/Leaning-Tower-of-Pisa#:~:text=Leaning%20Tower%20of%20Pisa%2C,settling%20of%20its%20foundations"
         ],
-        "checkedAt": "2026-11-19T10:32:58.987Z"
+        "checkedAt": "2026-11-19T08:46:29.901Z"
       }
     },
     {
-      "category": "food_and_drink",
-      "id": "622a1c367cc59eab6f9502c3",
-      "correctAnswer": "Clove",
+      "category": "film_and_tv",
+      "id": "622a1c377cc59eab6f9507b4",
+      "correctAnswer": "Arnold Schwarzenegger",
       "incorrectAnswers": [
-        "Husk",
-        "Kernel",
-        "Stem"
+        "Sylvester Stallone",
+        "Jason Statham",
+        "Chuck Norris"
       ],
       "question": {
-        "text": "What is a segment of garlic called?"
+        "text": "Which action star has featured in both Terminator and Predator?"
       },
       "tags": [
-        "category:food-and-drink",
-        "food:herbs-and-spices",
-        "food:vegetables",
-        "topic:words"
+        "category:film-and-tv",
+        "person:actors",
+        "person:arnold-schwarzenegger",
+        "topic:film",
+        "topic:science-fiction",
+        "work:alien-and-predator",
+        "work:terminator"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "Each piece is wrapped in a thin, papery skin and can be crushed for cooking.",
-      "explanation": "A clove is one of the sections in a garlic bulb, and a planted clove can grow into a new garlic plant.",
+      "hint": "He played a cyborg in one film and led a military rescue team in a jungle in the other.",
+      "explanation": "Arnold Schwarzenegger was a professional bodybuilder before becoming a Hollywood action star, and later served as California's governor.",
       "sources": {
-        "urls": [
-          "https://kids.britannica.com/kids/article/garlic/353166",
-          "https://en.wikipedia.org/w/index.php?title=Garlic&oldid=1383089471#:~:text=The%20bulb%20has%20a,10%20to%2020%20cloves"
-        ],
-        "checkedAt": "2026-11-18T15:45:18.674Z"
+        "urls": [],
+        "checkedAt": "2026-11-18T17:00:30.991Z"
       }
     },
     {
-      "category": "food_and_drink",
-      "id": "622a1c367cc59eab6f950248",
-      "correctAnswer": "Apple",
+      "category": "film_and_tv",
+      "id": "62573f049da29df7b05f7382",
+      "correctAnswer": "The Lord of the Rings: The Fellowship of the Ring",
       "incorrectAnswers": [
-        "Blackberry",
-        "Strawberry",
-        "Banana"
+        "Star Wars",
+        "Double Indemnity",
+        "Logan"
       ],
       "question": {
-        "text": "Which fruit is traditionally covered with toffee at a fairground?"
+        "text": "Name the movie that matches the following plot summary: 'A Hobbit and eight companions set out on a journey to destroy the powerful One Ring.'"
       },
       "tags": [
-        "category:food-and-drink",
-        "food:fruit",
-        "food:sweets-and-chocolate",
-        "food:snacks"
+        "category:film-and-tv",
+        "topic:film",
+        "topic:film-plots",
+        "topic:fantasy",
+        "work:middle-earth"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "This crisp orchard fruit is also a classic filling for pies.",
-      "explanation": "The fairground treat is a toffee apple, often served on a stick with a hard, glossy coating.",
+      "hint": "Peter Jackson's trilogy adaptation of J.R.R. Tolkien's epic begins with this film.",
+      "explanation": "The Lord of the Rings: The Fellowship of the Ring began Peter Jackson’s trilogy and won four Academy Awards, including for its score and visual effects.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Candy_apple&oldid=1381458381#:~:text=Candy%20apples%20(in%20American,inserted%20as%20a%20handle"
+          "https://en.wikipedia.org/w/index.php?title=The_Lord_of_the_Rings%3A_The_Fellowship_of_the_Ring&oldid=1385779646"
         ],
-        "checkedAt": "2026-11-18T15:44:51.120Z"
+        "checkedAt": "2026-11-19T13:12:23.550Z"
       }
     },
     {
       "category": "science",
-      "id": "650570427a97013de78b556a",
-      "correctAnswer": "Africa",
+      "id": "65056fab7a97013de78b5499",
+      "correctAnswer": "Ostrich",
       "incorrectAnswers": [
-        "Australia",
-        "Europe",
-        "South America"
+        "Blackbird",
+        "Penguin",
+        "Flamingo"
       ],
       "question": {
-        "text": "Which continent are zebras native to?"
+        "text": "What bird lays the largest eggs?"
       },
       "tags": [
         "category:science",
-        "category:geography",
+        "animal:birds",
+        "animal:animals",
+        "animal:animal-records",
+        "animal:african-wildlife"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "This flightless African bird is also the world's largest living bird.",
+      "explanation": "An ostrich egg can weigh about 1.4 kilograms, roughly as much as two dozen chicken eggs.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-20T16:27:39.517Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "64e6fce50b79e5bedd55c81d",
+      "correctAnswer": "A light-year",
+      "incorrectAnswers": [
+        "A kilometer",
+        "A parsec",
+        "A meter"
+      ],
+      "question": {
+        "text": "What is the unit used to measure the distance a photon travels in a vacuum in one year?"
+      },
+      "tags": [
+        "category:science",
+        "science:astronomy",
+        "science:units-of-measurement"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Astronomers use this unit to describe the immense distances separating stars and galaxies.",
+      "explanation": "A light-year is a distance, not a measure of time. A parsec is another astronomical distance unit, while kilometers and meters are much smaller units.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/science/light-year#:~:text=Light%2Dyear%2C%20in%20astronomy%2C%20the,(186%2C282%20miles%20per%20second)"
+        ],
+        "checkedAt": "2026-11-20T14:35:42.169Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c347cc59eab6f94f8d9",
+      "correctAnswer": "Bruce Willis",
+      "incorrectAnswers": [
+        "John Travolta",
+        "Sean Penn",
+        "Al Pacino"
+      ],
+      "question": {
+        "text": "Which actor played the role of John McClane in Die Hard?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "person:actors",
+        "work:die-hard",
+        "era:1980s",
+        "era:20th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He starred opposite Cybill Shepherd in the TV detective comedy Moonlighting.",
+      "explanation": "Bruce Willis first became widely known as private detective David Addison on the TV series Moonlighting.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/Bruce-Willis#:~:text=Bruce%20Willis%20plays%20the,thriller%20Die%20Hard%20series"
+        ],
+        "checkedAt": "2026-11-18T08:01:05.713Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "65056fe37a97013de78b54e5",
+      "correctAnswer": "Mammals",
+      "incorrectAnswers": [
+        "Insects",
+        "Reptiles",
+        "Birds"
+      ],
+      "question": {
+        "text": "Which class of animals do bats belong to?"
+      },
+      "tags": [
+        "category:science",
         "animal:animals",
         "animal:mammals",
-        "animal:african-wildlife",
-        "place:africa"
+        "animal:rodents-and-small-mammals"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "Their native habitat includes the Serengeti, known for its vast herds of migrating wildlife.",
-      "explanation": "Africa is home to several zebra species, including plains, mountain, and Grévy's zebras.",
+      "hint": "Their mothers feed their young with milk, and they have fur.",
+      "explanation": "Bats are mammals: females nurse their pups with milk, even though bats can fly.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/animal/zebra#:~:text=Zebras%20are%20mammals%20of,that%20live%20in%20Africa"
+          "https://www.britannica.com/animal/bat-mammal#:~:text=A%20bat%20is%20any,capable%20of%20true%20flight"
         ],
-        "checkedAt": "2026-11-20T16:28:37.383Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "63e4c34c106de6ffa7d4a7ca",
-      "correctAnswer": "Rose",
-      "incorrectAnswers": [
-        "Lily",
-        "Daisy",
-        "Tulip"
-      ],
-      "question": {
-        "text": "What flower has cultural significance for being associated with love?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "topic:symbols-and-signs"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its red variety is a classic romantic gift on Valentine's Day.",
-      "explanation": "The rose is especially associated with romantic love in Western traditions, and its different colors can carry different meanings.",
-      "sources": {
-        "urls": [
-          "https://history.com/articles/roses-symbolism-rome-christianity-china#:~:text=Roses%20of%20various%20colors,dark%20crimson%20for%20mourning"
-        ],
-        "checkedAt": "2026-11-19T16:25:43.894Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "65056e657a97013de78b52d3",
-      "correctAnswer": "Trinity",
-      "incorrectAnswers": [
-        "Atonement",
-        "Eucharist",
-        "Apocrypha"
-      ],
-      "question": {
-        "text": "What is the Christian term for Father, Son and the Holy Spirit?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "topic:christianity",
-        "topic:religion"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Christian creeds describe three distinct persons sharing one divine nature.",
-      "explanation": "The Trinity is a central Christian doctrine; its three persons are understood as one God, not three separate gods.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Trinity-Christianity#:~:text=Trinity%2C%20in%20Christian%20doctrine%2C,persons%20in%20one%20Godhead"
-        ],
-        "checkedAt": "2026-11-20T14:37:25.554Z"
+        "checkedAt": "2026-11-20T16:28:04.545Z"
       }
     },
     {
       "category": "geography",
-      "id": "6237353fcfe13103f55eb512",
-      "correctAnswer": "India",
+      "id": "625e9f74796f721e95543f9e",
+      "correctAnswer": "Green",
       "incorrectAnswers": [
-        "United Kingdom",
-        "Indonesia",
-        "Ireland"
+        "Maroon",
+        "Yellow",
+        "Blue"
       ],
       "question": {
-        "text": "Which region of the world uses '.in' at the end of its web addresses?"
+        "text": "Which of these colors is included on the flag of Nigeria?"
       },
       "tags": [
         "category:geography",
-        "category:general-knowledge",
-        "topic:country-codes",
-        "place:india",
-        "place:asia",
-        "place:south-asia"
+        "topic:flags",
+        "topic:national-symbols",
+        "place:nigeria",
+        "place:africa",
+        "place:western-africa",
+        "place:sub-saharan-africa"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "The Taj Mahal and Bollywood are both associated with this South Asian country.",
-      "explanation": ".in is the country-code top-level domain for India; Indonesia uses .id, Ireland .ie, and the United Kingdom .uk.",
+      "hint": "Nigeria's flag has matching outer vertical bands, with a white stripe between them.",
+      "explanation": "Green is associated with Nigeria’s agricultural wealth, while the white stripe is commonly said to represent peace.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=.in&oldid=1379204059#:~:text=.in%20is%20the%20country,domain%20(ccTLD)%20for%20India"
+          "https://www.britannica.com/topic/flag-of-Nigeria#:~:text=flag%20of%20Nigeria%20vertically%20striped%20green%2Dwhite%2Dgreen%20national%20flag"
         ],
-        "checkedAt": "2026-11-19T08:46:36.566Z"
+        "checkedAt": "2026-11-19T13:13:29.150Z"
       }
     },
     {
-      "category": "science",
-      "id": "65056f727a97013de78b544c",
-      "correctAnswer": "Genetics",
+      "category": "general_knowledge",
+      "id": "64e6fd1d0b79e5bedd55c83f",
+      "correctAnswer": "A dishwasher",
       "incorrectAnswers": [
-        "Paleontology",
-        "Macrobiology",
-        "Zoology"
+        "A vacuum cleaner",
+        "A washing machine",
+        "A microwave"
       ],
       "question": {
-        "text": "What is the study of heredity?"
+        "text": "In the 1880s, Josephine Cochran invented a machine to prevent her servants from chipping plates. What was it?"
       },
       "tags": [
         "category:science",
-        "science:biology",
-        "science:genetics"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It examines how traits pass from parents to offspring.",
-      "explanation": "Genetics studies genes and inheritance; Gregor Mendel's pea-plant experiments helped establish the field.",
-      "sources": {
-        "urls": [
-          "https://www.genome.gov/genetics-glossary/Genetics#:~:text=Genetics%20is%20the%20branch,interactions%20with%20environmental%20factors"
-        ],
-        "checkedAt": "2026-11-20T16:27:18.042Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "622a1c397cc59eab6f950eb1",
-      "correctAnswer": "J. K. Rowling",
-      "incorrectAnswers": [
-        "Christopher Tolkien",
-        "Philip Pullman",
-        "C. S. Lewis"
-      ],
-      "question": {
-        "text": "Which author wrote 'Harry Potter and the Chamber of Secrets'?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:literature",
-        "topic:childrens-books",
-        "topic:fantasy",
-        "topic:modern-fiction",
-        "topic:british-literature",
-        "work:harry-potter",
-        "person:authors"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The author also wrote the rest of the seven-book series about the young wizard.",
-      "explanation": "J. K. Rowling's second book follows Harry's second year at Hogwarts, where a hidden chamber is reopened and students are mysteriously attacked.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Harry_Potter_and_the_Chamber_of_Secrets&oldid=1384885366"
-        ],
-        "checkedAt": "2026-11-18T22:26:51.840Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "64824ee57778562fd76a96b2",
-      "correctAnswer": "Stovepipe",
-      "incorrectAnswers": [
-        "Tricorne",
-        "Fedora",
-        "Sombrero"
-      ],
-      "question": {
-        "text": "What type of hat did Abraham Lincoln famously wear?"
-      },
-      "tags": [
         "category:history",
-        "category:society-and-culture",
-        "person:abraham-lincoln",
-        "topic:american-history",
-        "topic:fashion",
-        "era:19th-century"
+        "category:general-knowledge",
+        "era:19th-century",
+        "person:inventors",
+        "science:inventions",
+        "science:technology"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "Its tall, straight-sided crown made it resemble a chimney.",
-      "explanation": "Lincoln's stovepipe hat had room inside its crown for letters and papers, which he sometimes carried there.",
+      "hint": "It cleaned plates by spraying hot, soapy water over them while they sat in racks.",
+      "explanation": "Josephine Cochran's dishwasher was exhibited at the 1893 World's Columbian Exposition in Chicago.",
       "sources": {
         "urls": [
-          "https://si.edu/collections/snapshot/hat-symbolizes-life-and-legacy#:~:text=This%20stovepipe%20top%20hat,on%20a%20fateful%20day"
+          "https://www.invent.org/inductees/josephine-garis-cochran#:~:text=Josephine%20Garis%20Cochran%20invented,manufacture%20and%20market%20it"
         ],
-        "checkedAt": "2026-11-19T22:20:45.481Z"
+        "checkedAt": "2026-11-20T14:35:48.147Z"
       }
     },
     {
-      "category": "music",
-      "id": "622a1c357cc59eab6f94ff37",
-      "correctAnswer": "Michael Jackson",
+      "category": "film_and_tv",
+      "id": "64e652c30b79e5bedd5494a7",
+      "correctAnswer": "Monty Python's Flying Circus",
       "incorrectAnswers": [
-        "Prince",
-        "Stevie Wonder",
-        "Lionel Richie"
+        "The Simpsons",
+        "Friends",
+        "Breaking Bad"
       ],
       "question": {
-        "text": "'Billie Jean' is a song by which musician?"
+        "text": "The quote 'And now for something completely different' is famously associated with which TV show?"
       },
       "tags": [
-        "category:music",
-        "music:michael-jackson",
-        "music:pop"
+        "category:film-and-tv",
+        "work:monty-python",
+        "topic:television",
+        "topic:british-tv",
+        "topic:comedy",
+        "topic:catchphrases"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "He performed this hit during the Motown 25 special, where his moonwalk became a sensation.",
-      "explanation": "Michael Jackson's album Thriller features the song, whose distinctive bass line became one of his signature sounds.",
+      "hint": "The British sketch comedy troupe behind it also made Life of Brian.",
+      "explanation": "Monty Python's Flying Circus used the phrase as a comic transition between sketches, often signaling an abrupt change of scene or subject.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Billie_Jean&oldid=1385855628#:~:text=%22Billie%20Jean%22%20is%20a,studio%20album%2C%20Thriller%20(1982)"
+          "https://www.bbc.co.uk/comedy/montypython/#:~:text=Flying%20Circus%20did%20have,different%22%20became%20a%20catchphrase"
         ],
-        "checkedAt": "2026-11-18T14:41:45.730Z"
+        "checkedAt": "2026-12-05T10:14:31.671Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "65056df07a97013de78b5230",
+      "correctAnswer": "1",
+      "incorrectAnswers": [
+        "2",
+        "3",
+        "0"
+      ],
+      "question": {
+        "text": "How many eyes does a cyclops have?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "topic:greek-mythology",
+        "topic:mythical-creatures"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The Greek name is often translated as “round-eyed.”",
+      "explanation": "Cyclopes are traditionally depicted with one eye centered in the forehead; their name is often linked to the Greek for “round-eyed.”",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Cyclops-Greek-mythology#:~:text=Cyclops%2C%20in%20Greek%20legend,of%20histories%20and%20deeds"
+        ],
+        "checkedAt": "2026-11-20T14:36:46.828Z"
       }
     },
     {
       "category": "food_and_drink",
-      "id": "624c60ad50d1a5e051325a6c",
-      "correctAnswer": "Italy",
+      "id": "622a1c3b7cc59eab6f9515fb",
+      "correctAnswer": "Margarita",
       "incorrectAnswers": [
-        "Equatorial Guinea",
-        "Spain",
-        "Austria"
+        "Bloody Mary",
+        "Mojito",
+        "Martini"
       ],
       "question": {
-        "text": "Where in the world would you most expect to be served Lasagna?"
+        "text": "What cocktail is made with triple sec, tequila, and lime juice?"
       },
       "tags": [
         "category:food-and-drink",
+        "food:cocktails",
+        "food:alcoholic-drinks",
+        "food:drinks"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It is often served in a glass with a salted rim.",
+      "explanation": "A Margarita is often served in a glass with a salted rim, either frozen or over ice.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/margarita-cocktail#:~:text=In%20December%201953%20Esquire,salt%20on%20the%20rim"
+        ],
+        "checkedAt": "2026-11-19T00:31:33.431Z"
+      }
+    },
+    {
+      "category": "general_knowledge",
+      "id": "6af6ac09034e45b04e31bc14",
+      "correctAnswer": "Tower Bridge",
+      "incorrectAnswers": [
+        "London Bridge",
+        "Westminster Bridge",
+        "Millennium Bridge"
+      ],
+      "question": {
+        "text": "Which London bridge has a roadway that splits and lifts to let tall ships pass through?"
+      },
+      "tags": [
+        "category:general-knowledge",
+        "place:bridges",
+        "place:landmarks",
+        "place:london",
+        "place:england",
+        "place:united-kingdom",
+        "place:europe",
+        "place:british-isles"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its two movable roadway sections are known as bascules, a distinctive type of drawbridge leaf.",
+      "explanation": "Tower Bridge is a bascule bridge; its high-level walkways let pedestrians cross while the roadway is raised.",
+      "sources": {
+        "urls": [
+          "https://www.towerbridge.org.uk/stories/why-does-tower-bridge-open#:~:text=Tower%20Bridge%20opens%20to,tall%20boats%20pass%20through",
+          "https://www.towerbridge.org.uk/stories/how-does-tower-bridge-work#:~:text=Ask%20anyone%20to%20name,to%20let%20boats%20through"
+        ],
+        "checkedAt": "2026-11-25T13:01:59.981Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "625e9ede796f721e95543f72",
+      "correctAnswer": "Red",
+      "incorrectAnswers": [
+        "Gold",
+        "Yellow",
+        "Blue"
+      ],
+      "question": {
+        "text": "Which of these colors would you find on the flag of Japan?"
+      },
+      "tags": [
         "category:geography",
-        "food:italian-cuisine",
-        "food:pasta",
-        "food:world-cuisine",
+        "category:society-and-culture",
+        "place:japan",
+        "place:asia",
+        "place:east-asia",
+        "topic:flags",
+        "topic:national-symbols"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Japan's flag features a large sun disc centered on a white field.",
+      "explanation": "Japan's flag has a red sun disk on a white field; its design is known as the Hinomaru, meaning “circle of the sun.”",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/flag-of-Japan"
+        ],
+        "checkedAt": "2026-11-19T13:13:24.493Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "65056e867a97013de78b5301",
+      "correctAnswer": "Jesus",
+      "incorrectAnswers": [
+        "Muhammad",
+        "Buddha",
+        "Moses"
+      ],
+      "question": {
+        "text": "Who did the Twelve Apostles follow?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "topic:religion",
+        "topic:christianity",
+        "work:the-bible",
+        "person:religious-figures"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The New Testament Gospels describe them as close disciples of Christianity’s central figure.",
+      "explanation": "Jesus’s twelve apostles were among his closest disciples, and he sent them out to preach his teachings.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-20T14:37:35.053Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c397cc59eab6f950d31",
+      "correctAnswer": "The Beatles",
+      "incorrectAnswers": [
+        "The Rolling Stones",
+        "The Kinks",
+        "The Who"
+      ],
+      "question": {
+        "text": "Which English rock band released the song 'A Hard Day's Night'?"
+      },
+      "tags": [
+        "category:music",
+        "music:the-beatles",
+        "music:rock"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The Liverpool quartet also starred in the film that shares the song's title.",
+      "explanation": "The title came from a phrase Ringo Starr used to describe a long, exhausting day; it also became the title of a Beatles film and album.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=A_Hard_Day%27s_Night_%28song%29&oldid=1386452634"
+        ],
+        "checkedAt": "2026-11-18T18:10:16.835Z"
+      }
+    },
+    {
+      "category": "general_knowledge",
+      "id": "65056e457a97013de78b52a6",
+      "correctAnswer": "Scalpel",
+      "incorrectAnswers": [
+        "Ladder",
+        "Fire hose",
+        "Fire extinguisher"
+      ],
+      "question": {
+        "text": "Which is NOT used by a firefighter?"
+      },
+      "tags": [
+        "category:general-knowledge",
+        "topic:occupations"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its small blade is designed for the precise cuts made during surgery.",
+      "explanation": "A scalpel is a small, precise instrument surgeons use to make incisions.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-20T14:37:15.258Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "6505702d7a97013de78b554c",
+      "correctAnswer": "4",
+      "incorrectAnswers": [
+        "5",
+        "6",
+        "7"
+      ],
+      "question": {
+        "text": "How many prime numbers are there between 1 and 10 inclusive?"
+      },
+      "tags": [
+        "category:science",
+        "science:mathematics",
+        "science:numbers"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "One is not prime, and 2 is the only even prime.",
+      "explanation": "There are four: 2, 3, 5, and 7. One is not prime, and 2 is the only even prime.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-20T16:28:28.101Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "62602d2f4b176d54800e3c85",
+      "correctAnswer": "Italy",
+      "incorrectAnswers": [
+        "Lithuania",
+        "Sweden",
+        "Serbia"
+      ],
+      "question": {
+        "text": "Milan is a city in which country?"
+      },
+      "tags": [
+        "category:geography",
+        "place:cities",
         "place:italy",
         "place:europe",
         "place:southern-europe"
@@ -783,166 +722,248 @@
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "Bologna is famous for a regional version of this layered pasta dish.",
-      "explanation": "Italy is the traditional home of lasagna, with regional versions such as Bolognese lasagna made with ragù and béchamel.",
+      "hint": "Its capital is Rome.",
+      "explanation": "Milan is in northern Italy and is a major center for fashion and finance.",
       "sources": {
         "urls": [
-          "https://britannica.com/topic/lasagna#:~:text=lasagna%2C%20pasta%20dish%20of,tomato%20or%20white%20sauce"
+          "https://www.britannica.com/place/Milan-Italy#:~:text=Milan%2C%20city%2C%20capital%20of,Lombardy%20(Lombardia)%2C%20northern%20Italy"
         ],
-        "checkedAt": "2026-11-19T11:51:01.196Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "646339bc01d576cfac3aa3ae",
-      "correctAnswer": "The Spice Islands",
-      "incorrectAnswers": [
-        "The Coral Islands",
-        "The Hidden Islands",
-        "The Sunken Islands"
-      ],
-      "question": {
-        "text": "What was the former name of the Moluccas, islands known for cloves, mace, and nutmeg?"
-      },
-      "tags": [
-        "category:geography",
-        "place:indonesia",
-        "place:asia",
-        "place:southeast-asia",
-        "place:islands",
-        "topic:former-place-names"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "European traders prized the islands for aromatic crops that shaped their historic nickname.",
-      "explanation": "The Spice Islands became a focus of European competition, as merchants sought control of the lucrative trade in their aromatic crops.",
-      "sources": {
-        "urls": [
-          "https://kids.britannica.com/students/article/Moluccas/330348"
-        ],
-        "checkedAt": "2026-11-19T20:35:34.467Z"
+        "checkedAt": "2026-11-19T13:14:04.458Z"
       }
     },
     {
       "category": "arts_and_literature",
-      "id": "69a561b52858226c00dd2f81",
-      "correctAnswer": "Her grandmother",
+      "id": "65056f887a97013de78b546a",
+      "correctAnswer": "Macbeth",
       "incorrectAnswers": [
-        "Her teacher",
-        "Her friend",
-        "Her neighbor"
+        "Tristram Shandy",
+        "Twilight",
+        "Ivanhoe"
       ],
       "question": {
-        "text": "In 'Little Red Riding Hood', who does Red Riding Hood visit?"
+        "text": "Which of these is a play by Shakespeare?"
       },
       "tags": [
         "category:arts-and-literature",
-        "topic:fairy-tales",
         "topic:literature",
-        "topic:childrens-books"
+        "topic:british-literature",
+        "person:william-shakespeare",
+        "work:macbeth"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "The person she visits is sick and lives in a cottage in the woods.",
-      "explanation": "Her grandmother is ill in bed, and the wolf reaches the cottage before Red Riding Hood does.",
+      "hint": "Its title character is a Scottish nobleman whose ambition is stirred by a prophecy from three witches.",
+      "explanation": "Macbeth is one of Shakespeare’s tragedies, inspired in part by the story of a medieval Scottish king.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/Little-Red-Riding-Hood#:~:text=%22Little%20Red%20Riding%20Hood%22,her%20sick%20grandmother's%20house"
+          "https://britannica.com/print/article/353785#:~:text=Macbeth%2C%20tragedy%20in%20five,a%20transcript%20of%20one"
         ],
-        "checkedAt": "2026-11-24T00:00:04.562Z"
+        "checkedAt": "2026-11-20T16:27:25.894Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "62573fa09da29df7b05f73a7",
+      "correctAnswer": "The Lion King",
+      "incorrectAnswers": [
+        "The Wizard of Oz",
+        "Joker",
+        "Rear Window"
+      ],
+      "question": {
+        "text": "Name the movie that matches the following plot summary: 'Simba and his father are targeted by his uncle, who wants to ascend the throne himself.'"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "topic:film-plots",
+        "topic:animated-films",
+        "org:disney",
+        "work:the-lion-king",
+        "era:1990s",
+        "era:20th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its soundtrack includes “Circle of Life” and “Hakuna Matata.”",
+      "explanation": "The Lion King is a Disney animated musical featuring songs by Elton John and lyricist Tim Rice.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=The_Lion_King&oldid=1385977042#:~:text=Mufasa's%20younger%20brother%2C%20Scar%2C,he%20may%20become%20king"
+        ],
+        "checkedAt": "2026-11-19T13:12:37.208Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "65056eae7a97013de78b533a",
+      "correctAnswer": "Vincent van Gogh",
+      "incorrectAnswers": [
+        "Pierre-Auguste Renoir",
+        "Georges Seurat",
+        "Edvard Munch"
+      ],
+      "question": {
+        "text": "Who painted \"Self-Portrait with Bandaged Ear\"?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "person:artists",
+        "person:vincent-van-gogh",
+        "topic:art",
+        "topic:painting",
+        "topic:impressionism"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The same Dutch artist painted The Starry Night and the Sunflowers series.",
+      "explanation": "Vincent van Gogh painted this after his ear injury in Arles; the bandage reflects the episode that made the portrait famous.",
+      "sources": {
+        "urls": [
+          "https://courtauld.ac.uk/highlights/self-portrait-with-bandaged-ear/#:~:text=This%20famous%20painting%2C%20Self%2DPortrait,power%20and%20personal%20struggles"
+        ],
+        "checkedAt": "2026-11-20T14:37:49.464Z"
       }
     },
     {
       "category": "science",
-      "id": "622a1c3a7cc59eab6f95106e",
-      "correctAnswer": "Dermatologist",
+      "id": "650570267a97013de78b5543",
+      "correctAnswer": "Venus flytrap",
       "incorrectAnswers": [
-        "Cardiologist",
-        "Neurologist",
-        "Podiatrist"
+        "Alder",
+        "Nightshade",
+        "Cabbage"
       ],
       "question": {
-        "text": "What is a skin specialist called?"
+        "text": "Which of these plants is carnivorous?"
       },
       "tags": [
         "category:science",
-        "science:medicine",
-        "science:medical-terminology",
-        "topic:occupations"
+        "science:botany",
+        "science:biology"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "This physician treats rashes, acne, and other conditions affecting the body's outer covering.",
-      "explanation": "Dermatologists also examine changing moles and treat acne, eczema, and other conditions affecting hair and nails.",
+      "hint": "Its hinged leaves snap shut when tiny trigger hairs are touched.",
+      "explanation": "The Venus flytrap digests captured insects to supplement nutrients from the poor soil where it grows.",
       "sources": {
         "urls": [
-          "https://www.merriam-webster.com/dictionary/dermatologist#:~:text=a%20physician%20who%20specializes,diseases%20of%20the%20skin"
+          "https://www.britannica.com/plant/Venus-flytrap#:~:text=Venus%20flytrap%2C%20(Dionaea%20muscipula)%2C,and%20other%20small%20animals"
         ],
-        "checkedAt": "2026-11-18T22:28:41.952Z"
+        "checkedAt": "2026-11-20T16:28:24.893Z"
       }
     },
     {
-      "category": "society_and_culture",
-      "id": "6262af9a4b176d54800e3dd3",
-      "correctAnswer": "Do It Yourself",
+      "category": "geography",
+      "id": "65056dfc7a97013de78b5241",
+      "correctAnswer": "Tokyo",
       "incorrectAnswers": [
-        "Done It Yet",
-        "Do I? Yes.",
-        "Down In Yellow"
+        "Osaka",
+        "Kyoto",
+        "Yokohama"
       ],
       "question": {
-        "text": "What do the letters 'DIY' mean?"
+        "text": "What is the largest city in Japan?"
       },
       "tags": [
-        "category:society-and-culture",
-        "topic:abbreviations-and-acronyms"
+        "category:geography",
+        "place:tokyo",
+        "place:japan",
+        "place:asia",
+        "place:east-asia"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "The term is commonly used for home repairs and craft projects handled without professional help.",
-      "explanation": "DIY stands for Do It Yourself and is commonly used for projects such as home repairs, crafts, and furniture building.",
+      "hint": "Japan's national government and imperial palace are based there.",
+      "explanation": "Tokyo grew from Edo, which became Japan's political center in the early 17th century.",
       "sources": {
         "urls": [
-          "https://www.computerhope.com/jargon/d/diy.htm#:~:text=Shorthand%20for%20Do%20It,and%20other%20text%20communications"
+          "https://en.wikipedia.org/w/index.php?title=Japan&oldid=1386695311#:~:text=Tokyo%20is%20the%20country's%20capital%20and%20largest%20city"
         ],
-        "checkedAt": "2026-11-19T14:24:26.812Z"
+        "checkedAt": "2026-11-20T14:36:52.106Z"
       }
     },
     {
-      "category": "general_knowledge",
-      "id": "646140374d46e537ca8cd981",
-      "correctAnswer": "Diapers",
+      "category": "sport_and_leisure",
+      "id": "622a1c367cc59eab6f950075",
+      "correctAnswer": "Greece",
       "incorrectAnswers": [
-        "Formula Milk",
-        "Medicine",
-        "Food"
+        "Australia",
+        "China",
+        "Italy"
       ],
       "question": {
-        "text": "What type of baby product is Huggies?"
+        "text": "Which country hosted the 2004 Summer Olympics?"
       },
       "tags": [
-        "category:general-knowledge",
-        "org:brands"
+        "category:sport-and-leisure",
+        "category:geography",
+        "category:history",
+        "sport:olympic-games",
+        "sport:sports",
+        "place:greece",
+        "place:europe",
+        "place:southern-europe",
+        "era:2000s",
+        "era:21st-century"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "The brand is best known for an absorbent product that keeps infants dry and is changed frequently.",
-      "explanation": "Huggies is a diaper brand owned by Kimberly-Clark, which also makes Kleenex products.",
+      "hint": "The Games returned to the city where the ancient Olympics began.",
+      "explanation": "Greece hosted the Games in Athens, which also held the first modern Summer Olympics in 1896.",
       "sources": {
         "urls": [
-          "https://www.huggies.com/en-us/diapers/little-snugglers#:~:text=Huggies%C2%AE%20Little%20Snugglers%C2%AE%20diapers,to%20help%20contain%20mess"
+          "https://en.wikipedia.org/w/index.php?title=2004_Summer_Olympics&oldid=1383248951#:~:text=officially%20branded%20as%20Athens,2004%20in%20Athens%2C%20Greece"
         ],
-        "checkedAt": "2026-11-19T18:25:32.928Z"
+        "checkedAt": "2026-11-18T14:42:49.854Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "65056e897a97013de78b5305",
+      "correctAnswer": "Ships",
+      "incorrectAnswers": [
+        "Planes",
+        "Balloons",
+        "Trucks"
+      ],
+      "question": {
+        "text": "What did the Spanish Armada consist of?"
+      },
+      "tags": [
+        "category:history",
+        "event:spanish-armada",
+        "era:16th-century",
+        "topic:military",
+        "topic:ships-and-boats",
+        "place:spain",
+        "place:europe",
+        "place:iberia",
+        "place:southern-europe"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It was assembled to carry Spanish troops across the English Channel during an attempted invasion of England.",
+      "explanation": "The Spanish Armada consisted of ships assembled by Philip II for the 1588 campaign against England.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Armada-Spanish-naval-fleet#:~:text=The%20Spanish%20fleet%20consisted,many%20as%2019%2C000%20soldiers"
+        ],
+        "checkedAt": "2026-11-20T14:37:36.107Z"
       }
     }
   ]
