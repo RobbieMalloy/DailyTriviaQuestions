@@ -1,55 +1,472 @@
 {
-  "gameDate": "2026-12-28",
+  "gameDate": "2026-12-29",
   "difficulty": "easy",
   "results": [
     {
-      "category": "geography",
-      "id": "65056ec47a97013de78b5358",
-      "correctAnswer": "Mexico",
+      "category": "music",
+      "id": "636a528a990390307063f3a4",
+      "correctAnswer": "Bob Marley and The Wailers",
       "incorrectAnswers": [
-        "Peru",
-        "Uruguay",
-        "Bolivia"
+        "Lenny Kravitz",
+        "Andy Williams",
+        "The Guess Who"
       ],
       "question": {
-        "text": "In which country can we find the town of Tequila?"
+        "text": "The song 'I Shot the Sheriff' had a well-known cover by Eric Clapton, but who recorded the original?"
       },
       "tags": [
-        "category:geography",
-        "place:mexico",
-        "place:cities",
-        "place:north-america",
-        "place:americas",
-        "place:latin-america"
+        "category:music",
+        "music:bob-marley",
+        "music:cover-versions",
+        "music:reggae"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "The town is in the country where the agave spirit named after it originated.",
-      "explanation": "Mexico’s town of Tequila is the namesake of tequila, an agave-based spirit traditionally produced in the surrounding area.",
+      "hint": "The original came from the Jamaican reggae group behind “No Woman, No Cry.”",
+      "explanation": "Bob Marley and The Wailers released the song on their 1973 album Burnin'. Eric Clapton's cover later became a major hit.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/place/Tequila-Mexico#:~:text=named%20for%20the%20town,where%20it%20is%20produced"
+          "https://americansongwriter.com/on-this-day-in-1974-eric-clapton-reluctantly-recorded-the-only-us-no-1-of-his-career-inadvertently-infuriating-bob-marley#:~:text=On%20this%20day%20(May,his%20band%20the%20Wailers"
         ],
-        "checkedAt": "2026-11-20T16:26:07.966Z"
+        "checkedAt": "2026-11-19T14:26:09.684Z"
       }
     },
     {
-      "category": "arts_and_literature",
-      "id": "6502100c2b411b896c984b24",
-      "correctAnswer": "Revelation",
+      "category": "geography",
+      "id": "623742c8cb85f7ce9e949df0",
+      "correctAnswer": "Kyiv",
       "incorrectAnswers": [
-        "Acts",
-        "Hebrews",
-        "Psalms"
+        "Sofia",
+        "Belgrade",
+        "Kharkiv"
       ],
       "question": {
-        "text": "What is the title of the final book of the New Testament?"
+        "text": "What is the capital city of Ukraine?"
       },
       "tags": [
-        "category:arts-and-literature",
+        "category:geography",
+        "place:capital-cities",
+        "place:ukraine",
+        "place:europe",
+        "place:eastern-europe"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Ukraine’s largest city lies along the Dnipro River.",
+      "explanation": "Kyiv is home to Saint Sophia Cathedral, a landmark known for its mosaics and frescoes.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Kyiv#:~:text=Kyiv%2C%20chief%20city%20and%20capital%20of%20Ukraine",
+          "https://www.britannica.com/place/Ukraine#:~:text=The%20capital%20is%20Kyiv%2C,River%20in%20north%2Dcentral%20Ukraine"
+        ],
+        "checkedAt": "2026-11-19T09:17:19.745Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "6472060f222d3df382f0c861",
+      "correctAnswer": "Hors d'oeuvres",
+      "incorrectAnswers": [
+        "À la carte",
+        "Croquettes",
+        "Tapas"
+      ],
+      "question": {
+        "text": "What is the French term for appetizers that are served before the meal?"
+      },
+      "tags": [
+        "category:food-and-drink",
         "category:society-and-culture",
+        "food:snacks",
+        "topic:french-language",
+        "topic:language"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "These small bites are often passed around at cocktail receptions before guests sit down for dinner.",
+      "explanation": "Hors d'oeuvres are often served with drinks at receptions, before guests sit down for the meal.",
+      "sources": {
+        "urls": [
+          "https://www.collinsdictionary.com/dictionary/english/hors-doeuvre#:~:text=Hors%20d'oeuvres%20are%20small,part%20of%20a%20meal"
+        ],
+        "checkedAt": "2026-11-19T20:35:54.633Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "6505702d7a97013de78b554d",
+      "correctAnswer": "24 karat",
+      "incorrectAnswers": [
+        "22 karat",
+        "30 karat",
+        "12 karat"
+      ],
+      "question": {
+        "text": "How many karats are in pure gold?"
+      },
+      "tags": [
+        "category:science",
+        "science:chemical-elements",
+        "science:materials",
+        "science:units-of-measurement"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Pure gold receives the maximum rating on the gold-purity scale.",
+      "explanation": "24-karat gold is considered pure; lower ratings indicate that other metals make up part of the alloy.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/science/karat#:~:text=Thus%2C%20an%20object%20that,gold%20is%2024%2Dkarat%20gold"
+        ],
+        "checkedAt": "2026-11-20T16:28:28.457Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "6ab4be7d5e1f40ab5b557bf3",
+      "correctAnswer": "Iron",
+      "incorrectAnswers": [
+        "Steel",
+        "Copper",
+        "Aluminum"
+      ],
+      "question": {
+        "text": "What metal is the Eiffel Tower made of?"
+      },
+      "tags": [
+        "category:history",
+        "category:arts-and-literature",
+        "category:science",
+        "place:landmarks",
+        "place:paris",
+        "place:france",
+        "place:europe",
+        "place:western-europe",
+        "topic:architecture",
+        "science:materials",
+        "science:engineering"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "A traditional metal used for horseshoes and old railings forms its lattice.",
+      "explanation": "The Eiffel Tower is made of puddled iron, a type of wrought iron, and its components are joined with rivets.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Eiffel-Tower-Paris-France#:~:text=The%20Eiffel%20Tower%20is,of%20open%2Dlattice%20wrought%20iron"
+        ],
+        "checkedAt": "2026-11-24T21:46:18.167Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c347cc59eab6f94f947",
+      "correctAnswer": "Pirates of the Caribbean",
+      "incorrectAnswers": [
+        "The Godfather",
+        "The Silence of the Lambs",
+        "The Birds"
+      ],
+      "question": {
+        "text": "Which film contains the character 'Captain Jack Sparrow'?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "category:society-and-culture",
+        "topic:film",
+        "topic:fictional-characters",
+        "org:disney",
+        "work:pirates-of-the-caribbean"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The character is a swashbuckling pirate captain in a Disney film series.",
+      "explanation": "Johnny Depp played Captain Jack Sparrow in Pirates of the Caribbean: The Curse of the Black Pearl and its sequels.",
+      "sources": {
+        "urls": [
+          "https://britannica.com/biography/Johnny-Depp"
+        ],
+        "checkedAt": "2026-11-18T08:40:01.158Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "622a1c3b7cc59eab6f95177f",
+      "correctAnswer": "The Mongols",
+      "incorrectAnswers": [
+        "The Huns",
+        "The Parthians",
+        "The Greeks"
+      ],
+      "question": {
+        "text": "Which people were led by Genghis Khan?"
+      },
+      "tags": [
+        "category:history",
+        "category:society-and-culture",
+        "era:middle-ages",
+        "era:13th-century",
+        "place:mongol-empire",
+        "person:monarchs",
+        "topic:military"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "His followers were nomadic horsemen from the Central Asian steppe.",
+      "explanation": "Genghis Khan united rival tribes of the Mongolian steppe and led them in building an empire that became the largest contiguous land empire in history.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/Genghis-Khan#:~:text=As%20the%20founder%20of,reputation%20of%20his%20people"
+        ],
+        "checkedAt": "2026-11-19T00:31:59.693Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "622a1c3e7cc59eab6f952312",
+      "correctAnswer": "Stethoscope",
+      "incorrectAnswers": [
+        "MRI Scanner",
+        "Forceps",
+        "Insulin Pen"
+      ],
+      "question": {
+        "text": "What instrument do doctors often have around their necks?"
+      },
+      "tags": [
+        "category:science",
+        "science:scientific-instruments",
+        "science:medicine"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its chest piece lets doctors listen to heartbeats and breathing.",
+      "explanation": "A stethoscope carries sounds from the body to the listener's ears; its name comes from Greek roots meaning chest and examine.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T08:10:52.044Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "622a1c3b7cc59eab6f95164a",
+      "correctAnswer": "Lettuce",
+      "incorrectAnswers": [
+        "Egg",
+        "Tomato",
+        "Bread"
+      ],
+      "question": {
+        "text": "Iceberg, Boston, and Bibb are types of what?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "food:vegetables"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "One is the crisp, pale-green layer often tucked into burgers and served in salads.",
+      "explanation": "Lettuce varieties include different types: iceberg is crisphead, while Boston and Bibb are butterhead varieties.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T00:31:42.191Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "62433548cfaae40c12961498",
+      "correctAnswer": "A Ram",
+      "incorrectAnswers": [
+        "A Jack",
+        "A Drake",
+        "A Rooster"
+      ],
+      "question": {
+        "text": "What would you call a male sheep?"
+      },
+      "tags": [
+        "category:science",
+        "category:society-and-culture",
+        "animal:animals",
+        "animal:farm-animals",
+        "animal:mammals",
+        "topic:animal-terminology"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Like a bull among cattle, this animal may have large curled horns.",
+      "explanation": "A male sheep is called a ram; the female is a ewe, and a young sheep is a lamb.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/animal/ram-male-sheep#:~:text=Male%20sheep%20are%20called,young%20sheep%20are%20lambs"
+        ],
+        "checkedAt": "2026-11-19T11:50:22.750Z"
+      }
+    },
+    {
+      "category": "general_knowledge",
+      "id": "646089ddde964ebc39016c83",
+      "correctAnswer": "Mole",
+      "incorrectAnswers": [
+        "Ferret",
+        "Rat",
+        "Squirrel"
+      ],
+      "question": {
+        "text": "Which term describes a spy who operates within the intelligence service of another country?"
+      },
+      "tags": [
+        "category:general-knowledge",
+        "category:society-and-culture",
+        "topic:espionage",
+        "topic:words"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The term uses an animal metaphor associated with tunneling underground.",
+      "explanation": "A mole is named for the burrowing animal, evoking an agent hidden inside an organization.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T18:25:23.698Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "65056e837a97013de78b52fd",
+      "correctAnswer": "Anglo-Saxons",
+      "incorrectAnswers": [
+        "Egyptians",
+        "Mongols",
+        "Berbers"
+      ],
+      "question": {
+        "text": "Which of these peoples lived in England during the early Middle Ages?"
+      },
+      "tags": [
+        "category:history",
+        "place:england",
+        "place:united-kingdom",
+        "place:europe",
+        "place:british-isles",
+        "era:anglo-saxon-england",
+        "era:middle-ages",
+        "topic:british-history"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "They crossed the North Sea from areas that are now Germany and Denmark and formed early English kingdoms.",
+      "explanation": "Anglo-Saxon kingdoms included Wessex, Mercia, and Northumbria before England was unified.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=History_of_Anglo-Saxon_England&oldid=1386768544#:~:text=Anglo%2DSaxon%20England%20or%20early,Norman%20Conquest%20in%201066"
+        ],
+        "checkedAt": "2026-11-20T14:37:33.652Z"
+      }
+    },
+    {
+      "category": "general_knowledge",
+      "id": "64746317bda4b199c327d0ca",
+      "correctAnswer": "Parcel",
+      "incorrectAnswers": [
+        "Postal",
+        "Pound",
+        "Pouch"
+      ],
+      "question": {
+        "text": "What is the \"P\" in UPS, the world's largest package delivery company?"
+      },
+      "tags": [
+        "category:general-knowledge",
+        "category:society-and-culture",
+        "topic:abbreviations-and-acronyms",
+        "topic:business",
+        "org:companies"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The initials expand to “United ___ Service.”",
+      "explanation": "Parcel is the P in United Parcel Service. UPS began in Seattle in 1907 as the American Messenger Company.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/money/United-Parcel-Service#:~:text=United%20Parcel%20Service%2C%20Inc.,delivery%20company%20operating%20worldwide"
+        ],
+        "checkedAt": "2026-11-19T20:36:14.547Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "63b0586e4799123c67712f28",
+      "correctAnswer": "Spanish",
+      "incorrectAnswers": [
+        "English",
+        "French",
+        "Portuguese"
+      ],
+      "question": {
+        "text": "What language is most widely spoken in Mexico?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "category:geography",
+        "place:mexico",
+        "place:north-america",
+        "place:americas",
+        "place:latin-america",
+        "topic:languages-of-the-world"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Mexico was colonized by a European country whose name shares its root with the dominant language.",
+      "explanation": "Mexico has the world's largest population of speakers of Spanish, ahead of Spain and Colombia.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Mexico/Ethnic-groups#:~:text=Spanish%2C%20which%20is%20the,majority%20of%20the%20population"
+        ],
+        "checkedAt": "2026-11-19T16:24:39.570Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "6476390cf05ea6d6f587a17f",
+      "correctAnswer": "Eve",
+      "incorrectAnswers": [
+        "Rachel",
+        "Miriam",
+        "Sarah"
+      ],
+      "question": {
+        "text": "In the Bible, who was Adam's wife?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "category:arts-and-literature",
         "topic:christianity",
         "topic:religion",
         "work:the-bible"
@@ -58,152 +475,188 @@
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "Its dramatic visions include the four horsemen and a final vision of a renewed world.",
-      "explanation": "Revelation is traditionally attributed to John of Patmos and uses symbolic visions to depict a cosmic struggle and ultimate renewal.",
+      "hint": "Genesis says she was formed from Adam's rib.",
+      "explanation": "Genesis says Adam named Eve because she would become the mother of all living.",
       "sources": {
         "urls": [
-          "https://britannica.com/EBchecked/topic/500324/Revelation-to-John#:~:text=Revelation%20to%20John%2C%20last,of%20the%20New%20Testament"
+          "https://www.biblicaltraining.org/library/eve#:~:text=Eve%20is%20the%20first,of%20the%20human%20race"
         ],
-        "checkedAt": "2026-11-20T14:36:45.778Z"
+        "checkedAt": "2026-11-19T20:36:42.217Z"
       }
     },
     {
-      "category": "general_knowledge",
-      "id": "64e652480b79e5bedd549444",
-      "correctAnswer": "A kennel",
+      "category": "food_and_drink",
+      "id": "64fb150b717513cb79190392",
+      "correctAnswer": "Gravy",
       "incorrectAnswers": [
-        "A cattery",
-        "A stable",
-        "A coop"
+        "Salt",
+        "Bread",
+        "Cheese"
       ],
       "question": {
-        "text": "From the Latin for \"dog\" comes this word that refers to a shelter for one dog or many?"
+        "text": "On a dinner table, what item might be served in a 'boat'?"
       },
       "tags": [
-        "category:general-knowledge",
-        "category:society-and-culture",
-        "animal:dogs",
-        "animal:mammals",
-        "animal:animals",
-        "topic:etymology",
-        "topic:language",
-        "topic:words"
+        "category:food-and-drink",
+        "food:sauces-and-condiments"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "Businesses that board dogs commonly use this word for their premises.",
-      "explanation": "A kennel is a place for housing dogs; the word ultimately derives from Latin canis, meaning dog.",
+      "hint": "It is commonly poured over mashed potatoes and roast meat.",
+      "explanation": "Gravy is often served in a gravy boat, a small serving dish with a spout for pouring.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-12-18T10:12:15.887Z"
+        "urls": [
+          "https://www.oxfordlearnersdictionaries.com/definition/english/gravy-boat#:~:text=a%20long%20low%20jug,gravy%20at%20a%20meal"
+        ],
+        "checkedAt": "2026-11-20T14:36:38.397Z"
       }
     },
     {
-      "category": "geography",
-      "id": "64e6fd970b79e5bedd55c8b5",
-      "correctAnswer": "Puget Sound",
+      "category": "society_and_culture",
+      "id": "626288b34b176d54800e3daf",
+      "correctAnswer": "Guinness",
       "incorrectAnswers": [
-        "Lake Michigan",
-        "Gulf of Mexico",
-        "Atlantic Ocean"
+        "Stella Artois",
+        "Budweiser",
+        "Fosters"
       ],
       "question": {
-        "text": "Whidbey Island, just north of Seattle, provides the northern boundary of what body of water?"
+        "text": "Which beer brand is associated with the marketing slogan 'Good things come to those who wait'?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "category:general-knowledge",
+        "category:food-and-drink",
+        "topic:advertising-and-slogans",
+        "topic:business",
+        "org:brands",
+        "org:companies",
+        "food:beer",
+        "food:alcoholic-drinks",
+        "food:drinks"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "This Irish stout is famous for its dark color and creamy head.",
+      "explanation": "Guinness promoted the slogan in ads for its stout, including a well-known commercial featuring surfers waiting for waves.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Good_things_come_to_those_who_wait_%28Guinness%29&oldid=1239498949#:~:text=%22Good%20things%20come%20to,in%20the%20United%20Kingdom"
+        ],
+        "checkedAt": "2026-11-19T14:24:18.385Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "6462628bab138b829b81ea25",
+      "correctAnswer": "Transylvania",
+      "incorrectAnswers": [
+        "Moldova",
+        "Dobruja",
+        "Banat"
+      ],
+      "question": {
+        "text": "What is the name of the Romanian region that is known for vampire legends?"
       },
       "tags": [
         "category:geography",
-        "place:oceans-and-seas"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Seattle and Tacoma are major cities along this Pacific Northwest inlet.",
-      "explanation": "Puget Sound is an arm of the Pacific Ocean connected to the Strait of Juan de Fuca.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-20T14:36:11.680Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "625698719da29df7b05f7287",
-      "correctAnswer": "Loki",
-      "incorrectAnswers": [
-        "Iron Man",
-        "Black Panther",
-        "Spiderman"
-      ],
-      "question": {
-        "text": "In the Marvel Cinematic Universe, which character is played by Tom Hiddleston?"
-      },
-      "tags": [
-        "category:film-and-tv",
         "category:society-and-culture",
-        "person:actors",
-        "topic:film",
-        "topic:fictional-characters",
-        "topic:superheroes",
-        "work:marvel",
-        "work:marvel-cinematic-universe"
+        "place:romania",
+        "place:europe",
+        "place:eastern-europe",
+        "place:central-europe",
+        "topic:folklore-and-legends",
+        "topic:mythical-creatures"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "He is the adopted brother of the MCU's hammer-wielding God of Thunder.",
-      "explanation": "Loki shifts between villain and uneasy ally in the MCU, often using magic and deception to pursue his goals.",
+      "hint": "The fictional Count Dracula is famously associated with this region.",
+      "explanation": "Transylvania lies in central Romania, and Bram Stoker’s Dracula helped make its vampire legends famous worldwide.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=The_Avengers_%282012_film%29&oldid=1383883624#:~:text=Tom%20Hiddleston%20as%20Loki"
+          "https://www.britannica.com/place/Transylvania"
         ],
-        "checkedAt": "2026-11-19T11:52:10.423Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c397cc59eab6f950cf3",
-      "correctAnswer": "The Beatles",
-      "incorrectAnswers": [
-        "The Rolling Stones",
-        "The Kinks",
-        "The Who"
-      ],
-      "question": {
-        "text": "Which English rock band released the album 'Magical Mystery Tour'?"
-      },
-      "tags": [
-        "category:music",
-        "music:the-beatles",
-        "music:rock",
-        "music:albums"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "John Lennon, Paul McCartney, George Harrison, and Ringo Starr were in the band.",
-      "explanation": "The Beatles released the album alongside their 1967 television film of the same name.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=The_Beatles&oldid=1385714445#:~:text=When%20the%20Beatles'%20studio,of%20Magical%20Mystery%20Tour"
-        ],
-        "checkedAt": "2026-11-18T18:10:11.332Z"
+        "checkedAt": "2026-11-19T20:34:45.771Z"
       }
     },
     {
       "category": "science",
-      "id": "65056e857a97013de78b5300",
-      "correctAnswer": "~24 hours",
+      "id": "65056fae7a97013de78b549c",
+      "correctAnswer": "Light",
       "incorrectAnswers": [
-        "~28 days",
-        "~365 days",
-        "~1 hour"
+        "Low",
+        "Long",
+        "Large"
       ],
       "question": {
-        "text": "How long does it take for Earth to rotate around its axis?"
+        "text": "For what does the \"L\" in LASER stand?"
+      },
+      "tags": [
+        "category:science",
+        "category:general-knowledge",
+        "science:light-and-sound",
+        "science:technology",
+        "topic:abbreviations-and-acronyms"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Lasers amplify a form of electromagnetic radiation.",
+      "explanation": "LASER stands for “light amplification by stimulated emission of radiation.”",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/technology/laser#:~:text=The%20term%20laser%20is,stimulated%20emission%20of%20radiation%E2%80%9D"
+        ],
+        "checkedAt": "2026-11-20T16:27:40.588Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "63a0399ac7d86251f9b65c8d",
+      "correctAnswer": "Little Red Riding Hood",
+      "incorrectAnswers": [
+        "Cinderella",
+        "Rapunzel",
+        "Sleeping Beauty"
+      ],
+      "question": {
+        "text": "Which fairy tale is about a girl who goes to the woods to visit her grandmother?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "topic:fairy-tales"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "She wears a colourful garment.",
+      "explanation": "Little Red Riding Hood is the fairy tale about a girl and the wolf she meets on the way to her grandmother's house.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Little-Red-Riding-Hood#:~:text=Little%20Red%20Riding%20Hood%2C,visit%20her%20ailing%20grandmother"
+        ],
+        "checkedAt": "2026-11-19T16:24:07.881Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "622a1c3e7cc59eab6f9522ad",
+      "correctAnswer": "1 Year",
+      "incorrectAnswers": [
+        "1 Day",
+        "28 Days",
+        "1 Month"
+      ],
+      "question": {
+        "text": "How long does it take for the Earth to orbit the Sun?"
       },
       "tags": [
         "category:science",
@@ -214,755 +667,301 @@
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "That rotation sets the interval between successive noons in a typical location.",
-      "explanation": "A full turn relative to the Sun takes about 24 hours; relative to distant stars, Earth rotates in about 23 hours and 56 minutes.",
+      "hint": "The cycle of spring, summer, fall, and winter tracks this trip.",
+      "explanation": "Earth's orbit takes about 365.25 days, so leap days help keep the calendar aligned with the seasons.",
       "sources": {
         "urls": [
-          "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-earth/#:~:text=Earth%20makes%20a%20full,hours%2C%20or%20one%20day"
+          "https://nasa.gov/learning-resources/for-kids-and-students/what-is-an-orbit-grades-k-4#:~:text=Earth%20takes%20a%20year%20to%20orbit%20the%20sun"
         ],
-        "checkedAt": "2026-11-20T14:37:34.701Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "622a1c377cc59eab6f95058a",
-      "correctAnswer": "Life",
-      "incorrectAnswers": [
-        "Bell ringing",
-        "Rheumatic diseases",
-        "Syphilis"
-      ],
-      "question": {
-        "text": "What is biology the study of?"
-      },
-      "tags": [
-        "category:science",
-        "science:biology",
-        "topic:ologies-and-phobias"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It covers plants, animals, microbes, and how they function.",
-      "explanation": "Biology's name comes from Greek roots meaning “life” and “study.”",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/science/biology#:~:text=Biology%20is%20a%20branch,and%20their%20vital%20processes"
-        ],
-        "checkedAt": "2026-11-18T16:59:40.998Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "645c9f5442ea81e2554c5f14",
-      "correctAnswer": "Eggnog",
-      "incorrectAnswers": [
-        "Hot chocolate",
-        "Mulled wine",
-        "Cider"
-      ],
-      "question": {
-        "text": "What is the name of the cool, creamy Christmas drink that is generally consumed during the holidays?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "category:society-and-culture",
-        "food:drinks",
-        "event:christmas",
-        "event:holidays-and-festivals"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Nutmeg is a common seasoning in this chilled holiday treat.",
-      "explanation": "Eggnog is traditionally made with milk or cream, sugar, and eggs, and is often flavored with nutmeg; some versions include spirits.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/eggnog#:~:text=eggnog%2C%20a%20drink%20thought,and%20New%20Year%E2%80%99s%20holidays"
-        ],
-        "checkedAt": "2026-11-19T18:23:48.051Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "622a1c3b7cc59eab6f95163b",
-      "correctAnswer": "Green",
-      "incorrectAnswers": [
-        "Blue",
-        "Yellow",
-        "Red"
-      ],
-      "question": {
-        "text": "What colour is the flesh of an avocado?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "food:fruit"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its ripe flesh shares the color of spinach leaves.",
-      "explanation": "Green avocado flesh can turn brown after cutting as enzymes react with oxygen in the air.",
-      "sources": {
-        "urls": [
-          "https://www.kew.org/plants/avocado#:~:text=From%20Mexico%20and%20Central,its%20edible%2C%20green%2Dfleshed%20fruits"
-        ],
-        "checkedAt": "2026-11-19T00:31:40.438Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "622a1c397cc59eab6f950fad",
-      "correctAnswer": "Isaac Newton",
-      "incorrectAnswers": [
-        "Charles Darwin",
-        "Galileo Galilei",
-        "Ernest Rutherford"
-      ],
-      "question": {
-        "text": "Which scientist is said to have been inspired to develop his theory of gravity by a falling apple?"
-      },
-      "tags": [
-        "category:science",
-        "category:history",
-        "person:isaac-newton",
-        "person:scientists",
-        "science:physics",
-        "science:forces-and-motion"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "His laws of motion and gravity became central to classical physics.",
-      "explanation": "Isaac Newton's law of universal gravitation describes the same force pulling an apple toward Earth and keeping planets in orbit.",
-      "sources": {
-        "urls": [
-          "https://royalsociety.org/news/2016/11/newton-apple-seeds-come-home-to-the-royal-society#:~:text=Sir%20Isaac%20Newton%2C%20who,revolutionary%20theories%20about%20gravity"
-        ],
-        "checkedAt": "2026-11-18T22:27:58.269Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "625698849da29df7b05f728c",
-      "correctAnswer": "Spiderman",
-      "incorrectAnswers": [
-        "Obadiah Stane",
-        "Iron Man",
-        "Hawkeye"
-      ],
-      "question": {
-        "text": "In the Marvel Cinematic Universe, which character is played by Tom Holland?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "person:actors",
-        "topic:fictional-characters",
-        "topic:superheroes",
-        "work:marvel",
-        "work:marvel-cinematic-universe",
-        "work:spider-man"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "His character is a young New York hero who can cling to walls and sense danger.",
-      "explanation": "Spider-Man first appeared in the Marvel Cinematic Universe in Captain America: Civil War, played by Tom Holland.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Tom_Holland&oldid=1385513536#:~:text=Holland%20achieved%20international%20recognition,America%3A%20Civil%20War%20(2016)"
-        ],
-        "checkedAt": "2026-11-19T13:12:07.894Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "6293eccb7f41d6338b96ef0b",
-      "correctAnswer": "Peter the Great",
-      "incorrectAnswers": [
-        "Jean-Jacques Rousseau",
-        "Napoleon",
-        "Rasputin"
-      ],
-      "question": {
-        "text": "Which influential historical person was a Russian Emperor?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:history",
-        "person:monarchs",
-        "place:russia"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He founded St. Petersburg and pursued sweeping reforms to Westernize Russia.",
-      "explanation": "Peter the Great founded St. Petersburg and moved Russia’s capital there from Moscow.",
-      "sources": {
-        "urls": [
-          "https://britannica.com/biography/Peter-the-Great"
-        ],
-        "checkedAt": "2026-11-19T14:25:22.050Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "622a1c367cc59eab6f950298",
-      "correctAnswer": "Michelin",
-      "incorrectAnswers": [
-        "Goodyear",
-        "Pirelli",
-        "Bridgestone"
-      ],
-      "question": {
-        "text": "Which tire company publishes the famous red guide that awards stars to restaurants?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "food:chefs-and-restaurants",
-        "topic:awards-and-honours"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its guide began as a way to encourage French motorists to travel more—and wear out their tires.",
-      "explanation": "Michelin first published its guide in 1900 as a free handbook for motorists, with practical travel information as well as places to eat and stay.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Michelin_Guide&oldid=1386148926"
-        ],
-        "checkedAt": "2026-11-18T15:45:10.919Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "6ab4be4b5e1f40ab5b557bf0",
-      "correctAnswer": "The Atlantic Ocean",
-      "incorrectAnswers": [
-        "The Pacific Ocean",
-        "The Indian Ocean",
-        "The Arctic Ocean"
-      ],
-      "question": {
-        "text": "In which ocean did the Titanic sink?"
-      },
-      "tags": [
-        "category:history",
-        "category:geography",
-        "event:disasters",
-        "event:sinking-of-the-titanic",
-        "place:oceans-and-seas",
-        "topic:ships-and-boats",
-        "topic:transport"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its wreck lies southeast of Newfoundland, off North America's eastern coast.",
-      "explanation": "The Atlantic Ocean was the site of the disaster; Titanic was on its maiden voyage from Southampton to New York.",
-      "sources": {
-        "urls": [
-          "https://history.com/articles/titanic#:~:text=Titanic%2C%20a%20luxury%20steamship%2C,during%20its%20maiden%20voyage"
-        ],
-        "checkedAt": "2026-11-24T21:46:17.468Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "646089a9de964ebc39016c63",
-      "correctAnswer": "Stork",
-      "incorrectAnswers": [
-        "Pelican",
-        "Crane",
-        "Swallow"
-      ],
-      "question": {
-        "text": "Which bird is associated with delivering babies?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:science",
-        "animal:birds",
-        "animal:animals",
-        "topic:folklore-and-legends"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "European folklore often depicts this long-legged wading bird carrying a newborn in a cloth bundle.",
-      "explanation": "The stork became a familiar symbol of childbirth in European folklore, often depicted carrying a baby in a bundle.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T18:25:19.439Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "64b5a8837282fc9eadbafda3",
-      "correctAnswer": "Stuart Little",
-      "incorrectAnswers": [
-        "Tom Little",
-        "Jack Little",
-        "Henry Little"
-      ],
-      "question": {
-        "text": "What is the name of E.B. White's adventurous mouse-like boy from a 1945 story?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:fictional-characters",
-        "topic:childrens-books",
-        "topic:literature",
-        "topic:classic-literature",
-        "topic:american-literature",
-        "era:1940s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "One adventure takes him sailing a small boat in Central Park's model-boat pond.",
-      "explanation": "Stuart Little was E.B. White's first children's book; he later wrote Charlotte's Web and The Trumpet of the Swan.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Stuart-Little"
-        ],
-        "checkedAt": "2026-11-20T14:35:08.441Z"
+        "checkedAt": "2026-11-19T08:10:43.916Z"
       }
     },
     {
       "category": "music",
-      "id": "622a1c357cc59eab6f94fd67",
-      "correctAnswer": "Mozart",
+      "id": "6afa9e5124b60f48834f436d",
+      "correctAnswer": "Gene Simmons",
       "incorrectAnswers": [
-        "Beethoven",
-        "Liszt",
-        "Wagner"
+        "Paul Stanley",
+        "Ace Frehley",
+        "Peter Criss"
       ],
       "question": {
-        "text": "Which composer's life story is told in the 1984 film 'Amadeus'?"
+        "text": "Which member of the band Kiss plays the character known as The Demon?"
       },
       "tags": [
         "category:music",
-        "category:film-and-tv",
-        "music:classical",
-        "music:composers",
-        "music:wolfgang-amadeus-mozart",
-        "topic:film",
-        "era:1980s",
-        "era:20th-century"
+        "music:musicians",
+        "music:heavy-metal"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "The film takes its title from one of the composer's given names.",
-      "explanation": "Mozart is commonly known as Wolfgang Amadeus Mozart. The film adapts Peter Shaffer's play and portrays a rivalry with court composer Antonio Salieri, though its story takes liberties with history.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T13:28:38.611Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "648ee4224fe93387161138a9",
-      "correctAnswer": "Martial law",
-      "incorrectAnswers": [
-        "Banana republic",
-        "Puppet state",
-        "Vigilante government"
-      ],
-      "question": {
-        "text": "What is the term for when a civilian government is replaced by military rule?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "topic:politics",
-        "topic:law-and-crime",
-        "topic:military"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
+      "hint": "Kiss's bassist is known for a stage persona featuring blood-spitting and fire-breathing.",
+      "explanation": "Gene Simmons is Kiss's bassist and a founding member; his Demon persona is known for its dramatic stage effects.",
       "sources": {
         "urls": [
-          "https://www.law.cornell.edu/wex/martial_law#:~:text=Martial%20law%E2%80%93also%20called%20martial,temporarily%20replaces%20civil%20authority"
+          "https://www.britannica.com/topic/Kiss-band#:~:text=Each%20member%20developed%20a,and%20Criss%20the%20Catman"
         ],
-        "checkedAt": "2026-12-23T10:19:09.620Z"
+        "checkedAt": "2026-11-25T13:02:44.943Z"
       }
     },
     {
-      "category": "food_and_drink",
-      "id": "647a125855463d5ce2994fc9",
-      "correctAnswer": "Kentucky Fried Chicken",
+      "category": "geography",
+      "id": "62602db94b176d54800e3ca9",
+      "correctAnswer": "United Kingdom",
       "incorrectAnswers": [
-        "McDonald's",
-        "Burger King",
-        "Taco Bell"
+        "United States",
+        "New Zealand",
+        "Ireland"
       ],
       "question": {
-        "text": "Which fast food chain advertises with the slogan\"'It's finger lickin' good!\"?"
+        "text": "In which country is the city of Edinburgh?"
       },
       "tags": [
-        "category:food-and-drink",
-        "food:fast-food",
-        "topic:advertising-and-slogans"
+        "category:geography",
+        "place:edinburgh",
+        "place:scotland",
+        "place:united-kingdom",
+        "place:europe",
+        "place:british-isles"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "Its founder, Colonel Sanders, became the white-suited face of a brand famous for bucket meals.",
-      "explanation": "Kentucky Fried Chicken was built around Sanders's fried-chicken recipe, and his image remains closely associated with the chain.",
+      "hint": "Edinburgh is Scotland’s capital, and Scotland shares an island with England and Wales.",
+      "explanation": "Edinburgh is also home to the Scottish Parliament. Scotland is one of the United Kingdom's four constituent countries.",
       "sources": {
         "urls": [
-          "https://reuters.com/article/us-kentuckyfriedchicken-marketing-idUSKBN25L15C#:~:text=Kentucky%20Fried%20Chicken%20is,%22it's%20finger%20lickin'%20good%22"
+          "https://www.britannica.com/place/Scotland#:~:text=Edinburgh%20is%20the%20capital,of%20the%20United%20Kingdom"
         ],
-        "checkedAt": "2026-11-19T20:37:17.375Z"
+        "checkedAt": "2026-11-19T13:14:08.454Z"
       }
     },
     {
-      "category": "science",
-      "id": "65056e1b7a97013de78b526c",
-      "correctAnswer": "Cat",
+      "category": "sport_and_leisure",
+      "id": "622a1c367cc59eab6f95005c",
+      "correctAnswer": "Adidas",
       "incorrectAnswers": [
-        "Dog",
-        "Donkey",
-        "Pig"
+        "Reebok",
+        "Puma",
+        "Nike"
       ],
       "question": {
-        "text": "Siamese and Burmese are breeds of which animal?"
+        "text": "Which sportswear company uses three stripes as its logo?"
       },
       "tags": [
-        "category:science",
-        "animal:cats",
-        "animal:mammals",
-        "animal:animals",
-        "animal:pets"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The Siamese is famous for blue eyes and dark points, while the Burmese often has a glossy, solid-colored coat.",
-      "explanation": "Cats of the Siamese breed commonly have blue eyes and color-point coats, while Burmese cats typically have short, glossy coats.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-20T14:37:02.286Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "646b3ec40361c7fb32d6b6cb",
-      "correctAnswer": "Blue",
-      "incorrectAnswers": [
-        "Green",
-        "Yellow",
-        "Red"
-      ],
-      "question": {
-        "text": "What color are Smurfs?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "category:society-and-culture",
-        "topic:fictional-characters",
-        "topic:animated-tv",
-        "topic:pop-culture",
-        "topic:colours"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Their skin matches the color of a clear daytime sky.",
-      "explanation": "Blue is the Smurfs’ signature skin color. Belgian cartoonist Peyo created the characters, who are usually shown wearing white hats and pants.",
-      "sources": {
-        "urls": [
-          "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/peyo#:~:text=The%20Smurfs%20were%20blue,who%20populate%20Norse%20folklore"
-        ],
-        "checkedAt": "2026-11-19T20:35:41.341Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "64e652c20b79e5bedd549495",
-      "correctAnswer": "Riff and Bernardo",
-      "incorrectAnswers": [
-        "Tony and Maria",
-        "Anita and Chino",
-        "Doc and Officer Krupke"
-      ],
-      "question": {
-        "text": "In the 1961 musical, 'West Side Story', which two characters lead the warring gangs in New York City?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "category:arts-and-literature",
-        "category:music",
-        "era:1960s",
-        "era:20th-century",
-        "work:romeo-and-juliet",
-        "topic:film",
-        "topic:theatre",
-        "topic:fictional-characters",
-        "music:musicals"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The Jets' leader is a friend of the young man who falls for the Sharks' leader's sister.",
-      "explanation": "Riff leads the Jets, and Bernardo leads the Sharks. The musical reworks Romeo and Juliet, with the gang feud replacing the families' rivalry.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/West-Side-Story-film-by-Robbins-and-Wise"
-        ],
-        "checkedAt": "2026-12-06T10:12:19.801Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "64e652c20b79e5bedd549497",
-      "correctAnswer": "Tiffany",
-      "incorrectAnswers": [
-        "Cartier",
-        "Rolex",
-        "Pandora"
-      ],
-      "question": {
-        "text": "Which jewelry company has been celebrating the world's great love stories since 1837?"
-      },
-      "tags": [
-        "category:arts-and-literature",
         "category:general-knowledge",
         "category:society-and-culture",
         "org:brands",
         "org:companies",
         "org:fashion-houses",
-        "org:retailers",
-        "topic:advertising-and-slogans",
-        "topic:business"
+        "topic:business",
+        "topic:fashion"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "Its signature robin’s-egg-blue gift box is recognized around the world.",
-      "explanation": "Tiffany began in New York in 1837 as a stationery and fancy-goods store before becoming known for jewelry.",
+      "hint": "Its founder, Adolf Dassler, was known by a nickname that begins the brand name.",
+      "explanation": "Adidas was founded by German shoemaker Adi Dassler; its name combines Adi with the beginning of his surname.",
       "sources": {
         "urls": [
-          "https://press.tiffany.com/tiffany-co-unveils-new-campaign-film-featuring-global-house-ambassador-natalie-portman#:~:text=Tiffany%E2%80%99s%20enduring%20legacy%20of,love%20stories%20since%201837"
+          "https://www.britannica.com/money/Adidas-AG#:~:text=Adidas%20(styled%20as%20%E2%80%9Cadidas%E2%80%9D,by%20its%20three%2Dstripe%20trademark",
+          "https://en.wikipedia.org/w/index.php?title=Adidas&oldid=1386376359#:~:text=The%20three%20stripes%20are,as%20a%20marketing%20aid"
         ],
-        "checkedAt": "2026-12-06T10:12:21.340Z"
+        "checkedAt": "2026-11-18T14:42:42.392Z"
       }
     },
     {
-      "category": "science",
-      "id": "6ac09d6f796cdd6eefed56f9",
-      "correctAnswer": "Koalas",
+      "category": "geography",
+      "id": "623740e7cb85f7ce9e949d2e",
+      "correctAnswer": "Tokyo",
       "incorrectAnswers": [
-        "Wombats",
-        "Opossums",
-        "Kangaroos"
+        "Osaka",
+        "Okinawa",
+        "Shanghai"
       ],
       "question": {
-        "text": "Which tree-dwelling marsupial sleeps for up to 20 hours a day?"
+        "text": "What is the capital city of Japan?"
       },
       "tags": [
-        "category:science",
-        "animal:animals",
-        "animal:mammals",
-        "animal:australian-wildlife",
-        "animal:animal-behaviour"
+        "category:geography",
+        "place:capital-cities",
+        "place:tokyo",
+        "place:japan",
+        "place:asia",
+        "place:east-asia"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "Its diet consists almost entirely of eucalyptus leaves, which provide little energy.",
-      "explanation": "Koalas conserve energy by sleeping for long periods; their eucalyptus-leaf diet is low in energy and takes time to digest.",
+      "hint": "Japan's Imperial Palace is located in this major city on Honshu.",
+      "explanation": "Tokyo was formerly known as Edo; it was renamed when the emperor moved there in 1868.",
       "sources": {
         "urls": [
-          "https://worldanimalprotection.org.au/education/animal-facts/koalas#:~:text=In%20the%20wild%2C%20koalas,eating%20difficult%2Dto%2Ddigest%20eucalypt%20leaves"
+          "https://www.britannica.com/place/Tokyo#:~:text=Tokyo%2C%20city%20and%20capital,(metropolis)%20and%20of%20Japan"
         ],
-        "checkedAt": "2026-11-24T21:46:57.078Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "6acdbd87772de49528170fef",
-      "correctAnswer": "Potato",
-      "incorrectAnswers": [
-        "Maize",
-        "Cassava",
-        "Rice"
-      ],
-      "question": {
-        "text": "Which staple vegetable was first domesticated in the Andes of South America?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "category:science",
-        "food:vegetables",
-        "place:andes",
-        "place:south-america"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It is the vegetable sliced into strips to make French fries.",
-      "explanation": "Potatoes were introduced to Europe in the 16th century and eventually became a staple crop there.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/plant/potato#:~:text=Potatoes%20are%20thought%20to,over%207%2C000%20years%20ago"
-        ],
-        "checkedAt": "2026-11-24T21:47:39.273Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "622a1c3a7cc59eab6f951077",
-      "correctAnswer": "Red",
-      "incorrectAnswers": [
-        "Purple",
-        "Yellow",
-        "Green"
-      ],
-      "question": {
-        "text": "What color does blue litmus paper turn when dipped in acid?"
-      },
-      "tags": [
-        "category:science",
-        "science:chemistry"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It shifts to the color commonly used for stop signs.",
-      "explanation": "Red indicates an acidic solution; litmus changes color depending on the solution’s acidity or alkalinity.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/science/litmus#:~:text=Litmus%20turns%20red%20in,acid%20or%20a%20base"
-        ],
-        "checkedAt": "2026-11-18T22:28:44.362Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c347cc59eab6f94fbaf",
-      "correctAnswer": "\"Mr. Brightside\" by The Killers",
-      "incorrectAnswers": [
-        "\"SpongeBob SquarePants Theme\" by Painty the Pirate",
-        "\"Hooked on a Feeling\" by B.J. Thomas",
-        "\"Let's Go Crazy\" by Prince and The Revolution"
-      ],
-      "question": {
-        "text": "Which song begins with the lyrics: \"Coming out of my cage / And I've been doing just fine...\"?"
-      },
-      "tags": [
-        "category:music",
-        "music:song-lyrics",
-        "music:indie-and-alternative"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its chorus centers on jealousy and became a staple of early-2000s rock radio.",
-      "explanation": "Mr. Brightside was The Killers' debut single and later appeared on their album Hot Fuss.",
-      "sources": {
-        "urls": [
-          "https://songfacts.com/lyrics/the-killers/mr-brightside"
-        ],
-        "checkedAt": "2026-11-19T00:30:56.519Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "622a1c347cc59eab6f94f9c4",
-      "correctAnswer": "William J. Clinton",
-      "incorrectAnswers": [
-        "Rutherford B. Hayes",
-        "Woodrow Wilson",
-        "Dwight Eisenhower"
-      ],
-      "question": {
-        "text": "Who was the 42nd president of the USA, in term during the period 1993–2001?"
-      },
-      "tags": [
-        "category:history",
-        "category:society-and-culture",
-        "person:us-presidents",
-        "topic:american-history",
-        "topic:politics",
-        "place:united-states",
-        "place:north-america",
-        "place:americas",
-        "era:1990s",
-        "era:20th-century",
-        "era:21st-century",
-        "era:2000s"
-      ],
-      "type": "text_choice",
-      "difficulty": "easy",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Before entering the White House, he was governor of Arkansas and played saxophone.",
-      "explanation": "William J. Clinton served as governor of Arkansas before becoming president.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/Bill-Clinton#:~:text=Bill%20Clinton%20was%20the,the%20United%20States%20(1993%E2%80%932001)"
-        ],
-        "checkedAt": "2026-11-18T08:59:30.791Z"
+        "checkedAt": "2026-11-19T09:16:51.138Z"
       }
     },
     {
       "category": "film_and_tv",
-      "id": "63d9530a168979b94b2e4f85",
-      "correctAnswer": "Friends",
+      "id": "62573f8c3d2f5c16bfb88334",
+      "correctAnswer": "The crew of a spacecraft encounter a deadly lifeform after investigating a transmission.",
       "incorrectAnswers": [
-        "Seinfeld",
-        "The Simpsons",
-        "Frasier"
+        "The life of the lawyer who became the famed leader of the Indian revolts against the British rule.",
+        "An insurance representative lets a housewife seduce him into a scheme of insurance fraud and murder.",
+        "After the death of a tycoon, reporters scramble to uncover the meaning of his final utterance."
       ],
       "question": {
-        "text": "Which popular '90s show featured the character of Ross Geller?"
+        "text": "What is the plot of the movie Alien?"
       },
       "tags": [
         "category:film-and-tv",
-        "topic:television",
-        "topic:sitcoms",
-        "topic:american-tv",
-        "work:friends",
-        "era:1990s",
+        "topic:film",
+        "topic:horror",
+        "topic:science-fiction",
+        "work:alien-and-predator",
+        "era:1970s",
         "era:20th-century"
       ],
       "type": "text_choice",
       "difficulty": "easy",
       "regions": [],
       "isNiche": false,
-      "hint": "The sitcom followed six young adults navigating life and relationships in New York City.",
-      "explanation": "Friends ran for ten seasons, and Ross Geller was played by David Schwimmer.",
+      "hint": "A chest-bursting scene aboard the Nostromo became one of horror cinema’s most famous moments.",
+      "explanation": "Ridley Scott directed Alien, a 1979 science-fiction horror film that launched a long-running franchise.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/biography/David-Schwimmer#:~:text=David%20Schwimmer%20became%20widely,Geller%20on%20Friends%20(1994%E2%80%932004)"
+          "https://www.britannica.com/topic/Alien-film-by-Scott"
         ],
-        "checkedAt": "2026-11-19T16:25:13.925Z"
+        "checkedAt": "2026-11-19T13:12:35.871Z"
+      }
+    },
+    {
+      "category": "sport_and_leisure",
+      "id": "63a0397ec7d86251f9b65c6b",
+      "correctAnswer": "Scrabble",
+      "incorrectAnswers": [
+        "Risk",
+        "Chess",
+        "Monopoly"
+      ],
+      "question": {
+        "text": "What is the name of the classic board game where players must spell words with tiles?"
+      },
+      "tags": [
+        "category:sport-and-leisure",
+        "topic:board-games",
+        "topic:games-and-toys"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Lettered tiles score extra points when placed on special squares in a grid.",
+      "explanation": "Scrabble was invented by American architect Alfred Mosher Butts, who based the tiles’ letter values partly on how often letters appeared in print.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/sports/Scrabble#:~:text=Scrabble%2C%20board%2Dand%2Dtile%20game%20in,on%20a%20225%2Dsquare%20board"
+        ],
+        "checkedAt": "2026-11-19T16:24:02.291Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "639c9d9a929b90846f2fc965",
+      "correctAnswer": "Shari'a",
+      "incorrectAnswers": [
+        "Halakha",
+        "Karma",
+        "Dharma"
+      ],
+      "question": {
+        "text": "What is the name of the Islamic law?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "topic:islam",
+        "topic:law-and-crime"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its principles are drawn from the Quran and the teachings and practices of the Prophet Muhammad.",
+      "explanation": "Shari'a is an Arabic term meaning “the way” and refers to religious guidance interpreted in different ways across Muslim communities.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/sharia#:~:text=sharia%2C%20the%20fundamental%20religious,of%20Islam%E2%80%94namely%2C%20its%20law"
+        ],
+        "checkedAt": "2026-11-19T16:23:36.212Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "63d95303168979b94b2e4f79",
+      "correctAnswer": "The Simpsons",
+      "incorrectAnswers": [
+        "South Park",
+        "Family Guy",
+        "SpongeBob SquarePants"
+      ],
+      "question": {
+        "text": "Which iconic animated sitcom includes a teenage boy named Bart?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "category:film-and-tv",
+        "topic:animated-tv",
+        "topic:sitcoms",
+        "topic:television",
+        "work:the-simpsons"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "His father Homer works at Springfield's nuclear power plant.",
+      "explanation": "The Simpsons first appeared as animated shorts on The Tracey Ullman Show before becoming its own series.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/The-Simpsons#:~:text=The%20Simpsons%20follows%20the,American%20town%20of%20Springfield"
+        ],
+        "checkedAt": "2026-11-19T16:25:11.840Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "622a1c367cc59eab6f9501b0",
+      "correctAnswer": "The Two Towers",
+      "incorrectAnswers": [
+        "Life, the Universe and Everything",
+        "The Mysterious Island",
+        "A Connecticut Yankee in King Arthur's Court"
+      ],
+      "question": {
+        "text": "Which piece of written work starts with the line 'Aragorn sped on up the hill.'?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "topic:literature",
+        "topic:fantasy",
+        "topic:opening-lines",
+        "work:middle-earth"
+      ],
+      "type": "text_choice",
+      "difficulty": "easy",
+      "regions": [],
+      "isNiche": false,
+      "hint": "J. R. R. Tolkien's middle volume follows the Fellowship after it breaks apart.",
+      "explanation": "The Two Towers contains two books: one follows Aragorn, Legolas, and Gimli pursuing Merry and Pippin, while the other follows Frodo and Sam toward Mordor.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-18T15:44:13.278Z"
       }
     }
   ]
