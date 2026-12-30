@@ -1,58 +1,449 @@
 {
-  "gameDate": "2026-12-29",
+  "gameDate": "2026-12-30",
   "difficulty": "medium",
   "results": [
     {
-      "category": "history",
-      "id": "63b058874799123c67712f51",
-      "correctAnswer": "Salyut 1",
+      "category": "science",
+      "id": "622a1c3a7cc59eab6f9510c1",
+      "correctAnswer": "Four",
       "incorrectAnswers": [
-        "Skylab",
-        "Mir",
-        "ISS"
+        "One",
+        "Two",
+        "Three"
       ],
       "question": {
-        "text": "What is the name of the first space station launched into orbit in 1971?"
+        "text": "How many chambers does the human heart have?"
       },
       "tags": [
-        "category:history",
         "category:science",
-        "era:1970s",
-        "era:20th-century",
-        "science:space-exploration",
-        "topic:famous-firsts"
+        "science:biology",
+        "science:human-body",
+        "science:organs-and-systems"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "The Soviet Union's Soyuz 11 crew spent time aboard this pioneering orbital outpost.",
-      "explanation": "Salyut 1 was visited by the Soyuz 11 crew, who died during their return to Earth after the spacecraft cabin depressurized.",
+      "hint": "It has a pair of upper atria and a pair of lower ventricles.",
+      "explanation": "Four chambers means two atria, which receive blood, and two ventricles, which pump it out.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/technology/Salyut#:~:text=Salyut%201%2C%20launched%20April,world%E2%80%99s%20first%20space%20station"
+          "https://www.britannica.com/science/heart#:~:text=In%20humans%20and%20other,of%20the%20circulatory%20system"
         ],
-        "checkedAt": "2026-11-19T16:24:51.343Z"
+        "checkedAt": "2026-11-18T22:29:03.259Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "63f3951d989356ef48370c1c",
+      "correctAnswer": "Mercury",
+      "incorrectAnswers": [
+        "Venus",
+        "Earth",
+        "Mars"
+      ],
+      "question": {
+        "text": "Which planet has the most extreme temperature variations?"
+      },
+      "tags": [
+        "category:science",
+        "science:astronomy",
+        "science:solar-system"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its nearly airless surface cannot hold onto heat well between long days and nights.",
+      "explanation": "Mercury has almost no atmosphere to retain heat, so its surface becomes extremely hot in daylight and bitterly cold at night.",
+      "sources": {
+        "urls": [
+          "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803100151997#:~:text=Mercury%20has%20the%20most,in%20the%20Solar%20System",
+          "https://starchild.gsfc.nasa.gov/docs/StarChild/solar_system_level2/mercury.html#:~:text=These%20factors%20contribute%20to,in%20our%20solar%20system"
+        ],
+        "checkedAt": "2026-11-19T18:23:05.128Z"
+      }
+    },
+    {
+      "category": "arts_and_literature",
+      "id": "622a1c3a7cc59eab6f95136b",
+      "correctAnswer": "The Diary of a Young Girl",
+      "incorrectAnswers": [
+        "The Diary of an Innocent",
+        "The Holocaust Diary",
+        "The Diary of a Lost Soul"
+      ],
+      "question": {
+        "text": "\"The Diary of Anne Frank\" was first published in English under what title?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "topic:literature",
+        "topic:non-fiction",
+        "event:the-holocaust"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The English title describes Anne by her age and gender rather than naming her directly.",
+      "explanation": "The Diary of a Young Girl was published in English in 1952; the original Dutch title, Het Achterhuis, means “The Secret Annex.”",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/Anne-Frank#:~:text=Among%20them%20he%20found,(originally%20in%20Dutch%2C%201947)"
+        ],
+        "checkedAt": "2026-11-19T00:31:03.963Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "622a1c377cc59eab6f950570",
+      "correctAnswer": "The characteristics of the skull",
+      "incorrectAnswers": [
+        "Mythological beings",
+        "Large machinery",
+        "Angels and Demons"
+      ],
+      "question": {
+        "text": "What is Craniology the study of?"
+      },
+      "tags": [
+        "category:science",
+        "topic:ologies-and-phobias",
+        "science:biology",
+        "science:human-body",
+        "science:skeleton-and-muscles"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The field was once linked to measuring the shape of the head.",
+      "explanation": "The term comes from the Greek word kranion, meaning “skull”; craniologists examine its form and structure.",
+      "sources": {
+        "urls": [
+          "https://en.wiktionary.org/w/index.php?title=craniology&oldid=89234116"
+        ],
+        "checkedAt": "2026-11-18T16:59:36.509Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "645cb1627d263fd5097043ba",
+      "correctAnswer": "Donald Rumsfeld",
+      "incorrectAnswers": [
+        "Condoleezza Rice",
+        "Colin Powell",
+        "Robert Gates"
+      ],
+      "question": {
+        "text": "Who was US Secretary of Defense when the United States invaded Iraq in 2003?"
+      },
+      "tags": [
+        "category:history",
+        "category:society-and-culture",
+        "event:gulf-wars",
+        "era:2000s",
+        "era:21st-century",
+        "place:iraq",
+        "place:asia",
+        "place:middle-east",
+        "place:united-states",
+        "place:north-america",
+        "place:americas",
+        "topic:military",
+        "topic:politics",
+        "topic:us-politics"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He held the same job decades earlier under Gerald Ford.",
+      "explanation": "Donald Rumsfeld was Defense Secretary from 2001 to 2006 and led the Pentagon during the 2003 invasion of Iraq.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/Donald-Rumsfeld"
+        ],
+        "checkedAt": "2026-11-19T18:24:33.720Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "622a1c3c7cc59eab6f95197a",
+      "correctAnswer": "The first crewed Moon landing",
+      "incorrectAnswers": [
+        "The assassination of John F. Kennedy",
+        "The invention of the internet",
+        "The end of World War II"
+      ],
+      "question": {
+        "text": "What happened on 20 July 1969?"
+      },
+      "tags": [
+        "category:history",
+        "category:science",
+        "event:moon-landings",
+        "science:space-exploration",
+        "topic:famous-firsts",
+        "era:1960s",
+        "era:20th-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Armstrong and Aldrin were aboard.",
+      "explanation": "Apollo 11's lunar module landed on 20 July 1969; Armstrong's first step came hours later, early 21 July UTC.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/event/Apollo-11#:~:text=Apollo%2011%2C%20U.S.%20spaceflight,walk%20the%20lunar%20surface"
+        ],
+        "checkedAt": "2026-11-19T00:32:52.976Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "623741fccb85f7ce9e949d9e",
+      "correctAnswer": "Doha",
+      "incorrectAnswers": [
+        "Lima",
+        "Juba",
+        "Kampala"
+      ],
+      "question": {
+        "text": "What is the capital city of Qatar?"
+      },
+      "tags": [
+        "category:geography",
+        "place:capital-cities",
+        "place:asia",
+        "place:middle-east",
+        "place:gulf-states"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Qatar’s largest city lies on the Persian Gulf coast.",
+      "explanation": "Doha is Qatar’s largest city and its political and economic center.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Doha#:~:text=In%20late%201971%20Doha,of%20newly%20independent%20Qatar"
+        ],
+        "checkedAt": "2026-11-19T09:17:07.662Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "622a1c3c7cc59eab6f951877",
+      "correctAnswer": "The Ides of March",
+      "incorrectAnswers": [
+        "The Kalends of April",
+        "The Ides of May",
+        "The Kalends of June"
+      ],
+      "question": {
+        "text": "When was Julius Caesar murdered?"
+      },
+      "tags": [
+        "category:history",
+        "era:ancient-rome",
+        "era:ancient-world",
+        "person:julius-caesar",
+        "event:assassinations",
+        "topic:calendar-and-time"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The Roman calendar had a special term for midmonth; the relevant month begins spring in the Northern Hemisphere.",
+      "explanation": "The Ides of March fell on March 15. Caesar was assassinated in 44 BCE during a Senate meeting at the Theatre of Pompey.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Ides-of-March#:~:text=The%20Ides%20of%20March,assassinated%20in%2044%20bce"
+        ],
+        "checkedAt": "2026-11-19T00:32:27.705Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "622a1c3a7cc59eab6f951040",
+      "correctAnswer": "Larynx",
+      "incorrectAnswers": [
+        "Pharynx",
+        "Esophagus",
+        "Trachea"
+      ],
+      "question": {
+        "text": "What is the biological term for the voice box?"
+      },
+      "tags": [
+        "category:science",
+        "science:biology",
+        "science:human-body",
+        "science:organs-and-systems"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It sits above the windpipe and contains the vocal cords.",
+      "explanation": "The larynx contains vocal folds that vibrate to produce sound; the pharynx is the passage behind the mouth and nose.",
+      "sources": {
+        "urls": [
+          "https://www.merriam-webster.com/dictionary/larynx#:~:text=the%20upper%20part%20of,called%20also%20voice%20box"
+        ],
+        "checkedAt": "2026-11-18T22:28:31.973Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "622a1c3b7cc59eab6f9515d6",
+      "correctAnswer": "Insects",
+      "incorrectAnswers": [
+        "Raspberries",
+        "Blood",
+        "Rust"
+      ],
+      "question": {
+        "text": "From what is the red dye carmine derived?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "category:science",
+        "animal:animals",
+        "animal:insects",
+        "animal:invertebrates"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "They are small bugs that live on cacti.",
+      "explanation": "Carmine comes from crushed female cochineal insects, which live on cacti and produce carminic acid.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/technology/carmine#:~:text=Carmine%2C%20red%20or%20purplish%2Dred,tropical%20and%20subtropical%20America"
+        ],
+        "checkedAt": "2026-11-19T00:31:30.634Z"
+      }
+    },
+    {
+      "category": "science",
+      "id": "624334a5cfaae40c12961458",
+      "correctAnswer": "A Duckling",
+      "incorrectAnswers": [
+        "An Infant",
+        "A Colt",
+        "A Lamb"
+      ],
+      "question": {
+        "text": "What would you call a baby mallard?"
+      },
+      "tags": [
+        "category:science",
+        "category:general-knowledge",
+        "animal:animals",
+        "animal:birds",
+        "topic:animal-terminology"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Young waterfowl hatch in downy coats and often follow their mother to water.",
+      "explanation": "A duckling hatches covered in down and can walk and swim soon after hatching.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-19T11:50:17.356Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "623b57c7fd6c701a9211837c",
+      "correctAnswer": "Tanzania",
+      "incorrectAnswers": [
+        "Cuba",
+        "Iran",
+        "Nigeria"
+      ],
+      "question": {
+        "text": "In which country would you find the Serengeti National Park?"
+      },
+      "tags": [
+        "category:geography",
+        "place:tanzania",
+        "place:africa",
+        "place:eastern-africa",
+        "place:sub-saharan-africa",
+        "place:national-parks"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Its largest city is Dar es Salaam, though its capital is Dodoma.",
+      "explanation": "Tanzania’s Serengeti is famous for the annual migration of wildebeest and zebras.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/place/Serengeti-National-Park#:~:text=Serengeti%20National%20Park%20in,Plain%20partly%20bordering%20Kenya"
+        ],
+        "checkedAt": "2026-11-19T10:32:47.841Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "6262887c4b176d54800e3da0",
+      "correctAnswer": "Toyota",
+      "incorrectAnswers": [
+        "Greyhound",
+        "Jaguar",
+        "Ford"
+      ],
+      "question": {
+        "text": "Which motoring brand is associated with the marketing slogan 'Let's go places'?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "category:general-knowledge",
+        "topic:advertising-and-slogans",
+        "topic:business",
+        "topic:cars-and-motoring"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "This automaker makes the Prius and Corolla.",
+      "explanation": "Toyota began as an automotive offshoot of a company that made automatic looms.",
+      "sources": {
+        "urls": [
+          "https://pressroom.toyota.com/toyota-reveals-new-tagline-lets-go-places#:~:text=Toyota%20announced%20an%20engaging,today%2C%20%E2%80%9CLet%E2%80%99s%20Go%20Places%2C%E2%80%9D"
+        ],
+        "checkedAt": "2026-11-19T14:24:13.815Z"
       }
     },
     {
       "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94fb3d",
-      "correctAnswer": "Shakespeare in Love",
+      "id": "63d952fe168979b94b2e4f71",
+      "correctAnswer": "1994",
       "incorrectAnswers": [
-        "Elizabeth",
-        "Life Is Beautiful",
-        "Saving Private Ryan"
+        "1999",
+        "1989",
+        "1984"
       ],
       "question": {
-        "text": "Which film won the Academy Award for Best Picture at the ceremony held in 1999?"
+        "text": "In which year did the show 'Friends' first air?"
       },
       "tags": [
         "category:film-and-tv",
-        "category:general-knowledge",
-        "event:academy-awards",
-        "topic:film",
-        "topic:awards-and-honours",
+        "category:society-and-culture",
+        "topic:television",
+        "topic:sitcoms",
+        "topic:pop-culture",
+        "work:friends",
         "era:1990s",
         "era:20th-century"
       ],
@@ -60,194 +451,61 @@
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Other nominees that year included Elizabeth and Life Is Beautiful.",
-      "explanation": "Shakespeare in Love won Best Picture at the 71st Academy Awards, held in 1999 and honoring films of 1998.",
+      "hint": "It premiered the same year that The Lion King was released in theaters.",
+      "explanation": "Friends first aired in 1994 and became one of NBC's defining sitcoms, running for ten seasons.",
       "sources": {
         "urls": [
-          "https://www.theguardian.com/culture/1999/mar/22/awardsandprizes1#:~:text=the%20romantic%20comedy%20Shakespeare,Sunday%2C%20including%20best%20picture"
+          "https://en.wikipedia.org/w/index.php?title=Friends&oldid=1386218805#:~:text=Friends%20is%20an%20American,from%20September%2022%2C%201994"
         ],
-        "checkedAt": "2026-11-18T10:16:46.247Z"
+        "checkedAt": "2026-11-19T16:25:10.799Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "6afa9e4a24b60f48834f436b",
+      "correctAnswer": "Master of Puppets",
+      "incorrectAnswers": [
+        "Ride the Lightning",
+        "...And Justice for All",
+        "Kill 'Em All"
+      ],
+      "question": {
+        "text": "Which album was Metallica's third studio album?"
+      },
+      "tags": [
+        "category:music",
+        "music:albums",
+        "music:heavy-metal"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It was the final Metallica studio album recorded with bassist Cliff Burton.",
+      "explanation": "Master of Puppets was the last Metallica album recorded with bassist Cliff Burton, who died later in 1986.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Master-of-Puppets#:~:text=Master%20of%20Puppets%20is,Metallica%2C%20released%20in%201986"
+        ],
+        "checkedAt": "2026-11-25T13:02:44.241Z"
       }
     },
     {
       "category": "film_and_tv",
-      "id": "6af707b0034e45b04e31bc45",
-      "correctAnswer": "Clementine",
+      "id": "645c9f8742ea81e2554c5f4b",
+      "correctAnswer": "Alfred Hitchcock",
       "incorrectAnswers": [
-        "Lucy",
-        "Claire",
-        "Rachel"
+        "Orson Welles",
+        "Christopher Nolan",
+        "Martin Scorsese"
       ],
       "question": {
-        "text": "In \"Eternal Sunshine of the Spotless Mind\", what is the name of Kate Winslet's character, whom Joel has erased from his memory?"
+        "text": "Who was the British-born film director who died in Los Angeles in 1980?"
       },
       "tags": [
         "category:film-and-tv",
-        "topic:film",
-        "topic:fictional-characters"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Her hair is famously dyed in vivid shades, including blue, orange, and red.",
-      "explanation": "Clementine's changing hair colors help signal shifts in the film's nonlinear timeline.",
-      "sources": {
-        "urls": [
-          "https://sf-encyclopedia.com/entry/eternal_sunshine_of_the_spotless_mind#:~:text=Joel%20Barish%20(Carrey)%20character,targeted%20Memory%20Edit%20service"
-        ],
-        "checkedAt": "2026-11-25T13:02:03.842Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "6af7fc05034e45b04e31bd4f",
-      "correctAnswer": "Apollo 12",
-      "incorrectAnswers": [
-        "Apollo 13",
-        "Apollo 11",
-        "Apollo 14"
-      ],
-      "question": {
-        "text": "Which Apollo mission was struck by lightning twice shortly after launching in November 1969?"
-      },
-      "tags": [
-        "category:science",
-        "category:history",
-        "era:1960s",
-        "era:20th-century",
-        "event:moon-landings",
-        "science:space-exploration",
-        "org:nasa"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its commander, Pete Conrad, later became the third person to walk on the Moon.",
-      "explanation": "Apollo 12 was struck twice during its ascent, disrupting telemetry. Flight controller John Aaron helped restore the readings by recommending a switch to auxiliary power.",
-      "sources": {
-        "urls": [
-          "https://science.nasa.gov/resource/lightning-strikes-twice/"
-        ],
-        "checkedAt": "2026-11-25T13:02:33.709Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "65056e957a97013de78b5317",
-      "correctAnswer": "Pablo Picasso",
-      "incorrectAnswers": [
-        "Édouard Manet",
-        "Ernst Mach",
-        "Marcel Duchamp"
-      ],
-      "question": {
-        "text": "Which painter, along with Georges Braque, is known for founding Cubism?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "person:artists",
-        "person:pablo-picasso",
-        "topic:art",
-        "topic:art-movements",
-        "topic:modern-art",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "His antiwar painting Guernica depicts the bombing of a Basque town during the Spanish Civil War.",
-      "explanation": "Pablo Picasso's Les Demoiselles d'Avignon, with its angular figures and fragmented perspective, helped pave the way for Cubism.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/art/Cubism#:~:text=Cubism%20is%20a%20highly,between%201907%20and%201914"
-        ],
-        "checkedAt": "2026-11-20T14:37:40.323Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "63d952f9168979b94b2e4f66",
-      "correctAnswer": "Quarks",
-      "incorrectAnswers": [
-        "Electrons",
-        "Photons",
-        "Molecules"
-      ],
-      "question": {
-        "text": "Which elementary particles make up protons and neutrons?"
-      },
-      "tags": [
-        "category:science",
-        "science:atoms-and-particles",
-        "science:physics"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "They come in flavours such as up and down.",
-      "explanation": "Each proton and neutron is made of three quarks, which are among the elementary particles in the Standard Model.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/science/quark#:~:text=Quarks%20associate%20with%20one,up%20protons%20and%20neutrons"
-        ],
-        "checkedAt": "2026-11-19T16:25:09.414Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "6b067cd4d97460b02c71ae2a",
-      "correctAnswer": "Manderley",
-      "incorrectAnswers": [
-        "Pemberley",
-        "Thornfield Hall",
-        "Brideshead"
-      ],
-      "question": {
-        "text": "What is the name of the mansion in Daphne du Maurier's 1938 novel Rebecca?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "topic:literature",
-        "topic:fictional-places",
-        "topic:classic-literature",
-        "topic:british-literature",
-        "era:1930s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Maxim de Winter brings his new wife to this grand country house in Cornwall.",
-      "explanation": "Manderley is the de Winters’ ancestral home, and its destruction by fire drives the novel’s final events.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Manderley&oldid=1369191567#:~:text=Manderley%20is%20a%20fictional,character%20Maxim%20de%20Winter"
-        ],
-        "checkedAt": "2026-11-25T13:03:30.569Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "62573fbc9da29df7b05f73a9",
-      "correctAnswer": "Once Upon a Time in America",
-      "incorrectAnswers": [
-        "Goodfellas",
-        "Gone with the Wind",
-        "There Will Be Blood"
-      ],
-      "question": {
-        "text": "Name the movie that matches the following plot summary: 'A former gangster returns home, where he must confront the regrets of his old life.'"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:film-plots",
-        "topic:crime-fiction",
+        "person:alfred-hitchcock",
+        "person:film-directors",
         "era:1980s",
         "era:20th-century"
       ],
@@ -255,190 +513,99 @@
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Sergio Leone directed this decades-spanning crime epic starring Robert De Niro.",
-      "explanation": "Robert De Niro plays David “Noodles” Aaronson, and the film is based on Harry Grey’s novel The Hoods.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T13:12:39.533Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "63b069514799123c67712f7c",
-      "correctAnswer": "Drake",
-      "incorrectAnswers": [
-        "Kanye West",
-        "Lil Wayne",
-        "Lil Nas X"
-      ],
-      "question": {
-        "text": "Which hip-hop artist has the most Billboard Music Awards wins?"
-      },
-      "tags": [
-        "category:music",
-        "category:society-and-culture",
-        "music:hip-hop",
-        "music:musicians",
-        "event:music-awards",
-        "topic:awards-and-honours"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Before his music career took off, he played Jimmy Brooks on the Canadian teen drama Degrassi: The Next Generation.",
-      "explanation": "Before his music career took off, Drake played Jimmy Brooks on the Canadian teen drama Degrassi: The Next Generation.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T16:24:59.673Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c357cc59eab6f94ff5a",
-      "correctAnswer": "Bob Dylan",
-      "incorrectAnswers": [
-        "Neil Young",
-        "Tom Petty",
-        "Bruce Springsteen"
-      ],
-      "question": {
-        "text": "Which musician wrote the song 'Blowin' in the Wind'?"
-      },
-      "tags": [
-        "category:music",
-        "music:bob-dylan",
-        "music:folk",
-        "music:protest-songs"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The same folk singer wrote “The Times They Are a-Changin’.”",
-      "explanation": "Bob Dylan wrote the song, which became an anthem of the civil rights and anti-war movements. Peter, Paul and Mary’s 1963 cover helped bring it to a wider audience.",
+      "hint": "He directed Psycho and Vertigo and became known as the Master of Suspense.",
+      "explanation": "Alfred Hitchcock often made brief cameo appearances in his own films, turning his face into a recurring Easter egg.",
       "sources": {
         "urls": [
-          "https://www.bobdylan.com/songs/blowin-wind/#:~:text=Blowin%E2%80%99%20in%20the%20Wind%20Written%20by%3A%20Bob%20Dylan"
+          "https://archive.nytimes.com/www.nytimes.com/library/film/043080hitch-obit.html#:~:text=Alfred%20Hitchcock%2C%20whose%20mastery,home%20in%20Los%20Angeles"
         ],
-        "checkedAt": "2026-11-18T14:41:51.841Z"
+        "checkedAt": "2026-11-19T18:23:59.382Z"
       }
     },
     {
-      "category": "society_and_culture",
-      "id": "647edb8d520523194910c342",
-      "correctAnswer": "Cuba",
+      "category": "history",
+      "id": "622a1c347cc59eab6f94f9d0",
+      "correctAnswer": "Woodrow Wilson",
       "incorrectAnswers": [
-        "Dominican Republic",
-        "Nicaragua",
-        "Honduras"
+        "Andrew Jackson",
+        "John Adams",
+        "George H. W. Bush"
       ],
       "question": {
-        "text": "From which country do pre-embargo 1950s Romeo y Julietas, a type of cigar, sell for as much as $400 each?"
+        "text": "Who was the 28th president of the USA, in term during the period 1913–1921?"
       },
       "tags": [
+        "category:history",
         "category:society-and-culture",
-        "category:geography",
-        "place:cuba",
-        "place:north-america",
-        "place:americas",
-        "place:latin-america",
-        "place:caribbean",
-        "era:1950s",
+        "topic:american-history",
+        "person:us-presidents",
+        "era:1910s",
+        "era:1920s",
         "era:20th-century"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Havana is the capital of the Caribbean island long associated with premium tobacco.",
-      "explanation": "Cuba's Romeo y Julieta cigar brand was established in Havana in the 19th century and takes its name from Shakespeare's tragedy.",
+      "hint": "He led the United States during its entry into World War I.",
+      "explanation": "Woodrow Wilson led the United States into World War I in 1917 and later proposed the League of Nations.",
       "sources": {
         "urls": [],
-        "checkedAt": "2026-11-19T22:19:50.304Z"
+        "checkedAt": "2026-11-18T08:59:33.166Z"
       }
     },
     {
-      "category": "arts_and_literature",
-      "id": "6af72296034e45b04e31bc5e",
-      "correctAnswer": "Central City",
+      "category": "society_and_culture",
+      "id": "64e6536e0b79e5bedd549514",
+      "correctAnswer": "Chief Financial Officer",
       "incorrectAnswers": [
-        "Gotham City",
-        "Metropolis",
-        "Star City"
+        "Chief Founding Officer",
+        "Chief Fortune Officer",
+        "Chief Federal Officer"
       ],
       "question": {
-        "text": "Barry Allen, the Flash, protects which fictional city in DC Comics?"
+        "text": "In business, what does the job title CFO typically stand for?"
       },
       "tags": [
-        "category:arts-and-literature",
         "category:society-and-culture",
-        "topic:fictional-places",
-        "topic:superheroes",
-        "topic:comics-and-graphic-novels",
-        "topic:pop-culture",
-        "work:dc-comics"
+        "category:general-knowledge",
+        "topic:abbreviations-and-acronyms",
+        "topic:business",
+        "topic:occupations"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "His Midwestern home is paired with Keystone, the longtime base of another Flash.",
-      "explanation": "Central City and Keystone City are often depicted as twin cities across a river, with Barry Allen associated with one and Jay Garrick with the other.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-25T13:02:05.592Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c357cc59eab6f94fe80",
-      "correctAnswer": "Lady Gaga",
-      "incorrectAnswers": [
-        "Hikaru Utada",
-        "Drake",
-        "Madonna"
-      ],
-      "question": {
-        "text": "Which American singer, songwriter, and actress released the studio album 'The Fame Monster'?"
-      },
-      "tags": [
-        "category:music",
-        "music:lady-gaga",
-        "music:albums",
-        "music:pop",
-        "music:dance-and-electronic"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "She became a global pop star with the singles “Just Dance” and “Poker Face.”",
-      "explanation": "Lady Gaga released The Fame Monster as a follow-up to her debut album, The Fame; it includes “Bad Romance.”",
+      "hint": "This executive typically leads a company's accounting team and helps guide major spending decisions.",
+      "explanation": "A Chief Financial Officer is usually part of a company's senior leadership team and often reports to the CEO.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=The_Fame_Monster&oldid=1384028192#:~:text=The%20Fame%20Monster%20is,album%2C%20The%20Fame%20(2008)"
+          "https://dictionary.cambridge.org/dictionary/english/cfo#:~:text=abbreviation%20for%20chief%20financial,for%20the%20organization's%20finances"
         ],
-        "checkedAt": "2026-11-18T14:41:17.549Z"
+        "checkedAt": "2026-11-20T14:35:39.708Z"
       }
     },
     {
       "category": "history",
-      "id": "622a1c3c7cc59eab6f951b08",
-      "correctAnswer": "China",
+      "id": "622a1c367cc59eab6f9503fd",
+      "correctAnswer": "Ming",
       "incorrectAnswers": [
-        "France",
-        "The USA",
-        "Greece"
+        "Qin",
+        "Han",
+        "Tang"
       ],
       "question": {
-        "text": "In which country was paper money first used?"
+        "text": "Which Chinese dynasty lasted from 1368 to 1644?"
       },
       "tags": [
         "category:history",
-        "category:geography",
-        "topic:money-and-finance",
-        "topic:currencies",
+        "category:society-and-culture",
+        "era:ancient-china",
+        "era:14th-century",
+        "era:15th-century",
+        "era:16th-century",
+        "era:17th-century",
         "place:china",
         "place:asia",
         "place:east-asia"
@@ -447,531 +614,380 @@
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Its early paper notes were known as jiaozi during the Song dynasty.",
-      "explanation": "Paper currency developed during the Song dynasty, making China the birthplace of paper money.",
+      "hint": "Its rulers rebuilt and fortified much of the Great Wall that is familiar today.",
+      "explanation": "The Ming dynasty followed the Mongol-led Yuan dynasty and was succeeded by the Qing.",
       "sources": {
         "urls": [
-          "https://museum.nbb.be/en/resources/banknote-chinese-invention#:~:text=Did%20you%20know%20that,was%20in%20fact%20Chinese"
+          "https://kids.britannica.com/scholars/article/Ming-dynasty/52837#:~:text=Ming%20dynasty%2C%20Wade%2DGiles%20romanization,and%20Manchu%20dominance%2C%20respectively"
         ],
-        "checkedAt": "2026-11-19T00:33:27.506Z"
+        "checkedAt": "2026-11-18T16:58:25.993Z"
       }
     },
     {
-      "category": "science",
-      "id": "650570297a97013de78b5547",
-      "correctAnswer": "Hummingbirds",
+      "category": "sport_and_leisure",
+      "id": "6b2a148edd1c63472d0fc180",
+      "correctAnswer": "Mary Lou Retton",
       "incorrectAnswers": [
-        "Swans",
-        "Blackbirds",
-        "Storks"
+        "Shannon Miller",
+        "Kerri Strug",
+        "Nastia Liukin"
       ],
       "question": {
-        "text": "Which of these birds typically do NOT use their feet for walking and instead use them mainly for perching?"
+        "text": "Which American gymnast won the women's all-around gold medal at the 1984 Los Angeles Olympics?"
       },
       "tags": [
-        "category:science",
-        "animal:birds",
-        "animal:animals",
-        "animal:animal-behaviour"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "These tiny nectar-feeders can hover in place while drinking from flowers.",
-      "explanation": "Hummingbirds have small, weak legs suited to gripping branches, while their wings provide their remarkable flight.",
-      "sources": {
-        "urls": [
-          "https://hummingbirds.vetmed.ucdavis.edu/information/facts#:~:text=Hummingbirds%E2%80%99%20legs%20and%20feet,for%20perching%2C%20not%20walking"
-        ],
-        "checkedAt": "2026-11-20T16:28:26.317Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "65056e977a97013de78b5319",
-      "correctAnswer": "3",
-      "incorrectAnswers": [
-        "2",
-        "4",
-        "0"
-      ],
-      "question": {
-        "text": "How many horns did a triceratops have?"
-      },
-      "tags": [
-        "category:science",
-        "animal:dinosaurs",
-        "science:palaeontology",
-        "science:biology",
-        "science:numbers"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "A pair of long brow horns sits above a shorter horn on its snout.",
-      "explanation": "Triceratops had two large horns above its eyes and a smaller horn on its nose; its name means “three-horned face.”",
-      "sources": {
-        "urls": [
-          "https://www.nhm.ac.uk/discover/dino-directory/triceratops.html#:~:text=With%20its%20three%20horns%2C,of%20any%20land%20animal"
-        ],
-        "checkedAt": "2026-11-20T14:37:41.027Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "625740579da29df7b05f73d6",
-      "correctAnswer": "The Elephant Man",
-      "incorrectAnswers": [
-        "Vertigo",
-        "Back to the Future",
-        "Mr. Smith Goes to Washington"
-      ],
-      "question": {
-        "text": "Name the movie that matches the following plot summary: 'A surgeon rescues a disfigured man who is mistreated while scraping a living as a side-show freak.'"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:film-plots"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "David Lynch directed this biographical drama, with John Hurt portraying the disfigured sideshow performer.",
-      "explanation": "The Elephant Man is based on Joseph Merrick, a Victorian Englishman whose severe deformities led to his exploitation in traveling exhibitions.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T13:12:52.173Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "6398957e5c9a75021f31045b",
-      "correctAnswer": "Haitian Revolution",
-      "incorrectAnswers": [
-        "Liberian Revolution",
-        "American Revolution",
-        "French Revolution"
-      ],
-      "question": {
-        "text": "What was the name of the major uprising led by Toussaint L'Ouverture in the 18th century?"
-      },
-      "tags": [
-        "category:history",
-        "category:society-and-culture",
-        "era:18th-century",
-        "event:revolutions",
-        "event:decolonisation",
-        "place:haiti",
-        "place:north-america",
-        "place:americas",
-        "place:latin-america",
-        "place:caribbean"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It ended with the creation of the first independent Black-led nation in the Americas.",
-      "explanation": "The Haitian Revolution ended French colonial rule in Saint-Domingue and established Haiti as an independent nation.",
-      "sources": {
-        "urls": [
-          "https://nmaahc.si.edu/latinx/toussaint-louverture#:~:text=Toussaint%20Louverture%20(ca.%201743%E2%80%931803),of%20the%20Haitian%20Revolution"
-        ],
-        "checkedAt": "2026-11-19T16:23:07.678Z"
-      }
-    },
-    {
-      "category": "film_and_tv",
-      "id": "62573fc99da29df7b05f73ac",
-      "correctAnswer": "An insane American general orders a bombing attack on the Soviet Union.",
-      "incorrectAnswers": [
-        "24 hours in the lives of three young men the day after a violent riot.",
-        "A noble family becomes embroiled in a war for control over the galaxy's most valuable asset.",
-        "A naive youth leader is appointed to fill a vacancy in the U.S. Senate."
-      ],
-      "question": {
-        "text": "What is the plot of the movie Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb?"
-      },
-      "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:comedy",
-        "topic:war-films",
-        "topic:military",
-        "event:cold-war",
-        "topic:classic-hollywood",
-        "era:1960s",
+        "category:sport-and-leisure",
+        "sport:gymnastics",
+        "sport:olympic-games",
+        "sport:sports",
+        "person:sportspeople",
+        "era:1980s",
         "era:20th-century"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Stanley Kubrick’s dark satire turns Cold War nuclear brinkmanship into a crisis of military command.",
-      "explanation": "An insane American general orders a bombing attack on the Soviet Union, turning military miscommunication into a global nuclear crisis. Stanley Kubrick’s black comedy satirizes Cold War nuclear strategy.",
+      "hint": "A perfect 10 on vault helped make her a breakout star at the Los Angeles Games.",
+      "explanation": "Mary Lou Retton edged Romania’s Ecaterina Szabo by just 0.05 points in the all-around.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/Dr-Strangelove-or-How-I-Learned-to-Stop-Worrying-and-Love-the-Bomb#:~:text=Set%20at%20the%20height,against%20the%20Soviet%20Union"
+          "https://www.olympics.com/en/video/american-mary-lou-retton-claims-all-around-title#:~:text=At%20the%20Olympic%20Games,by%20just%200.05%20points"
         ],
-        "checkedAt": "2026-11-19T13:12:40.861Z"
+        "checkedAt": "2026-12-22T10:10:40.691Z"
       }
     },
     {
-      "category": "science",
-      "id": "6242cbaad543524f1b19c945",
-      "correctAnswer": "A pack",
+      "category": "arts_and_literature",
+      "id": "622a1c3a7cc59eab6f95138e",
+      "correctAnswer": "Harry Potter",
       "incorrectAnswers": [
-        "A kindle",
-        "A flight",
-        "A plump"
+        "Voyages Extraordinaires",
+        "Percy Jackson & the Olympians",
+        "Twilight"
       ],
       "question": {
-        "text": "What is the word for a group of wolves?"
+        "text": "In which book series does 'Gilderoy Lockhart' appear?"
       },
       "tags": [
-        "category:science",
-        "animal:animals",
-        "animal:mammals",
-        "topic:animal-terminology"
+        "category:arts-and-literature",
+        "topic:literature",
+        "topic:fictional-characters",
+        "topic:fantasy",
+        "topic:childrens-books",
+        "topic:young-adult-fiction",
+        "work:harry-potter"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "The same collective noun is commonly used for a group of dogs.",
-      "explanation": "A pack is often a family group, with offspring living alongside their parents.",
+      "hint": "The vain celebrity wizard teaches Defense Against the Dark Arts at Hogwarts.",
+      "explanation": "Gilderoy Lockhart appears in Harry Potter and is exposed as a fraud who took credit for other wizards’ achievements.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/animal/wolf"
+          "https://www.harrypotter.com/fact-file/characters-and-pets/gilderoy-lockhart#:~:text=A%20celebrity%20author%20who,charm%20and%20fantastic%20stories"
         ],
-        "checkedAt": "2026-11-19T11:49:50.360Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c347cc59eab6f94fb9a",
-      "correctAnswer": "\"Basket Case\" by Green Day",
-      "incorrectAnswers": [
-        "\"Hooked on a Feeling\" by B.J. Thomas",
-        "\"American Pie\" by Don McLean",
-        "\"Gangsta's Paradise\" by Coolio feat. L.V."
-      ],
-      "question": {
-        "text": "Which song begins with the lyrics: \"Do you have the time to listen to me whine...\"?"
-      },
-      "tags": [
-        "category:music",
-        "music:song-lyrics",
-        "music:punk-and-new-wave",
-        "music:indie-and-alternative"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This anxious punk-rock hit appears on the album Dookie.",
-      "explanation": "Green Day released “Basket Case” as a single from Dookie. Billie Joe Armstrong has said the song draws on his experiences with anxiety.",
-      "sources": {
-        "urls": [
-          "https://www.soundonsound.com/techniques/classic-tracks-green-day-basket-case#:~:text=%22Do%20you%20have%20the,their%20song%20'Basket%20Case'"
-        ],
-        "checkedAt": "2026-11-18T10:19:29.376Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "622a1c367cc59eab6f950391",
-      "correctAnswer": "Robert E. Lee",
-      "incorrectAnswers": [
-        "Ulysses S. Grant",
-        "George Armstrong Custer",
-        "William Tecumseh Sherman"
-      ],
-      "question": {
-        "text": "Which general commanded the Confederate Army of Northern Virginia for most of the American Civil War?"
-      },
-      "tags": [
-        "category:history",
-        "event:american-civil-war",
-        "person:military-leaders",
-        "topic:american-history",
-        "topic:military",
-        "place:united-states",
-        "place:north-america",
-        "place:americas",
-        "place:us-south",
-        "era:19th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "His father was the Revolutionary War cavalry officer nicknamed “Light-Horse Harry.”",
-      "explanation": "Robert E. Lee surrendered the Army of Northern Virginia to Ulysses S. Grant at Appomattox Court House in 1865.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/Robert-E-Lee"
-        ],
-        "checkedAt": "2026-11-18T15:46:09.115Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "648888d65dba6c873ef6509d",
-      "correctAnswer": "The Spice Girls",
-      "incorrectAnswers": [
-        "Backstreet Boys",
-        "NSYNC",
-        "Destiny's Child"
-      ],
-      "question": {
-        "text": "Who had their first U.S. number one hit with the song \"Wannabe\" in 1997?"
-      },
-      "tags": [
-        "category:music",
-        "era:1990s",
-        "era:20th-century",
-        "music:spice-girls",
-        "music:charts",
-        "music:pop"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This British quintet launched its international career with a cheeky debut single.",
-      "explanation": "The Spice Girls were a British quintet, and “Wannabe” was their debut single; it topped the U.S. Billboard Hot 100 in 1997.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T22:21:12.294Z"
-      }
-    },
-    {
-      "category": "music",
-      "id": "622a1c357cc59eab6f94ff64",
-      "correctAnswer": "Queen",
-      "incorrectAnswers": [
-        "Feeder",
-        "The Clash",
-        "Pink Floyd"
-      ],
-      "question": {
-        "text": "Which British rock band released the single 'Another One Bites the Dust'?"
-      },
-      "tags": [
-        "category:music",
-        "music:queen",
-        "music:rock"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The same band recorded Bohemian Rhapsody and featured Freddie Mercury on vocals.",
-      "explanation": "Queen bassist John Deacon wrote the song, which appeared on the 1980 album The Game.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=The_Game_%28Queen_album%29&oldid=1382574244"
-        ],
-        "checkedAt": "2026-11-18T14:41:53.868Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "622a1c3d7cc59eab6f951b8d",
-      "correctAnswer": "China",
-      "incorrectAnswers": [
-        "India",
-        "The USSR",
-        "The USA"
-      ],
-      "question": {
-        "text": "Which country invaded Tibet in 1950?"
-      },
-      "tags": [
-        "category:history",
-        "place:china",
-        "place:asia",
-        "place:east-asia",
-        "era:1950s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The newly established communist government across Tibet’s eastern frontier sent troops into the region.",
-      "explanation": "The People's Liberation Army entered Tibet in 1950, beginning the process that brought the region under the control of the newly founded People's Republic.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T00:33:37.701Z"
+        "checkedAt": "2026-11-19T00:31:09.599Z"
       }
     },
     {
       "category": "film_and_tv",
-      "id": "64e6fd220b79e5bedd55c842",
-      "correctAnswer": "Danny DeVito",
+      "id": "625698609da29df7b05f7283",
+      "correctAnswer": "Don Cheadle",
       "incorrectAnswers": [
-        "Robert De Niro",
-        "Al Pacino",
-        "Joe Pesci"
+        "Josh Brolin",
+        "Paul Bettany",
+        "Vin Diesel"
       ],
       "question": {
-        "text": "Who played the character Louie De Palma in the past and now plays Frank Reynolds on \"It's Always Sunny in Philadelphia\"?"
+        "text": "The role of James \"Rhodey\" Rhodes in the Marvel Cinematic Universe is played by which actor?"
       },
       "tags": [
         "category:film-and-tv",
-        "category:society-and-culture",
         "person:actors",
-        "topic:television",
-        "topic:sitcoms"
+        "work:marvel",
+        "work:marvel-cinematic-universe",
+        "topic:film",
+        "topic:superheroes"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Louie De Palma was the sharp-tongued dispatcher on the sitcom Taxi.",
-      "explanation": "Danny DeVito also directed and starred as Matilda's father in the 1996 film Matilda.",
+      "hint": "He played Basher Tarr in the Ocean's heist films.",
+      "explanation": "Don Cheadle took over the role after Terrence Howard appeared as Rhodey in the first Iron Man film.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/biography/Danny-DeVito"
+          "https://en.wikipedia.org/w/index.php?title=Avengers%3A_Endgame&oldid=1386446912#:~:text=Don%20Cheadle%20as%20James,Rhodes%20%2F%20War%20Machine"
         ],
-        "checkedAt": "2026-11-20T14:35:48.848Z"
+        "checkedAt": "2026-11-19T11:52:09.074Z"
       }
     },
     {
       "category": "history",
-      "id": "622a1c3b7cc59eab6f951760",
-      "correctAnswer": "Jefferson",
+      "id": "622a1c367cc59eab6f950387",
+      "correctAnswer": "Lady Godiva",
       "incorrectAnswers": [
-        "Washington",
-        "Lincoln",
-        "Franklin"
+        "Lady Jane Grey",
+        "Lady Hamilton",
+        "Lady Macbeth"
       ],
       "question": {
-        "text": "Which president was responsible for the Louisiana Purchase?"
+        "text": "Who is famous for historically riding naked on horseback through Coventry, England?"
       },
       "tags": [
         "category:history",
         "category:society-and-culture",
-        "topic:american-history",
-        "topic:politics",
-        "topic:us-politics",
-        "person:us-presidents",
-        "place:united-states",
-        "place:north-america",
-        "place:americas",
-        "era:19th-century"
+        "place:cities",
+        "place:england",
+        "place:united-kingdom",
+        "place:europe",
+        "place:british-isles",
+        "topic:folklore-and-legends",
+        "topic:british-history"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "He was the principal author of the Declaration of Independence and later served as the third U.S. president.",
-      "explanation": "Thomas Jefferson's administration acquired the Louisiana Territory from France, adding vast lands west of the Mississippi River.",
+      "hint": "A medieval legend links the ride to her plea for her husband to lower taxes on Coventry's people.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/biography/Thomas-Jefferson"
+          "https://en.wikipedia.org/w/index.php?title=Lady_Godiva&oldid=1386303743#:~:text=She%20is%20mainly%20remembered,imposed%20on%20his%20tenants"
         ],
-        "checkedAt": "2026-11-19T00:31:56.202Z"
+        "checkedAt": "2026-11-18T15:46:06.421Z"
       }
     },
     {
-      "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94f949",
-      "correctAnswer": "Scarface",
+      "category": "science",
+      "id": "622a1c377cc59eab6f950539",
+      "correctAnswer": "The fetus",
       "incorrectAnswers": [
-        "The Night of the Hunter",
-        "The Manchurian Candidate",
-        "Casablanca"
+        "The future",
+        "Feet",
+        "Fetishes"
       ],
       "question": {
-        "text": "Which film contains the character 'Tony Montana'?"
+        "text": "What is Fetology the study of?"
       },
       "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:fictional-characters"
+        "category:science",
+        "science:biology",
+        "science:human-body",
+        "topic:ologies-and-phobias"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Al Pacino plays this Cuban immigrant who rises through Miami’s drug trade.",
-      "explanation": "Scarface (1983) is a loose remake of the 1932 film of the same name, shifting the story from Chicago to Miami.",
+      "hint": "It focuses on development during pregnancy, before birth.",
+      "explanation": "The fetus is the developing human during the later part of prenatal development; the earlier stage is called the embryo.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/Scarface"
+          "https://www.merriam-webster.com/dictionary/fetology"
         ],
-        "checkedAt": "2026-11-18T08:40:01.838Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "627164211ba117625baac949",
-      "correctAnswer": "Brazil",
-      "incorrectAnswers": [
-        "Costa Rica",
-        "France",
-        "Italy"
-      ],
-      "question": {
-        "text": "In which country is cachaca a popular drink?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "category:geography",
-        "food:drinks",
-        "food:alcoholic-drinks",
-        "food:spirits",
-        "food:world-cuisine",
-        "place:brazil",
-        "place:south-america",
-        "place:americas",
-        "place:latin-america"
-      ],
-      "type": "text_choice",
-      "difficulty": "medium",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The caipirinha, a famous lime cocktail from its home country, is made with it.",
-      "explanation": "Brazilian cachaça is distilled from fermented sugarcane juice and is the traditional spirit in a caipirinha.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T14:24:46.511Z"
+        "checkedAt": "2026-11-18T16:59:25.487Z"
       }
     },
     {
       "category": "society_and_culture",
-      "id": "65056f707a97013de78b5449",
-      "correctAnswer": "Mahdavism",
+      "id": "649b45ba828109028d236238",
+      "correctAnswer": "Cain",
       "incorrectAnswers": [
-        "Roman Catholicism",
-        "Eastern Orthodoxy",
-        "Protestantism"
+        "Goliath",
+        "Jonathan",
+        "Methuselah"
       ],
       "question": {
-        "text": "Which of these is not a branch of Christianity?"
+        "text": "In the bible, who murdered his own brother?"
       },
       "tags": [
         "category:society-and-culture",
-        "topic:religion",
         "topic:christianity",
-        "topic:islam"
+        "topic:judaism",
+        "topic:religion",
+        "work:the-bible"
       ],
       "type": "text_choice",
       "difficulty": "medium",
       "regions": [],
       "isNiche": false,
-      "hint": "Its roots are in Islamic beliefs about a future redeemer, not in Christian church traditions.",
-      "explanation": "Mahdavism is an Islamic movement centered on belief in a messianic figure, rather than a Christian denomination.",
+      "hint": "His brother Abel was a shepherd, while he worked the soil.",
+      "explanation": "Genesis identifies Cain's victim as Abel; their story is traditionally regarded as the Bible's first murder.",
+      "sources": {
+        "urls": [
+          "https://www.biblegateway.com/passage/?search=Genesis+4%3A8&version=NIV#:~:text=Cain%20attacked%20his%20brother%20Abel%20and%20killed%20him"
+        ],
+        "checkedAt": "2026-11-20T10:30:02.191Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c367cc59eab6f9501ff",
+      "correctAnswer": "Tim Burton",
+      "incorrectAnswers": [
+        "Steven Spielberg",
+        "Woody Allen",
+        "Martin Scorsese"
+      ],
+      "question": {
+        "text": "Which director directed Batman?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "person:film-directors",
+        "topic:film",
+        "topic:superheroes",
+        "topic:adaptations",
+        "work:batman",
+        "work:dc-comics"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The director also made Beetlejuice and Edward Scissorhands.",
+      "explanation": "Tim Burton directed the 1989 Batman film starring Michael Keaton, then returned for Batman Returns.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Batman_%281989_film%29&oldid=1384573008#:~:text=Batman%20is%20a%201989,Hamm%20and%20Warren%20Skaaren"
+        ],
+        "checkedAt": "2026-11-18T15:44:33.367Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c357cc59eab6f94ff5b",
+      "correctAnswer": "Bob Dylan",
+      "incorrectAnswers": [
+        "Neil Young",
+        "Tom Petty",
+        "Bruce Springsteen"
+      ],
+      "question": {
+        "text": "Which American musician released the album 'Blonde on Blonde'?"
+      },
+      "tags": [
+        "category:music",
+        "music:bob-dylan",
+        "music:albums",
+        "music:folk"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The songwriter behind “Like a Rolling Stone” also recorded this album.",
+      "explanation": "Bob Dylan’s 1966 album is widely regarded as one of rock’s first double albums and includes “Rainy Day Women #12 & 35.”",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Blonde_on_Blonde&oldid=1381994770#:~:text=Blonde%20on%20Blonde%20is,1966%2C%20by%20Columbia%20Records"
+        ],
+        "checkedAt": "2026-11-18T14:41:52.178Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "622a1c357cc59eab6f94ff7e",
+      "correctAnswer": "Hanoi",
+      "incorrectAnswers": [
+        "Ho Chi Minh City",
+        "Huế",
+        "Da Nang"
+      ],
+      "question": {
+        "text": "What is the capital of Vietnam?"
+      },
+      "tags": [
+        "category:geography",
+        "place:capital-cities",
+        "place:vietnam",
+        "place:asia",
+        "place:southeast-asia"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It is in northern Vietnam, while the country's largest city is far to the south.",
+      "explanation": "Hanoi is Vietnam's political capital, while Ho Chi Minh City is the country's largest city.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Hanoi&oldid=1385770334#:~:text=Hanoi%20(%20ha%2DNOY%3B%20Vietnamese%3A,centrally%2Dgoverned%20city%20of%20Vietnam"
+        ],
+        "checkedAt": "2026-11-18T14:41:59.631Z"
+      }
+    },
+    {
+      "category": "history",
+      "id": "622a1c3c7cc59eab6f9517a4",
+      "correctAnswer": "Houston",
+      "incorrectAnswers": [
+        "Austin",
+        "Dallas",
+        "Atlanta"
+      ],
+      "question": {
+        "text": "Which geographical location was the first word spoken on the moon?"
+      },
+      "tags": [
+        "category:geography",
+        "category:history",
+        "category:science",
+        "event:moon-landings",
+        "place:cities",
+        "place:texas",
+        "place:united-states",
+        "place:north-america",
+        "place:americas",
+        "place:us-south",
+        "science:space-exploration"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The astronaut was addressing the Texas city where NASA's Mission Control was based.",
+      "explanation": "After the lunar module touched down, Neil Armstrong's radio message began, “Houston, Tranquility Base here. The Eagle has landed.”",
       "sources": {
         "urls": [],
-        "checkedAt": "2026-11-20T16:27:17.329Z"
+        "checkedAt": "2026-11-19T00:32:02.844Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "622a1c357cc59eab6f94ff83",
+      "correctAnswer": "Austin",
+      "incorrectAnswers": [
+        "Boston",
+        "Dallas",
+        "Houston"
+      ],
+      "question": {
+        "text": "What is the capital of Texas?"
+      },
+      "tags": [
+        "category:geography",
+        "place:cities",
+        "place:texas",
+        "place:united-states",
+        "place:us-states",
+        "place:north-america",
+        "place:americas",
+        "place:us-south"
+      ],
+      "type": "text_choice",
+      "difficulty": "medium",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The state government sits in this central Texas city, known for its live-music scene.",
+      "explanation": "Austin is also known for its live-music scene and the annual South by Southwest festival.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Austin%2C_Texas&oldid=1386036567#:~:text=Austin%20(%20AW%2Dstin)%20is,U.S.%20state%20of%20Texas"
+        ],
+        "checkedAt": "2026-11-18T14:42:00.646Z"
       }
     }
   ]
