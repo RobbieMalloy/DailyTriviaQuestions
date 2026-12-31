@@ -1,214 +1,267 @@
 {
-  "gameDate": "2026-12-30",
+  "gameDate": "2026-12-31",
   "difficulty": "hard",
   "results": [
     {
-      "category": "food_and_drink",
-      "id": "6271642b1ba117625baac94c",
-      "correctAnswer": "Peru",
+      "category": "arts_and_literature",
+      "id": "622a1c397cc59eab6f950f4b",
+      "correctAnswer": "Jules Verne",
       "incorrectAnswers": [
-        "Cambodia",
-        "Denmark",
-        "Finland"
+        "Victor Hugo",
+        "Alphonse Daudet",
+        "Edgar Rice Burroughs"
       ],
       "question": {
-        "text": "In which country is pisco a popular drink?"
+        "text": "Which author wrote 'From the Earth to the Moon'?"
+      },
+      "tags": [
+        "category:arts-and-literature",
+        "topic:literature",
+        "topic:science-fiction",
+        "topic:classic-literature",
+        "topic:french-literature",
+        "person:authors",
+        "person:jules-verne"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The French novelist also sent Captain Nemo on a journey beneath the sea.",
+      "explanation": "Jules Verne published the novel in 1865, imagining a crew launched toward the Moon by an enormous cannon.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/Jules-Verne#:~:text=Jules%20Verne%20is%20famous,Under%20the%20Sea%20(1869%E2%80%9370)"
+        ],
+        "checkedAt": "2026-11-18T22:27:33.800Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c377cc59eab6f950786",
+      "correctAnswer": "Ben Affleck",
+      "incorrectAnswers": [
+        "Keanu Reeves",
+        "Donald Sutherland",
+        "Christian Bale"
+      ],
+      "question": {
+        "text": "Which actor played the role of Batman in Batman v Superman: Dawn of Justice and Justice League?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "person:actors",
+        "topic:superheroes",
+        "work:batman",
+        "work:dc-comics"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He also co-wrote and starred in Good Will Hunting with Matt Damon.",
+      "explanation": "Ben Affleck had already played a comic-book hero, Daredevil, in the 2003 film of the same name.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Ben_Affleck&oldid=1385754453#:~:text=Affleck%20then%20starred%20in,DC%20Extended%20Universe%20(2016%E2%80%932023)"
+        ],
+        "checkedAt": "2026-11-18T17:00:26.180Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "624ab09f348a461bfc670689",
+      "correctAnswer": "Africa",
+      "incorrectAnswers": [
+        "Central Asia",
+        "Southeast Asia",
+        "North America"
+      ],
+      "question": {
+        "text": "Where in the world are watermelons originally from?"
       },
       "tags": [
         "category:food-and-drink",
         "category:geography",
-        "food:drinks",
-        "food:alcoholic-drinks",
-        "food:spirits",
-        "food:world-cuisine",
-        "place:peru",
-        "place:south-america",
-        "place:americas",
-        "place:latin-america",
-        "place:andes"
+        "food:fruit",
+        "place:africa"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Its namesake sour cocktail is a national favorite in the South American country whose capital is Lima.",
-      "explanation": "Peru is closely associated with pisco, a grape brandy often served in the Pisco Sour cocktail.",
+      "hint": "Their origins trace to the continent that includes the Sahara Desert.",
+      "explanation": "Watermelons have been cultivated in Africa for thousands of years, and seeds and images of the fruit have been found in ancient Egyptian tombs.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T14:24:47.560Z"
+        "urls": [
+          "https://www.britannica.com/plant/watermelon#:~:text=Watermelon%20(Citrullus%20lanatus)%2C%20succulent,cultivated%20around%20the%20world"
+        ],
+        "checkedAt": "2026-11-19T11:50:46.357Z"
       }
     },
     {
-      "category": "arts_and_literature",
-      "id": "63afff982d1dcedfbb654568",
-      "correctAnswer": "The Tempest",
+      "category": "general_knowledge",
+      "id": "622a1c3d7cc59eab6f951c61",
+      "correctAnswer": "Mortimer",
       "incorrectAnswers": [
-        "Othello",
-        "A Midsummer Night's Dream",
-        "Romeo and Juliet"
+        "Montgomery",
+        "Marvin",
+        "Murray"
       ],
       "question": {
-        "text": "In which of Shakespeare's plays does the character 'Prospero' appear?"
+        "text": "What name did Walt Disney originally want to give Mickey Mouse?"
       },
       "tags": [
-        "category:arts-and-literature",
-        "person:william-shakespeare",
-        "topic:british-literature",
-        "topic:classic-literature",
+        "category:general-knowledge",
+        "category:society-and-culture",
+        "person:walt-disney",
+        "org:disney",
         "topic:fictional-characters",
-        "topic:literature",
-        "topic:theatre"
+        "topic:pop-culture"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "A magician exiled from Milan uses his powers on a remote island.",
-      "explanation": "Prospero is an exiled Duke of Milan who uses magic to shape events on the island.",
+      "hint": "His wife thought the original name sounded too pompous.",
+      "explanation": "Walt Disney said he planned to call the mouse Mortimer, but his wife Lillian suggested Mickey.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/The-Tempest#:~:text=The%20play%20opens%20with,his%20usurping%20brother%2C%20Antonio"
+          "https://www.britannica.com/topic/Mickey-Mouse"
         ],
-        "checkedAt": "2026-11-19T16:24:36.101Z"
+        "checkedAt": "2026-11-19T08:10:17.764Z"
+      }
+    },
+    {
+      "category": "geography",
+      "id": "6610278f5b813cab24c99f53",
+      "correctAnswer": "Mount Ararat",
+      "incorrectAnswers": [
+        "Mount Erciyes",
+        "Mount Uludağ",
+        "Mount Tahtalı"
+      ],
+      "question": {
+        "text": "Which mountain is the highest peak in Turkey and is considered a national symbol?"
+      },
+      "tags": [
+        "category:geography",
+        "category:society-and-culture",
+        "place:turkey",
+        "place:asia",
+        "place:middle-east",
+        "place:mountains",
+        "topic:national-symbols"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Tradition links this peak with the resting place of Noah’s Ark.",
+      "explanation": "Mount Ararat is a dormant volcano with two main peaks, known as Greater Ararat and Little Ararat.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-20T16:28:42.381Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "622a1c357cc59eab6f94fd32",
+      "correctAnswer": "Gottfried Wilhelm Leibniz",
+      "incorrectAnswers": [
+        "Thomas Hobbes",
+        "Denis Diderot",
+        "Ludwig Wittgenstein"
+      ],
+      "question": {
+        "text": "Which philosopher famously said 'We live in the best of all possible worlds'?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "category:history",
+        "person:philosophers",
+        "topic:philosophy",
+        "topic:famous-quotes"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Voltaire satirized this philosopher’s optimistic worldview in Candide.",
+      "explanation": "Leibniz argued that a perfect God would choose the best possible world; Voltaire mocked that optimism in Candide.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/best-of-all-possible-worlds#:~:text=Leibniz%E2%80%99s%20argument%20for%20the,of%20all%20possible%20worlds"
+        ],
+        "checkedAt": "2026-11-18T13:26:53.206Z"
       }
     },
     {
       "category": "music",
-      "id": "622a1c357cc59eab6f94ffc9",
-      "correctAnswer": "Blondie",
+      "id": "622a1c397cc59eab6f950c94",
+      "correctAnswer": "The Rolling Stones",
       "incorrectAnswers": [
-        "Talking Heads",
-        "The Pretenders",
-        "The Ramones"
+        "McFly",
+        "Delirious?",
+        "Depeche Mode"
       ],
       "question": {
-        "text": "Which band released the albums 'Plastic Letters' and 'Parallel Lines'?"
+        "text": "Which English rock band released the studio album 'Goats Head Soup'?"
       },
       "tags": [
         "category:music",
-        "music:albums",
-        "music:musicians",
-        "music:punk-and-new-wave"
+        "music:rock",
+        "music:the-rolling-stones",
+        "music:albums"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Fronted by Debbie Harry, this New York band helped bring new wave into the pop mainstream.",
-      "explanation": "Blondie's 'Parallel Lines' includes 'Heart of Glass,' a hit that blended disco with the band's new wave sound.",
+      "hint": "Mick Jagger and Keith Richards are its best-known members.",
+      "explanation": "The Rolling Stones’ 1973 album includes “Angie,” which became one of the band’s best-known ballads.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Blondie_%28band%29&oldid=1385847711"
+          "https://rollingstones.com/goatsheadsoup2020#:~:text=Goats%20Head%20Soup%20was,from%20the%20Rolling%20Stones"
         ],
-        "checkedAt": "2026-11-18T14:42:10.499Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "622a1c367cc59eab6f95029d",
-      "correctAnswer": "Aguardente",
-      "incorrectAnswers": [
-        "Grappa",
-        "Schnapps",
-        "Marc"
-      ],
-      "question": {
-        "text": "What spirit is used in fortifying red wine to create port?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "food:alcoholic-drinks",
-        "food:drinks",
-        "food:spirits",
-        "food:wine"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Portugal's traditional grape spirit is added before fermentation has finished.",
-      "explanation": "Aguardente is added partway through fermentation; its alcohol stops yeast activity, leaving port with some of the grapes' natural sugars.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Port_wine&oldid=1384891691"
-        ],
-        "checkedAt": "2026-11-18T15:45:12.269Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "6398984a5c9a75021f310473",
-      "correctAnswer": "Operation Husky",
-      "incorrectAnswers": [
-        "Operation Overlord",
-        "Operation Barbarossa",
-        "Operation Market Garden"
-      ],
-      "question": {
-        "text": "What was the name of the Allied invasion of Sicily in 1943?"
-      },
-      "tags": [
-        "category:history",
-        "event:world-war-ii",
-        "topic:military",
-        "place:italy",
-        "place:europe",
-        "place:southern-europe",
-        "place:mediterranean",
-        "era:1940s",
-        "era:20th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Its codename is also the name of a thick-coated northern sled dog.",
-      "explanation": "Operation Husky began in July 1943; the Allies’ capture of Sicily helped lead to Italy’s armistice later that year.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Allied_invasion_of_Sicily&oldid=1384325224#:~:text=The%20Allied%20invasion%20of,from%20the%20Axis%20forces"
-        ],
-        "checkedAt": "2026-11-19T16:23:12.186Z"
-      }
-    },
-    {
-      "category": "history",
-      "id": "622a1c347cc59eab6f94f9e4",
-      "correctAnswer": "Franklin Pierce",
-      "incorrectAnswers": [
-        "James Buchanan",
-        "John F. Kennedy",
-        "Jimmy Carter"
-      ],
-      "question": {
-        "text": "Who was the 14th president of the USA, in term during the period 1853–1857?"
-      },
-      "tags": [
-        "category:history",
-        "category:society-and-culture",
-        "person:us-presidents",
-        "topic:american-history",
-        "place:united-states",
-        "place:north-america",
-        "place:americas",
-        "era:19th-century"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He was a New Hampshire-born Democrat, the only U.S. president from that state.",
-      "explanation": "Franklin Pierce’s presidency saw the Kansas–Nebraska Act intensify conflict over the expansion of slavery.",
-      "sources": {
-        "urls": [
-          "https://www.whitehouse.gov/about-the-white-house/presidents/franklin-pierce#:~:text=Franklin%20Pierce%20became%2014th,of%20apparent%20tranquility%20(1853%2D1857)"
-        ],
-        "checkedAt": "2026-11-18T08:59:36.884Z"
+        "checkedAt": "2026-11-18T18:09:57.190Z"
       }
     },
     {
       "category": "music",
-      "id": "622a1c387cc59eab6f950ba6",
+      "id": "622a1c357cc59eab6f94fd5e",
+      "correctAnswer": "He notices a policeman",
+      "incorrectAnswers": [
+        "He slips and falls",
+        "He sees a pretty girl",
+        "He notices his shoelace is untied"
+      ],
+      "question": {
+        "text": "In 'Singin' in the Rain', why does Gene Kelly suddenly stop during the title routine?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "category:music",
+        "topic:film",
+        "topic:dance",
+        "music:musicals",
+        "topic:classic-hollywood"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The carefree dance is interrupted when he becomes aware of a uniformed figure nearby.",
+      "explanation": "The passing patrolman brings a touch of ordinary street life into Kelly’s exuberant fantasy of dancing in the rain.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-18T13:28:36.946Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c387cc59eab6f950ba9",
       "correctAnswer": "One Direction",
       "incorrectAnswers": [
         "Take That",
@@ -216,10 +269,11 @@
         "The Wanted"
       ],
       "question": {
-        "text": "Which English-Irish boy band released the song 'One Way or Another (Teenage Kicks)'?"
+        "text": "Which English-Irish boy band released the studio album 'Take Me Home'?"
       },
       "tags": [
         "category:music",
+        "music:albums",
         "music:boy-bands-and-girl-groups",
         "music:musicians",
         "music:pop"
@@ -228,122 +282,190 @@
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The group formed on The X Factor and included Harry Styles and Niall Horan.",
-      "explanation": "One Direction combined Blondie's “One Way or Another” with The Undertones' “Teenage Kicks” for a Comic Relief charity single.",
+      "hint": "Its members came together on the British talent show The X Factor.",
+      "explanation": "One Direction's second studio album, released in 2012, includes the singles “Live While We're Young” and “Little Things.”",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=One_Way_or_Another&oldid=1378553789#:~:text=a%20cover%20by%20British,Kicks%22)%20for%20Comic%20Relief"
+          "https://allmusic.com/album/take-me-home-mw0002418914#:~:text=Take%20Me%20Home%20One,Date%20November%2012%2C%202012"
         ],
-        "checkedAt": "2026-11-18T18:09:04.462Z"
+        "checkedAt": "2026-11-18T18:09:05.143Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "639c9db7929b90846f2fc9a3",
+      "correctAnswer": "Muharram",
+      "incorrectAnswers": [
+        "Ramadan",
+        "Shawwal",
+        "Jumada Al-Awwal"
+      ],
+      "question": {
+        "text": "What is the name of the first month of the year in the Islamic calendar?"
+      },
+      "tags": [
+        "category:society-and-culture",
+        "category:general-knowledge",
+        "topic:islam",
+        "topic:religion",
+        "topic:calendar-and-time"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It follows Dhu al-Hijjah, the month of the annual pilgrimage.",
+      "explanation": "Muharram is one of four sacred months in Islam. Its name is commonly understood to mean “forbidden,” reflecting a traditional prohibition on warfare during the month.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/topic/Muharram#:~:text=Muharram%2C%20in%20the%20Islamic,sacred%20time%20in%20Islam"
+        ],
+        "checkedAt": "2026-11-19T16:23:45.256Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c347cc59eab6f94fb2e",
+      "correctAnswer": "The King's Speech",
+      "incorrectAnswers": [
+        "Black Swan",
+        "The Fighter",
+        "Inception"
+      ],
+      "question": {
+        "text": "Which film won the Academy Award for Best Picture at the ceremony held in 2011?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "event:academy-awards",
+        "topic:awards-and-honours",
+        "topic:film",
+        "era:2010s",
+        "era:21st-century"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Other nominees that year included Black Swan and The Fighter.",
+      "explanation": "The King's Speech won Best Picture at the 83rd Academy Awards, held in 2011 and honoring films of 2010.",
+      "sources": {
+        "urls": [
+          "https://cbsnews.com/news/oscar-2011-the-kings-speech-reigns-as-best-picture#:~:text=%22The%20King's%20Speech%22%20was,at%20Sunday's%20Academy%20Awards"
+        ],
+        "checkedAt": "2026-11-18T10:16:43.204Z"
       }
     },
     {
       "category": "science",
-      "id": "650570387a97013de78b555c",
-      "correctAnswer": "Bud",
+      "id": "6242cb54d543524f1b19c923",
+      "correctAnswer": "An exaltation",
       "incorrectAnswers": [
-        "Leaf",
-        "Spore",
-        "Fruit"
+        "A run",
+        "A gaggle",
+        "A nest"
       ],
       "question": {
-        "text": "What is an undeveloped or embryonic shoot of a plant?"
+        "text": "What is the word for a group of larks?"
       },
       "tags": [
         "category:science",
-        "science:biology",
-        "science:botany"
+        "animal:animals",
+        "animal:birds",
+        "topic:animal-terminology",
+        "topic:language"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "It may open into a flower or grow into a leafy branch.",
-      "explanation": "A bud contains a growing point that can develop into leaves, stems, or flowers; many are protected by overlapping scales.",
+      "hint": "The collective noun comes from a word meaning to praise someone highly.",
+      "explanation": "An exaltation is the traditional collective noun for larks. The word also refers to a feeling of great joy.",
+      "sources": {
+        "urls": [
+          "https://www.merriam-webster.com/wordplay/a-drudge-of-lexicographers-presents-collective-nouns/an-exaltation-of-larks#:~:text=Fans%20of%20collective%20nouns,Lipton%20on%20collective%20nouns"
+        ],
+        "checkedAt": "2026-11-19T11:49:42.926Z"
+      }
+    },
+    {
+      "category": "film_and_tv",
+      "id": "622a1c347cc59eab6f94fc3a",
+      "correctAnswer": "\"Why don't you come up sometime and see me?\"",
+      "incorrectAnswers": [
+        "\"Yo, Adrian!\"",
+        "\"What’s the most you ever lost on a coin toss?\"",
+        "\"Frankly, my dear, I don't give a damn.\""
+      ],
+      "question": {
+        "text": "Which of these quotes is from the film 'She Done Him Wrong'?"
+      },
+      "tags": [
+        "category:film-and-tv",
+        "topic:film",
+        "topic:film-quotes",
+        "topic:classic-hollywood",
+        "era:1930s"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Mae West’s famously flirtatious screen persona is closely associated with this line.",
+      "explanation": "“Why don't you come up sometime and see me?” is one of Mae West’s best-known screen lines. She Done Him Wrong was adapted from her Broadway play Diamond Lil, in which she also played Lady Lou.",
       "sources": {
         "urls": [],
-        "checkedAt": "2026-11-20T16:28:33.097Z"
+        "checkedAt": "2026-11-18T13:26:09.019Z"
       }
     },
     {
-      "category": "geography",
-      "id": "622a1c357cc59eab6f94ffda",
-      "correctAnswer": "El Salvador",
+      "category": "music",
+      "id": "625064ebe12f6dec240bdfd7",
+      "correctAnswer": "Blind Melon",
       "incorrectAnswers": [
-        "Honduras",
-        "Guatemala",
-        "Belize"
+        "Debby Boone",
+        "Meredith Brooks",
+        "Nick Gilder"
       ],
       "question": {
-        "text": "What is the smallest of the Central American countries?"
+        "text": "Who had a hit in 1993 with No Rain?"
       },
       "tags": [
-        "category:geography",
-        "place:central-america",
-        "place:north-america",
-        "place:americas",
-        "place:latin-america",
-        "topic:geographical-records"
+        "category:music",
+        "music:musicians",
+        "music:charts",
+        "music:one-hit-wonders",
+        "music:indie-and-alternative",
+        "era:1990s",
+        "era:20th-century"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "It is the only Central American country with a coastline solely on the Pacific.",
-      "explanation": "El Salvador is the smallest Central American country by area and the region’s most densely populated.",
+      "hint": "Their music video features a young dancer in a bee costume.",
+      "explanation": "Blind Melon's video featured the Bee Girl, played by Heather DeLoach, whose dance became closely associated with the song.",
       "sources": {
-        "urls": [
-          "https://britannica.com/facts/El-Salvador#:~:text=Although%20El%20Salvador%20is,the%20most%20densely%20populated"
-        ],
-        "checkedAt": "2026-11-18T14:42:13.547Z"
+        "urls": [],
+        "checkedAt": "2026-11-19T11:52:07.050Z"
       }
     },
     {
-      "category": "sport_and_leisure",
-      "id": "622a1c367cc59eab6f95008a",
-      "correctAnswer": "Mayfair",
+      "category": "food_and_drink",
+      "id": "624c606650d1a5e051325a58",
+      "correctAnswer": "Pastel De Choclo",
       "incorrectAnswers": [
-        "Park Lane",
-        "Trafalgar Square",
-        "Old Kent Road"
+        "Moules-Frites",
+        "Pelmeni",
+        "Dal Bhaath"
       ],
       "question": {
-        "text": "Which is the most expensive property on the standard British Monopoly board?"
+        "text": "Which of these dishes would you most expect to find in Chile?"
       },
       "tags": [
-        "category:sport-and-leisure",
-        "topic:board-games",
-        "topic:games-and-toys",
-        "work:monopoly"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This upmarket West End district is known for luxury hotels and exclusive shops.",
-      "explanation": "Mayfair takes its name from the May Fair once held in the area. On the British board, it shares the dark-blue set with Park Lane.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_London_Monopoly_locations&oldid=1379481434#:~:text=Mayfair%20remains%20the%20most%20expensive"
-        ],
-        "checkedAt": "2026-11-18T14:42:55.962Z"
-      }
-    },
-    {
-      "category": "geography",
-      "id": "6260304d4b176d54800e3d1b",
-      "correctAnswer": "Chile",
-      "incorrectAnswers": [
-        "Guatemala",
-        "Paraguay",
-        "Bahamas"
-      ],
-      "question": {
-        "text": "In which country is the city of Valparaíso?"
-      },
-      "tags": [
+        "category:food-and-drink",
         "category:geography",
-        "place:cities",
+        "food:world-cuisine",
         "place:chile",
         "place:south-america",
         "place:americas",
@@ -354,322 +476,156 @@
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "This colorful Pacific port lies west of Santiago, the capital.",
-      "explanation": "Chile’s major seaport, Valparaíso is known for its steep hills, colorful houses, and historic funiculars.",
+      "hint": "This traditional South American casserole is topped with a layer of sweet corn.",
+      "explanation": "Pastel de Choclo is a baked Chilean casserole often layered with beef, chicken, olives, and hard-boiled egg beneath its corn topping.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/place/Valparaiso-Chile#:~:text=Valpara%C3%ADso%2C%20city%2C%20capital%20of%20Valpara%C3%ADso%20regi%C3%B3n%2C%20central%20Chile"
+          "https://chile.travel/en/blog/four-typical-chilean-meals-to-enjoy-in-winter-2#:~:text=Pastel%20de%20choclo%20represents%20Chile%20very%20well"
         ],
-        "checkedAt": "2026-11-19T13:14:24.760Z"
+        "checkedAt": "2026-11-19T11:50:55.822Z"
       }
     },
     {
       "category": "science",
-      "id": "624335b6cfaae40c129614c4",
-      "correctAnswer": "A Bull",
+      "id": "6471bcf37206d7c314606f66",
+      "correctAnswer": "Suckers",
       "incorrectAnswers": [
-        "A Billy",
-        "A Cob",
-        "A Hob"
+        "Tentacles",
+        "Pads",
+        "Grippers"
       ],
       "question": {
-        "text": "What is the word for a male yak?"
+        "text": "What is the name of the organ used by an octopus to cling to surfaces?"
       },
       "tags": [
         "category:science",
-        "animal:animals",
-        "animal:mammals",
-        "animal:farm-animals",
-        "topic:animal-terminology"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The male yak uses the same livestock term as the male of domestic cattle.",
-      "explanation": "A bull yak is the male; yaks are shaggy bovines adapted to cold, high-altitude environments in Central Asia.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/science/What-Is-a-Female-Yak-Called#:~:text=Likewise%2C%20adult%20male%20yaks,called%20bulls%20in%20English"
-        ],
-        "checkedAt": "2026-11-19T11:50:27.142Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "622a1c357cc59eab6f94fd38",
-      "correctAnswer": "William of Ockham",
-      "incorrectAnswers": [
-        "Denis Diderot",
-        "Jean-Paul Sartre",
-        "Spinoza"
-      ],
-      "question": {
-        "text": "Which philosopher famously said 'Entities should not be multiplied unnecessarily'?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:history",
-        "topic:philosophy",
-        "topic:famous-quotes",
-        "person:philosophers"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The principle is commonly known by a razor named for its medieval English proponent.",
-      "explanation": "William of Ockham is associated with the principle commonly called Occam’s razor, a rule of thumb for avoiding unnecessary assumptions.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/topic/Occams-razor#:~:text=Occam%E2%80%99s%20razor%2C%20principle%20stated,be%20posited%20without%20necessity.%E2%80%9D"
-        ],
-        "checkedAt": "2026-11-18T13:26:55.275Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "622a1c357cc59eab6f94fd29",
-      "correctAnswer": "Seneca the Younger",
-      "incorrectAnswers": [
-        "Thomas Hobbes",
-        "Ludwig Wittgenstein",
-        "Socrates"
-      ],
-      "question": {
-        "text": "Which philosopher famously said 'Even while they teach, men learn'?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:history",
-        "topic:philosophy",
-        "topic:famous-quotes",
-        "person:philosophers",
-        "era:ancient-rome",
-        "era:ancient-world"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "This Roman Stoic philosopher served as a tutor to the emperor Nero.",
-      "explanation": "Seneca the Younger was a Roman statesman as well as a philosopher; his moral essays and letters remain among his best-known works.",
-      "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=Docendo_discimus&oldid=1345920526"
-        ],
-        "checkedAt": "2026-11-18T13:26:50.135Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "622a1c3e7cc59eab6f952238",
-      "correctAnswer": "Sagittarius",
-      "incorrectAnswers": [
-        "Scorpio",
-        "Virgo",
-        "Gemini"
-      ],
-      "question": {
-        "text": "In which constellation would you look to find the center of The Milky Way?"
-      },
-      "tags": [
-        "category:science",
-        "science:astronomy",
-        "science:stars-and-galaxies"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "The galaxy's central region lies near the Teapot asterism in this constellation.",
-      "explanation": "Sagittarius lies in the direction of the Milky Way's bright central bulge, though interstellar dust obscures the galactic center from visible-light view.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/place/Sagittarius-A-astronomy#:~:text=Sagittarius%20A*%20(Sgr%20A*)%2C,to%20four%20million%20Suns"
-        ],
-        "checkedAt": "2026-11-19T08:10:32.150Z"
-      }
-    },
-    {
-      "category": "general_knowledge",
-      "id": "622a1c3a7cc59eab6f95106b",
-      "correctAnswer": "X-rays",
-      "incorrectAnswers": [
-        "Radioactivity",
-        "The electron",
-        "Penicillin"
-      ],
-      "question": {
-        "text": "What did Wilhelm Roentgen discover in 1895?"
-      },
-      "tags": [
-        "category:general-knowledge",
-        "category:science",
-        "category:history",
-        "science:physics",
-        "science:light-and-sound",
-        "era:19th-century",
-        "person:scientists"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "His discovery made it possible to see bones inside the body without surgery.",
-      "explanation": "Wilhelm Roentgen’s first famous image using X-rays showed the bones and wedding ring in his wife’s hand.",
-      "sources": {
-        "urls": [
-          "https://www.britannica.com/biography/Wilhelm-Rontgen"
-        ],
-        "checkedAt": "2026-11-18T22:28:41.264Z"
-      }
-    },
-    {
-      "category": "food_and_drink",
-      "id": "624c608350d1a5e051325a60",
-      "correctAnswer": "Pollo muamba",
-      "incorrectAnswers": [
-        "Rösti",
-        "Plov",
-        "Pad Thai"
-      ],
-      "question": {
-        "text": "Which of these dishes would you most expect to find in Equatorial Guinea?"
-      },
-      "tags": [
-        "category:food-and-drink",
-        "category:geography",
-        "food:world-cuisine",
-        "place:africa",
-        "place:central-africa",
-        "place:sub-saharan-africa"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "It is a chicken stew made with palm nuts.",
-      "explanation": "Pollo muamba, chicken stewed in a palm-nut sauce, is regarded as Equatorial Guinea's national dish.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T11:50:57.841Z"
-      }
-    },
-    {
-      "category": "society_and_culture",
-      "id": "622a1c367cc59eab6f9500e7",
-      "correctAnswer": "Hathor",
-      "incorrectAnswers": [
-        "Isis",
-        "Set",
-        "Anubis"
-      ],
-      "question": {
-        "text": "Which ancient Egyptian goddess of love, music and motherhood was often depicted with cow horns?"
-      },
-      "tags": [
-        "category:society-and-culture",
-        "category:history",
-        "topic:egyptian-mythology",
-        "topic:mythology",
-        "era:ancient-egypt",
-        "era:ancient-world"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "Her name is traditionally interpreted as “House of Horus,” linking her to the sky god.",
-      "explanation": "Hathor was also worshiped as a sky goddess, and her major temple complex was at Dendera.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-01T00:00:00.000Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "65056f257a97013de78b53e0",
-      "correctAnswer": "Bees",
-      "incorrectAnswers": [
-        "Snails",
-        "Deer",
-        "Eels"
-      ],
-      "question": {
-        "text": "With what is an apiculturist concerned?"
-      },
-      "tags": [
-        "category:science",
-        "topic:occupations",
+        "science:biology",
         "animal:animals",
         "animal:invertebrates",
-        "animal:insects"
+        "animal:marine-life"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Apiculture includes tending hives and harvesting honey.",
-      "explanation": "Apiculture is the practice of keeping bees; the term comes from Latin apis, meaning bee.",
+      "hint": "Rows of these round structures line an octopus's arms and help it grip prey and rocks.",
+      "explanation": "Octopus suckers do more than hold on: they can also sense touch and chemicals in their surroundings.",
       "sources": {
         "urls": [
-          "https://www.merriam-webster.com/dictionary/apiculturist"
+          "https://www.britannica.com/animal/octopus-mollusk"
         ],
-        "checkedAt": "2026-11-20T16:26:44.474Z"
+        "checkedAt": "2026-11-19T20:35:49.853Z"
       }
     },
     {
-      "category": "film_and_tv",
-      "id": "624db9f2cd90beeca3531563",
-      "correctAnswer": "For Your Eyes Only",
+      "category": "science",
+      "id": "624437a0746187c5e7be9365",
+      "correctAnswer": "It is used as oscillators in radios, watches.",
       "incorrectAnswers": [
-        "On Her Majesty's Secret Service",
-        "Moonraker",
-        "Licence to Kill"
+        "It is used as an ingredient in the production of glass, bricks, and ceramics.",
+        "It is used to relieve pain.",
+        "It is used to manufacture dry wall."
       ],
       "question": {
-        "text": "Which James Bond theme song was performed by Sheena Easton?"
+        "text": "What is the chemical silicon dioxide often used for?"
       },
       "tags": [
-        "category:film-and-tv",
-        "category:music",
-        "work:james-bond",
-        "music:film-and-tv-music",
-        "music:musicians"
+        "category:science",
+        "science:chemical-compounds",
+        "science:chemistry",
+        "science:technology"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The song shares its title with the 1981 James Bond film starring Roger Moore.",
-      "explanation": "For Your Eyes Only was nominated for the Academy Award for Best Original Song.",
+      "hint": "Its piezoelectric crystals vibrate at precise frequencies, a property useful in electronic timing circuits.",
+      "explanation": "Crystalline silicon dioxide has piezoelectric properties: an electric field makes it vibrate steadily, helping regulate radio circuits and watches.",
       "sources": {
-        "urls": [
-          "https://en.wikipedia.org/w/index.php?title=For_Your_Eyes_Only_%28song%29&oldid=1378602023#:~:text=%22For%20Your%20Eyes%20Only%22,the%20accompanying%20soundtrack%20album"
-        ],
-        "checkedAt": "2026-11-19T11:51:16.979Z"
+        "urls": [],
+        "checkedAt": "2026-11-19T11:50:38.584Z"
       }
     },
     {
-      "category": "sport_and_leisure",
-      "id": "622a1c367cc59eab6f950032",
-      "correctAnswer": "Pete Sampras",
+      "category": "arts_and_literature",
+      "id": "64e652f80b79e5bedd5494b7",
+      "correctAnswer": "Wedgwood",
       "incorrectAnswers": [
-        "Andre Agassi",
-        "Boris Becker",
-        "Stefan Edberg"
+        "Lenox",
+        "Spode",
+        "Royal Doulton"
       ],
       "question": {
-        "text": "Who won the men's US Open tennis title in 1990 at the age of 19?"
+        "text": "Which pottery master, born in 1730, is known for creating simple yet elegant china cups for tea?"
       },
       "tags": [
-        "category:sport-and-leisure",
+        "category:arts-and-literature",
         "category:history",
-        "sport:tennis",
-        "sport:racket-sports",
-        "sport:sports",
-        "person:sportspeople",
+        "era:18th-century",
+        "person:artists",
+        "topic:art"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "His Queen's Ware earned the patronage of King George III's wife, Queen Charlotte.",
+      "explanation": "Josiah Wedgwood founded the English pottery business that became famous for blue jasperware, often decorated with white classical figures.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-12-04T10:09:09.683Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "622a1c397cc59eab6f950c53",
+      "correctAnswer": "Iron Maiden",
+      "incorrectAnswers": [
+        "Judas Priest",
+        "Motörhead",
+        "Saxon"
+      ],
+      "question": {
+        "text": "Which English heavy metal band released the song 'Aces High'?"
+      },
+      "tags": [
+        "category:music",
+        "music:musicians",
+        "music:heavy-metal"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "Their long-running mascot, a skeletal figure named Eddie, appears on many album covers.",
+      "explanation": "Iron Maiden included Aces High on its 1984 album Powerslave, whose cover depicts Eddie as an Egyptian pharaoh.",
+      "sources": {
+        "urls": [],
+        "checkedAt": "2026-11-18T18:09:44.808Z"
+      }
+    },
+    {
+      "category": "society_and_culture",
+      "id": "64a1c901c1e45722061c31ae",
+      "correctAnswer": "Canada",
+      "incorrectAnswers": [
+        "United States",
+        "United Kingdom",
+        "Australia"
+      ],
+      "question": {
+        "text": "Which country had its first female prime minister, Kim Campbell, serve in 1993?"
+      },
+      "tags": [
+        "category:geography",
+        "category:history",
+        "category:society-and-culture",
+        "place:canada",
+        "place:north-america",
+        "place:americas",
+        "topic:politics",
+        "topic:womens-history",
+        "topic:famous-firsts",
         "era:1990s",
         "era:20th-century"
       ],
@@ -677,301 +633,330 @@
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The teenage champion later became famous for his powerful serve and seven Wimbledon singles titles.",
-      "explanation": "Pete Sampras won his first Grand Slam singles title at the 1990 US Open and later won seven Wimbledon men's singles titles.",
+      "hint": "She took over from Brian Mulroney as leader of the Progressive Conservative Party.",
+      "explanation": "Canada’s Kim Campbell served for only 132 days before the Progressive Conservatives lost the 1993 federal election.",
       "sources": {
         "urls": [
-          "https://en.wikipedia.org/w/index.php?title=1990_US_Open_%E2%80%93_Men%27s_singles&oldid=1380940353#:~:text=Pete%20Sampras%20defeated%20Andre,the%201990%20US%20Open"
+          "https://www.canada.ca/en/women-gender-equality/commemorations-celebrations/women-impact/politics/kim-campbell.html#:~:text=Kim%20Campbell%20is%20a,%E2%80%93%20woman%20prime%20minister"
         ],
-        "checkedAt": "2026-11-18T14:42:30.154Z"
-      }
-    },
-    {
-      "category": "arts_and_literature",
-      "id": "65056ee57a97013de78b5386",
-      "correctAnswer": "Sandro Botticelli",
-      "incorrectAnswers": [
-        "Ivan Aivazovsky",
-        "Wassily Kandinsky",
-        "Leonid Pasternak"
-      ],
-      "question": {
-        "text": "Who was NOT a Russian painter?"
-      },
-      "tags": [
-        "category:arts-and-literature",
-        "category:history",
-        "era:renaissance",
-        "person:artists",
-        "place:russia",
-        "place:europe",
-        "place:eastern-europe",
-        "place:italy",
-        "place:southern-europe",
-        "topic:art",
-        "topic:art-movements",
-        "topic:renaissance-art"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "His Renaissance painting The Birth of Venus is among the best-known works of Italian art.",
-      "explanation": "Sandro Botticelli was an Italian Renaissance painter associated with Florence, unlike the three Russian painters named.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-20T16:26:18.653Z"
+        "checkedAt": "2026-11-20T10:30:24.010Z"
       }
     },
     {
       "category": "food_and_drink",
-      "id": "622a1c3b7cc59eab6f9515d3",
-      "correctAnswer": "Swiftlet",
+      "id": "624ab072c64ce21c11f06e9c",
+      "correctAnswer": "Central America",
       "incorrectAnswers": [
-        "Lark",
-        "Blackbird",
-        "Heron"
+        "India",
+        "Central Asia",
+        "Europe"
       ],
       "question": {
-        "text": "Birds' nest soup is made from the nests of which type of bird?"
+        "text": "Where in the world are green beans originally from?"
       },
       "tags": [
         "category:food-and-drink",
-        "category:science",
-        "food:soups-and-stews",
-        "animal:animals",
-        "animal:birds"
+        "category:geography",
+        "food:vegetables",
+        "place:central-america",
+        "place:north-america",
+        "place:americas"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "These small cave-nesting birds build their edible nests largely from hardened saliva.",
-      "explanation": "The nests are prized in Chinese cuisine and are harvested from several species in the swiftlet family.",
+      "hint": "It is the narrow land bridge between Mexico and Colombia.",
+      "explanation": "Common beans have a Mesoamerican domestication lineage, and European trade later helped spread them around the world.",
       "sources": {
-        "urls": [
-          "https://www.britannica.com/animal/swiftlet#:~:text=The%20swiftlet%20is%20remarkable,basis%20of%20bird%E2%80%99s%2Dnest%20soup"
-        ],
-        "checkedAt": "2026-11-19T00:31:30.283Z"
+        "urls": [],
+        "checkedAt": "2026-11-19T11:50:42.307Z"
       }
     },
     {
-      "category": "arts_and_literature",
-      "id": "622a1c367cc59eab6f950188",
-      "correctAnswer": "Henry VI",
+      "category": "geography",
+      "id": "6260305e4b176d54800e3d20",
+      "correctAnswer": "Indonesia",
       "incorrectAnswers": [
-        "Othello",
-        "Macbeth",
-        "The Tempest"
+        "Thailand",
+        "Bangladesh",
+        "South Korea"
       ],
       "question": {
-        "text": "Which of these Shakespeare plays is among his earliest?"
+        "text": "In which country is the city of Bandung?"
       },
       "tags": [
-        "category:arts-and-literature",
-        "person:william-shakespeare",
-        "topic:literature",
-        "topic:british-literature",
-        "topic:classic-literature"
+        "category:geography",
+        "place:cities",
+        "place:indonesia",
+        "place:asia",
+        "place:southeast-asia"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "It is a history play.",
-      "explanation": "The Henry VI plays date from around 1591 and are among Shakespeare's earliest works.",
+      "hint": "Bandung lies on Java, the world's most populous island.",
+      "explanation": "Indonesia includes Java, where Bandung is located; the city hosted the 1955 Asian-African Conference.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T15:44:02.213Z"
+        "urls": [
+          "https://www.britannica.com/place/Bandung#:~:text=Bandung%2C%20kotamadya%20(municipality)%20and,metres)%20above%20sea%20level"
+        ],
+        "checkedAt": "2026-11-19T13:14:25.758Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "6ad5a5e4ba134c749b720ba1",
+      "correctAnswer": "Lugano",
+      "incorrectAnswers": [
+        "Geneva",
+        "Zurich",
+        "Bern"
+      ],
+      "question": {
+        "text": "In which Swiss city was the first Eurovision Song Contest held in 1956?"
+      },
+      "tags": [
+        "category:music",
+        "category:geography",
+        "event:eurovision-song-contest",
+        "era:1950s",
+        "era:20th-century",
+        "place:cities",
+        "place:switzerland",
+        "place:europe",
+        "place:alps",
+        "place:central-europe",
+        "place:western-europe"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "The city is in Ticino, the Italian-speaking canton in southern Switzerland.",
+      "explanation": "Lugano hosted the inaugural contest at the Teatro Kursaal, where seven countries took part.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Eurovision_Song_Contest_1956&oldid=1384161495#:~:text=The%20first%20Eurovision%20Song,Assembly%20in%20October%201955"
+        ],
+        "checkedAt": "2026-11-24T21:47:55.192Z"
       }
     },
     {
       "category": "science",
-      "id": "622a1c377cc59eab6f9504c0",
-      "correctAnswer": "prison management and criminal rehabilitation",
+      "id": "622a1c377cc59eab6f950583",
+      "correctAnswer": "Bell ringing",
       "incorrectAnswers": [
-        "the study of radiation",
-        "the study of music",
-        "the study of mental illness"
+        "Diseases of the lungs",
+        "Mushrooms",
+        "Evolution"
       ],
       "question": {
-        "text": "What is Penology the study of?"
+        "text": "What is campanology the study of?"
       },
       "tags": [
         "category:science",
-        "category:society-and-culture",
-        "topic:ologies-and-phobias",
-        "topic:law-and-crime"
+        "topic:ologies-and-phobias"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "It examines how convicted offenders are punished and prepared to return to society.",
-      "explanation": "Penology examines systems of punishment and correction; its name comes from the Latin word poena, meaning “penalty.”",
+      "hint": "Its practitioners often work in church towers, coordinating sequences of distinct tones.",
+      "explanation": "Campanology comes from the Latin campana, meaning a bell, and refers especially to the art and study of bell ringing.",
       "sources": {
         "urls": [
-          "https://www.merriam-webster.com/dictionary/penology"
+          "https://www.merriam-webster.com/dictionary/campanology",
+          "https://en.wikipedia.org/w/index.php?title=Campanology&oldid=1379351623"
         ],
-        "checkedAt": "2026-11-18T16:59:02.117Z"
+        "checkedAt": "2026-11-18T16:59:39.960Z"
+      }
+    },
+    {
+      "category": "music",
+      "id": "6477baa2550bc819ad646b02",
+      "correctAnswer": "Danger Mouse",
+      "incorrectAnswers": [
+        "Spongebob",
+        "Johnny Bravo",
+        "Top Cat"
+      ],
+      "question": {
+        "text": "What is the name of the artist-producer Brian Burton, who makes up half of the duo Gnarls Barkley and shares his name with a cartoon character?"
+      },
+      "tags": [
+        "category:music",
+        "music:musicians"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "He gained early attention by blending the Beatles' White Album with Jay-Z's Black Album.",
+      "explanation": "Danger Mouse gained attention with The Grey Album, an unauthorized mashup of Jay-Z's The Black Album and the Beatles' The White Album.",
+      "sources": {
+        "urls": [
+          "https://www.britannica.com/biography/Cee-Lo-Green"
+        ],
+        "checkedAt": "2026-11-19T20:36:52.245Z"
       }
     },
     {
       "category": "society_and_culture",
-      "id": "648614a2f773f09dc0193b34",
-      "correctAnswer": "A French cuff",
+      "id": "622a1c357cc59eab6f94fc9d",
+      "correctAnswer": "Afroasiatic",
       "incorrectAnswers": [
-        "A button cuff",
-        "A barrel cuff",
-        "A saville cuff"
+        "Austronesian",
+        "Kra–Dai",
+        "Koreanic"
       ],
       "question": {
-        "text": "What is a wide cuff that is folded back and fastened with a cuff link called?"
+        "text": "The language 'Taʽizzi-Adeni Arabic' belongs to which language family?"
       },
       "tags": [
         "category:society-and-culture",
-        "topic:fashion"
+        "topic:language",
+        "topic:languages-of-the-world"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "This formal shirt style is commonly worn with tuxedos and requires separate links to fasten the sleeves.",
-      "explanation": "French cuffs are traditionally considered more formal than button-fastened cuffs and use separate cuff links rather than sewn-on buttons.",
+      "hint": "Arabic belongs to the Semitic branch, alongside languages such as Hebrew and Aramaic.",
+      "explanation": "Afroasiatic includes the Semitic languages as well as branches such as Berber, Cushitic, and Chadic.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/cuff#:~:text=French%20cuff%3A%20A%20double,secured%20with%20cuff%20links"
+          "https://www.ethnologue.com/language/acq/"
         ],
-        "checkedAt": "2026-11-19T22:20:50.935Z"
+        "checkedAt": "2026-11-18T13:26:13.492Z"
       }
     },
     {
-      "category": "film_and_tv",
-      "id": "622a1c347cc59eab6f94f936",
-      "correctAnswer": "It's A Wonderful Life",
+      "category": "history",
+      "id": "622a1c3c7cc59eab6f951ac3",
+      "correctAnswer": "Anne Boleyn",
       "incorrectAnswers": [
-        "The Manchurian Candidate",
-        "The Pink Panther",
-        "The Birds"
+        "Mary, Queen of Scots",
+        "Jane Seymour",
+        "Catherine of Aragon"
       ],
       "question": {
-        "text": "Which film contains the character 'George Bailey'?"
+        "text": "Who was Queen Elizabeth I's mother?"
       },
       "tags": [
-        "category:film-and-tv",
-        "topic:film",
-        "topic:fictional-characters",
-        "topic:classic-hollywood"
+        "category:history",
+        "person:elizabeth-i",
+        "person:british-monarchs",
+        "person:monarchs",
+        "era:tudor-england",
+        "era:16th-century"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "James Stewart plays this small-town banker in a classic film often watched at Christmas.",
-      "explanation": "It's a Wonderful Life stars James Stewart as George Bailey and was directed by Frank Capra.",
+      "hint": "She was Henry VIII’s second wife and was executed when Elizabeth was still a toddler.",
+      "explanation": "Anne Boleyn gave birth to Elizabeth in 1533, but was executed three years later on charges of treason and adultery.",
       "sources": {
         "urls": [
-          "https://www.britannica.com/topic/Its-a-Wonderful-Life#:~:text=It's%20a%20Wonderful%20Life,suicide%20on%20Christmas%20Eve"
+          "https://www.britannica.com/biography/Elizabeth-I"
         ],
-        "checkedAt": "2026-11-18T08:39:56.801Z"
+        "checkedAt": "2026-11-19T00:33:21.534Z"
       }
     },
     {
-      "category": "film_and_tv",
-      "id": "622a1c377cc59eab6f950706",
-      "correctAnswer": "Jack Black",
+      "category": "geography",
+      "id": "6af2b527b138d46d5b76ce24",
+      "correctAnswer": "Great Rift Valley",
       "incorrectAnswers": [
-        "Ryan Reynolds",
-        "Hugh Jackman",
-        "Brian Cox"
+        "Congo Basin",
+        "Atlas Mountains",
+        "Sahel"
       ],
       "question": {
-        "text": "Which actor has starred in films including King Kong and Enemy of the State?"
+        "text": "Which immense geological trench, stretching from Ethiopia to Mozambique, is slowly splitting the African continent?"
       },
       "tags": [
-        "category:film-and-tv",
-        "person:actors",
-        "topic:film"
-      ],
-      "type": "text_choice",
-      "difficulty": "hard",
-      "regions": [],
-      "isNiche": false,
-      "hint": "He also voices Po, a panda who dreams of becoming a kung fu master.",
-      "explanation": "Jack Black played Dewey Finn in School of Rock, where he secretly turns his students into a band.",
-      "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-18T17:00:16.876Z"
-      }
-    },
-    {
-      "category": "science",
-      "id": "6242cb4fd543524f1b19c921",
-      "correctAnswer": "A troop",
-      "incorrectAnswers": [
-        "A nest",
-        "A down",
-        "A swarm"
-      ],
-      "question": {
-        "text": "What is the word for a group of kangaroos?"
-      },
-      "tags": [
+        "category:geography",
         "category:science",
-        "category:society-and-culture",
-        "animal:animals",
-        "animal:mammals",
-        "animal:australian-wildlife",
-        "topic:animal-terminology",
-        "topic:language"
+        "place:africa",
+        "science:earth-science"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "The term also has a familiar use in military contexts, beyond naming animal groups.",
-      "explanation": "A troop is a collective noun for kangaroos, which are also commonly said to gather in mobs.",
+      "hint": "Its East African branch runs through Kenya and Tanzania and is associated with deep lakes such as Lake Malawi.",
+      "explanation": "The Great Rift Valley is part of a tectonic system where the African Plate is pulling apart; its East African branch has produced deep lakes and volcanoes.",
       "sources": {
         "urls": [],
-        "checkedAt": "2026-11-19T11:49:42.591Z"
+        "checkedAt": "2026-11-25T13:01:39.316Z"
       }
     },
     {
-      "category": "general_knowledge",
-      "id": "645b4f1f067ef798d145508d",
-      "correctAnswer": "McDonald's",
+      "category": "society_and_culture",
+      "id": "622a1c367cc59eab6f95012f",
+      "correctAnswer": "Bull",
       "incorrectAnswers": [
-        "Burger King",
-        "KFC",
-        "Subway"
+        "Horse",
+        "Dolphin",
+        "Eagle"
       ],
       "question": {
-        "text": "What fast food restaurant has Marilyn Monroe's star on the Hollywood Walk of Fame in front of it?"
+        "text": "In what animal form did Zeus seduce Europa?"
       },
       "tags": [
-        "category:general-knowledge",
-        "category:food-and-drink",
-        "food:fast-food",
-        "org:brands",
-        "org:companies",
-        "topic:business",
-        "place:landmarks",
-        "place:los-angeles",
-        "place:california",
-        "place:united-states",
-        "place:north-america",
-        "place:americas",
-        "place:west-coast"
+        "category:society-and-culture",
+        "topic:greek-mythology",
+        "topic:mythology"
       ],
       "type": "text_choice",
       "difficulty": "hard",
       "regions": [],
       "isNiche": false,
-      "hint": "Its signature golden arches make this chain easy to recognize.",
-      "explanation": "McDonald's is near Marilyn Monroe's star on Hollywood Boulevard. Her star honors her work in motion pictures.",
+      "hint": "Europa climbed onto the animal's back, and Zeus carried her across the sea to Crete.",
+      "explanation": "Zeus appeared as a bull and carried Europa to Crete, where their son Minos became a legendary king.",
       "sources": {
-        "urls": [],
-        "checkedAt": "2026-11-19T18:23:19.995Z"
+        "urls": [
+          "https://www.britannica.com/topic/Europa-Greek-mythology#:~:text=The%20beauty%20of%20Europa,from%20Phoenicia%20to%20Crete"
+        ],
+        "checkedAt": "2026-11-18T15:43:44.117Z"
+      }
+    },
+    {
+      "category": "food_and_drink",
+      "id": "622a1c367cc59eab6f950264",
+      "correctAnswer": "Portugal",
+      "incorrectAnswers": [
+        "Italy",
+        "Spain",
+        "France"
+      ],
+      "question": {
+        "text": "Which country produces the wine Vinho Verde?"
+      },
+      "tags": [
+        "category:food-and-drink",
+        "category:geography",
+        "food:wine",
+        "food:world-cuisine",
+        "place:portugal",
+        "place:europe",
+        "place:iberia",
+        "place:southern-europe"
+      ],
+      "type": "text_choice",
+      "difficulty": "hard",
+      "regions": [],
+      "isNiche": false,
+      "hint": "It comes from the Iberian Peninsula.",
+      "explanation": "Vinho Verde is a wine from northwest Portugal.",
+      "sources": {
+        "urls": [
+          "https://en.wikipedia.org/w/index.php?title=Vinho_Verde&oldid=1353865917"
+        ],
+        "checkedAt": "2026-11-18T15:44:58.816Z"
       }
     }
   ]
